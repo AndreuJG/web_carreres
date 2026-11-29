@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-28T14:09:25.863Z",
-  "today": "2026-11-28",
+  "checkedAt": "2026-11-29T09:27:16.479Z",
+  "today": "2026-11-29",
   "status": "ok",
   "window": {
-    "after": "2026-11-28",
-    "through": "2027-11-28",
+    "after": "2026-11-29",
+    "through": "2027-11-29",
     "province": "46",
     "radiusKm": null
   },
@@ -240,11 +240,11 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-11-28T14:09:25.863Z",
+      "checkedAt": "2026-11-29T09:27:16.479Z",
       "status": "ok",
-      "catalogEntries": 18,
+      "catalogEntries": 17,
       "read": 22,
-      "eligible": 13,
+      "eligible": 12,
       "errors": [],
       "decisions": [
         {
@@ -332,7 +332,8 @@
             15
           ],
           "time": "09:30",
-          "status": "eligible"
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
           "url": "https://inscripciones.cronorunner.com/evento/xi-san-silvestre-solidaria-pobla-de-farnals",
@@ -524,7 +525,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-11-28T14:09:25.863Z",
+      "checkedAt": "2026-11-29T09:27:16.479Z",
       "status": "ok",
       "catalogEntries": 26,
       "read": 19,
@@ -815,10 +816,10 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-11-28T14:09:25.863Z",
+      "checkedAt": "2026-11-29T09:27:16.479Z",
       "status": "ok",
-      "catalogEntries": 14,
-      "read": 14,
+      "catalogEntries": 12,
+      "read": 12,
       "eligible": 4,
       "errors": [],
       "decisions": [
@@ -881,34 +882,6 @@
           ],
           "time": "09:00",
           "status": "eligible"
-        },
-        {
-          "url": "https://www.runatica.com/event/trailseries-les-ermites-ulldemolins-2026",
-          "name": "TrailSeries Les Ermites Ulldemolins",
-          "date": "2026-11-29",
-          "town": "Tarragona",
-          "distances": [
-            5,
-            14,
-            22
-          ],
-          "time": null,
-          "status": "excluded",
-          "reason": "Fora de la província"
-        },
-        {
-          "url": "https://www.runatica.com/event/trailseries-costa-daurada-2026",
-          "name": "TrailSeries Costa Daurada by SPORTY",
-          "date": "2026-12-20",
-          "town": "Tarragona",
-          "distances": [
-            5,
-            10,
-            21
-          ],
-          "time": "23:59",
-          "status": "excluded",
-          "reason": "Fora de la província"
         },
         {
           "url": "https://www.runatica.com/event/mitja-marato-vila-seca-2026",
@@ -1015,9 +988,9 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-11-28T14:09:25.863Z",
+      "checkedAt": "2026-11-29T09:27:16.479Z",
       "status": "ok",
-      "catalogEntries": 11,
+      "catalogEntries": 10,
       "read": 14,
       "eligible": 4,
       "errors": [],
@@ -1189,7 +1162,7 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-11-28T14:09:25.863Z",
+      "checkedAt": "2026-11-29T09:27:16.479Z",
       "status": "ok",
       "catalogEntries": 23,
       "read": 21,
@@ -1426,7 +1399,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-11-28T14:09:25.863Z",
+      "checkedAt": "2026-11-29T09:27:16.479Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 2,
@@ -1461,7 +1434,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-11-28T14:09:25.863Z",
+      "checkedAt": "2026-11-29T09:27:16.479Z",
       "status": "ok",
       "catalogEntries": 9,
       "read": 9,
@@ -1580,7 +1553,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-11-28T14:09:25.863Z",
+      "checkedAt": "2026-11-29T09:27:16.479Z",
       "status": "ok",
       "catalogEntries": 12,
       "read": 13,
@@ -1738,7 +1711,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-11-28T14:09:25.863Z",
+      "checkedAt": "2026-11-29T09:27:16.479Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 3,
@@ -1784,7 +1757,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-11-28T14:09:25.863Z",
+      "checkedAt": "2026-11-29T09:27:16.479Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -1819,7 +1792,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-11-28T14:09:25.863Z",
+      "checkedAt": "2026-11-29T09:27:16.479Z",
       "status": "ok",
       "catalogEntries": 4,
       "read": 5,
