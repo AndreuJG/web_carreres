@@ -1,4 +1,12 @@
 {
   "catalog": "75a6de4aa1f34ee10e5b268895f1a4bfda38fa18",
-  "lastSentDay": "2026-11-29"
+  "lastSentDay": "2026-11-29",
+  "pending": {
+    "catalog": "b07b4ecdcbff5b3794649afe0f4b6210b9fe8ca6",
+    "parts": [
+      {
+        "text": "<b>Novetats de Córrer a prop · 30/11/2026</b>\n\n<b>Nova carrera</b> · <a href=\"https://www.mychip.es/e/xv-trail-muntanya-de-vallada\">TRAMUVA, XV Trail Muntanya de Vallada</a>\nVallada · 19/12/2026 · 10 / 22 km\n\n<b>Estat de l’actualització</b>\n\nConsulta completada\n30/11/26 10:27 · hora de València\n\n<a href=\"https://carreresprop.vercel.app/\">Consulta l’agenda</a>"
+      }
+    ]
+  }
 }
