@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-30T09:27:25.679Z",
+  "checkedAt": "2026-11-30T16:51:19.849Z",
   "today": "2026-11-30",
   "status": "ok",
   "window": {
@@ -12,10 +12,10 @@
   "changes": [
     {
       "kind": "added",
-      "id": "auto-mychip-0bbe5e4d41aa",
-      "name": "TRAMUVA, XV Trail Muntanya de Vallada",
-      "url": "https://www.mychip.es/e/xv-trail-muntanya-de-vallada",
-      "source": "mychip"
+      "id": "auto-sportmaniacs-790a907f15db",
+      "name": "IX ANFIBIOS TRAIL ANNA",
+      "url": "https://sportmaniacs.com/es/races/ix-anfibios-trail-anna",
+      "source": "sportmaniacs"
     }
   ],
   "pending": [
@@ -248,7 +248,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-11-30T09:27:25.679Z",
+      "checkedAt": "2026-11-30T16:51:19.849Z",
       "status": "ok",
       "catalogEntries": 16,
       "read": 22,
@@ -533,11 +533,11 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-11-30T09:27:25.679Z",
+      "checkedAt": "2026-11-30T16:51:19.849Z",
       "status": "ok",
-      "catalogEntries": 26,
-      "read": 19,
-      "eligible": 15,
+      "catalogEntries": 28,
+      "read": 20,
+      "eligible": 16,
       "errors": [],
       "decisions": [
         {
@@ -742,6 +742,17 @@
           "status": "eligible"
         },
         {
+          "url": "https://sportmaniacs.com/es/races/ix-anfibios-trail-anna",
+          "name": "IX ANFIBIOS TRAIL ANNA",
+          "date": "2027-07-03",
+          "town": "Anna",
+          "distances": [
+            9
+          ],
+          "time": "15:30",
+          "status": "eligible"
+        },
+        {
           "url": "https://sportmaniacs.com/es/races/circuit-vall-de-sego-carreres-populars-2026",
           "name": "CIRCUIT VALL DE SEGO CARRERES POPULARS 2026",
           "status": "excluded",
@@ -756,6 +767,12 @@
           "time": null,
           "status": "excluded",
           "reason": "Distància de carrera sense confirmar"
+        },
+        {
+          "url": "https://sportmaniacs.com/es/races/cursa-xtrem-almenara-i-la-marxa-al-castell-2027",
+          "name": "Cursa Xtrem Almenara i la Marxa al Castell 2027",
+          "status": "excluded",
+          "reason": "Modalitat o abonament exclòs"
         },
         {
           "url": "https://sportmaniacs.com/es/races/san-silvestre-onda-2026",
@@ -824,7 +841,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-11-30T09:27:25.679Z",
+      "checkedAt": "2026-11-30T16:51:19.849Z",
       "status": "ok",
       "catalogEntries": 12,
       "read": 12,
@@ -996,7 +1013,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-11-30T09:27:25.679Z",
+      "checkedAt": "2026-11-30T16:51:19.849Z",
       "status": "ok",
       "catalogEntries": 10,
       "read": 14,
@@ -1170,9 +1187,9 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-11-30T09:27:25.679Z",
+      "checkedAt": "2026-11-30T16:51:19.849Z",
       "status": "ok",
-      "catalogEntries": 23,
+      "catalogEntries": 24,
       "read": 21,
       "eligible": 2,
       "errors": [],
@@ -1255,6 +1272,12 @@
           "time": "09:15",
           "status": "excluded",
           "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://crono4sports.com/evento/san-silvestre-de-betxi",
+          "name": "San Silvestre de Betxí",
+          "status": "excluded",
+          "reason": "Fora de la província"
         },
         {
           "url": "https://crono4sports.com/evento/xiii-volta-a-peu-a-daimus-mem-fco-javier-fuster-motos",
@@ -1407,7 +1430,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-11-30T09:27:25.679Z",
+      "checkedAt": "2026-11-30T16:51:19.849Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 2,
@@ -1442,7 +1465,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-11-30T09:27:25.679Z",
+      "checkedAt": "2026-11-30T16:51:19.849Z",
       "status": "ok",
       "catalogEntries": 9,
       "read": 9,
@@ -1561,7 +1584,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-11-30T09:27:25.679Z",
+      "checkedAt": "2026-11-30T16:51:19.849Z",
       "status": "ok",
       "catalogEntries": 12,
       "read": 13,
@@ -1616,7 +1639,7 @@
         },
         {
           "url": "https://www.fdmvalencia.es/es/eventos/san-silvestre-valencia-2026/",
-          "name": "San Silvestre Valencia 2026",
+          "name": "San Silvestre Popular Valenciana El Corte Inglés 2026",
           "date": "2026-12-30",
           "town": "València",
           "distances": [
@@ -1719,7 +1742,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-11-30T09:27:25.679Z",
+      "checkedAt": "2026-11-30T16:51:19.849Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 3,
@@ -1765,7 +1788,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-11-30T09:27:25.679Z",
+      "checkedAt": "2026-11-30T16:51:19.849Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -1800,7 +1823,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-11-30T09:27:25.679Z",
+      "checkedAt": "2026-11-30T16:51:19.849Z",
       "status": "ok",
       "catalogEntries": 8,
       "read": 7,
@@ -1869,18 +1892,6 @@
           "status": "eligible"
         },
         {
-          "url": "https://www.mychip.es/e/iii-trail-nocturno-cabeco-dor-busot",
-          "name": "III Trail Nocturno Cabeço D'Or, Busot",
-          "status": "excluded",
-          "reason": "Fora de la província"
-        },
-        {
-          "url": "https://www.mychip.es/e/sprint-trail-la-mola-calp-9e-circuit-trail-marina-2627",
-          "name": "XXII TRAIL SERRA D'OLTÀ ‐ CALP, 9e. Circuit Trail Marina 26/27",
-          "status": "excluded",
-          "reason": "Fora de la província"
-        },
-        {
           "url": "https://www.mychip.es/e/xv-trail-muntanya-de-vallada",
           "name": "TRAMUVA, XV Trail Muntanya de Vallada",
           "date": "2026-12-19",
@@ -1903,6 +1914,18 @@
           ],
           "time": "09:30",
           "status": "eligible"
+        },
+        {
+          "url": "https://www.mychip.es/e/iii-trail-nocturno-cabeco-dor-busot",
+          "name": "III Trail Nocturno Cabeço D'Or, Busot",
+          "status": "excluded",
+          "reason": "Fora de la província"
+        },
+        {
+          "url": "https://www.mychip.es/e/sprint-trail-la-mola-calp-9e-circuit-trail-marina-2627",
+          "name": "XXII TRAIL SERRA D'OLTÀ ‐ CALP, 9e. Circuit Trail Marina 26/27",
+          "status": "excluded",
+          "reason": "Fora de la província"
         },
         {
           "url": "https://www.mychip.es/e/42-carrera-popular-caixabank-villa-de-aranjuez",
