@@ -1,13 +1,4 @@
 {
-  "catalog": "b07b4ecdcbff5b3794649afe0f4b6210b9fe8ca6",
-  "lastSentDay": "2026-11-30",
-  "pending": {
-    "catalog": "11773a15a82a59f5088e31b537d176d7c5d905e5",
-    "parts": [
-      {
-        "text": "<b>Novetats de Córrer a prop · 01/12/2026</b>\n\n<b>Nova carrera</b> · <a href=\"https://sportmaniacs.com/es/races/ix-anfibios-trail-anna\">IX ANFIBIOS TRAIL ANNA</a>\nAnna · 03/07/2027 · 9 km\n\n<b>Estat de l’actualització</b>\n\nConsulta completada\n1/12/26 10:27 · hora de València\n\n<a href=\"https://carreresprop.vercel.app/\">Consulta l’agenda</a>",
-        "messageId": 18
-      }
-    ]
-  }
+  "catalog": "11773a15a82a59f5088e31b537d176d7c5d905e5",
+  "lastSentDay": "2026-12-01"
 }
