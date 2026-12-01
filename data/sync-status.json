@@ -1,23 +1,15 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-30T16:51:19.849Z",
-  "today": "2026-11-30",
+  "checkedAt": "2026-12-01T09:27:19.413Z",
+  "today": "2026-12-01",
   "status": "ok",
   "window": {
-    "after": "2026-11-30",
-    "through": "2027-11-30",
+    "after": "2026-12-01",
+    "through": "2027-12-01",
     "province": "46",
     "radiusKm": null
   },
-  "changes": [
-    {
-      "kind": "added",
-      "id": "auto-sportmaniacs-790a907f15db",
-      "name": "IX ANFIBIOS TRAIL ANNA",
-      "url": "https://sportmaniacs.com/es/races/ix-anfibios-trail-anna",
-      "source": "sportmaniacs"
-    }
-  ],
+  "changes": [],
   "pending": [
     {
       "name": "VIII Trail Kids 3 Pics Vilamarxant",
@@ -248,7 +240,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-11-30T16:51:19.849Z",
+      "checkedAt": "2026-12-01T09:27:19.413Z",
       "status": "ok",
       "catalogEntries": 16,
       "read": 22,
@@ -533,7 +525,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-11-30T16:51:19.849Z",
+      "checkedAt": "2026-12-01T09:27:19.413Z",
       "status": "ok",
       "catalogEntries": 28,
       "read": 20,
@@ -841,9 +833,9 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-11-30T16:51:19.849Z",
+      "checkedAt": "2026-12-01T09:27:19.413Z",
       "status": "ok",
-      "catalogEntries": 12,
+      "catalogEntries": 13,
       "read": 12,
       "eligible": 4,
       "errors": [],
@@ -969,6 +961,12 @@
           "reason": "Fora de la província"
         },
         {
+          "url": "https://www.runatica.com/event/xxviii-marxa-a-peu-per-borriol-2027",
+          "name": "XXVIII Marxa a Peu per Borriol",
+          "status": "excluded",
+          "reason": "Modalitat o abonament exclòs"
+        },
+        {
           "url": "https://www.runatica.com/event/xiii-trail-almedijar-2027",
           "name": "XIII Trail de Almedijar",
           "date": "2027-02-21",
@@ -1013,7 +1011,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-11-30T16:51:19.849Z",
+      "checkedAt": "2026-12-01T09:27:19.413Z",
       "status": "ok",
       "catalogEntries": 10,
       "read": 14,
@@ -1187,10 +1185,10 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-11-30T16:51:19.849Z",
+      "checkedAt": "2026-12-01T09:27:19.413Z",
       "status": "ok",
       "catalogEntries": 24,
-      "read": 21,
+      "read": 23,
       "eligible": 2,
       "errors": [],
       "decisions": [
@@ -1276,6 +1274,10 @@
         {
           "url": "https://crono4sports.com/evento/san-silvestre-de-betxi",
           "name": "San Silvestre de Betxí",
+          "date": "2026-12-26",
+          "town": "Betxí",
+          "distances": [],
+          "time": "11:00",
           "status": "excluded",
           "reason": "Fora de la província"
         },
@@ -1292,8 +1294,12 @@
         {
           "url": "https://crono4sports.com/evento/cnab-primer-bany-de-lany-solidari-2027",
           "name": "CNAB. Primer Bany de l'any solidari 2027",
+          "date": "2027-01-01",
+          "town": "Barcelona",
+          "distances": [],
+          "time": "12:00",
           "status": "excluded",
-          "reason": "Modalitat o abonament exclòs"
+          "reason": "Modalitat exclosa o abonament de circuit"
         },
         {
           "url": "https://crono4sports.com/evento/xxv-travessia-dhivern-al-port-de-gandia",
@@ -1430,7 +1436,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-11-30T16:51:19.849Z",
+      "checkedAt": "2026-12-01T09:27:19.413Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 2,
@@ -1465,7 +1471,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-11-30T16:51:19.849Z",
+      "checkedAt": "2026-12-01T09:27:19.413Z",
       "status": "ok",
       "catalogEntries": 9,
       "read": 9,
@@ -1584,10 +1590,10 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-11-30T16:51:19.849Z",
+      "checkedAt": "2026-12-01T09:27:19.413Z",
       "status": "ok",
-      "catalogEntries": 12,
-      "read": 13,
+      "catalogEntries": 11,
+      "read": 12,
       "eligible": 9,
       "errors": [],
       "decisions": [
@@ -1708,16 +1714,6 @@
           "status": "eligible"
         },
         {
-          "url": "https://www.fdmvalencia.es/eventos/carrera-por-la-solidaridad-2026/",
-          "name": "Carrera per la Solidaritat 2026",
-          "date": "2026-11-08",
-          "town": "València",
-          "distances": [],
-          "time": "09:00",
-          "status": "excluded",
-          "reason": "Fora del període"
-        },
-        {
           "url": "https://www.fdmvalencia.es/eventos/gran-premio-internacional-de-atletismo-ciudad-de-valencia-2027/",
           "name": "Meeting Maratón València 2027",
           "date": "2027-01-28",
@@ -1742,7 +1738,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-11-30T16:51:19.849Z",
+      "checkedAt": "2026-12-01T09:27:19.413Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 3,
@@ -1788,7 +1784,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-11-30T16:51:19.849Z",
+      "checkedAt": "2026-12-01T09:27:19.413Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -1823,7 +1819,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-11-30T16:51:19.849Z",
+      "checkedAt": "2026-12-01T09:27:19.413Z",
       "status": "ok",
       "catalogEntries": 8,
       "read": 7,
