@@ -1,15 +1,37 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-01T09:27:19.413Z",
-  "today": "2026-12-01",
+  "checkedAt": "2026-12-01T23:48:09.148Z",
+  "today": "2026-12-02",
   "status": "ok",
   "window": {
-    "after": "2026-12-01",
-    "through": "2027-12-01",
+    "after": "2026-12-02",
+    "through": "2027-12-02",
     "province": "46",
     "radiusKm": null
   },
-  "changes": [],
+  "changes": [
+    {
+      "kind": "added",
+      "id": "auto-cronorunner-c015fbe90b96",
+      "name": "X Sant Silvestre de Montserrat 2026",
+      "url": "https://inscripciones.cronorunner.com/evento/x-sant-silvestre-de-montserrat-2026",
+      "source": "cronorunner"
+    },
+    {
+      "kind": "added",
+      "id": "auto-cronorunner-711fb43cd769",
+      "name": "X Sant Silvestre Ciutat de Carlet",
+      "url": "https://inscripciones.cronorunner.com/evento/x-sant-silvestre-ciutat-de-carlet",
+      "source": "cronorunner"
+    },
+    {
+      "kind": "added",
+      "id": "auto-sportmaniacs-66e1f4c38a69",
+      "name": "SUMATRAIL",
+      "url": "https://sportmaniacs.com/es/races/sumatrail",
+      "source": "sportmaniacs"
+    }
+  ],
   "pending": [
     {
       "name": "VIII Trail Kids 3 Pics Vilamarxant",
@@ -240,11 +262,11 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-01T09:27:19.413Z",
+      "checkedAt": "2026-12-01T23:48:09.148Z",
       "status": "ok",
-      "catalogEntries": 16,
-      "read": 22,
-      "eligible": 12,
+      "catalogEntries": 17,
+      "read": 23,
+      "eligible": 14,
       "errors": [],
       "decisions": [
         {
@@ -482,14 +504,26 @@
           "status": "eligible"
         },
         {
+          "url": "https://inscripciones.cronorunner.com/evento/x-sant-silvestre-de-montserrat-2026",
+          "name": "X Sant Silvestre de Montserrat 2026",
+          "date": "2026-12-27",
+          "town": "Monserrat",
+          "distances": [
+            4.5
+          ],
+          "time": "19:00",
+          "status": "eligible"
+        },
+        {
           "url": "https://inscripciones.cronorunner.com/evento/x-sant-silvestre-ciutat-de-carlet",
           "name": "X Sant Silvestre Ciutat de Carlet",
           "date": "2026-12-28",
           "town": "Carlet",
-          "distances": [],
-          "time": null,
-          "status": "excluded",
-          "reason": "Modalitat exclosa o abonament de circuit"
+          "distances": [
+            5
+          ],
+          "time": "19:30",
+          "status": "eligible"
         },
         {
           "url": "https://inscripciones.cronorunner.com/evento/trailkids",
@@ -525,11 +559,11 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-01T09:27:19.413Z",
+      "checkedAt": "2026-12-01T23:48:09.148Z",
       "status": "ok",
-      "catalogEntries": 28,
-      "read": 20,
-      "eligible": 16,
+      "catalogEntries": 29,
+      "read": 21,
+      "eligible": 17,
       "errors": [],
       "decisions": [
         {
@@ -745,6 +779,18 @@
           "status": "eligible"
         },
         {
+          "url": "https://sportmaniacs.com/es/races/sumatrail",
+          "name": "SUMATRAIL",
+          "date": "2027-01-24",
+          "town": "Sumacàrcer",
+          "distances": [
+            12,
+            19
+          ],
+          "time": "09:00",
+          "status": "eligible"
+        },
+        {
           "url": "https://sportmaniacs.com/es/races/circuit-vall-de-sego-carreres-populars-2026",
           "name": "CIRCUIT VALL DE SEGO CARRERES POPULARS 2026",
           "status": "excluded",
@@ -833,10 +879,10 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-01T09:27:19.413Z",
+      "checkedAt": "2026-12-01T23:48:09.148Z",
       "status": "ok",
-      "catalogEntries": 13,
-      "read": 12,
+      "catalogEntries": 15,
+      "read": 14,
       "eligible": 4,
       "errors": [],
       "decisions": [
@@ -981,6 +1027,31 @@
           "reason": "Fora de la província"
         },
         {
+          "url": "https://www.runatica.com/event/ii-saltamontes-trail-rascana-segorbe-2027",
+          "name": "II Saltamontes Trail Rascaña",
+          "date": "2027-03-14",
+          "town": "Segorbe",
+          "distances": [
+            15.5
+          ],
+          "time": "09:00",
+          "status": "excluded",
+          "reason": "Fora de la província"
+        },
+        {
+          "url": "https://www.runatica.com/event/ix-jabali-trail-algimia-de-almonacid-2027",
+          "name": "IX Jabalí Trail",
+          "date": "2027-03-21",
+          "town": "Algimia de Almonacid",
+          "distances": [
+            18,
+            25
+          ],
+          "time": "08:00",
+          "status": "excluded",
+          "reason": "Fora de la província"
+        },
+        {
           "url": "https://www.runatica.com/event/penyagolosa-trails-2027",
           "name": "FUGA Penyagolosa Trails",
           "date": "2027-04-24",
@@ -1011,7 +1082,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-01T09:27:19.413Z",
+      "checkedAt": "2026-12-01T23:48:09.148Z",
       "status": "ok",
       "catalogEntries": 10,
       "read": 14,
@@ -1185,10 +1256,10 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-01T09:27:19.413Z",
+      "checkedAt": "2026-12-01T23:48:09.148Z",
       "status": "ok",
-      "catalogEntries": 24,
-      "read": 23,
+      "catalogEntries": 25,
+      "read": 22,
       "eligible": 2,
       "errors": [],
       "decisions": [
@@ -1294,12 +1365,8 @@
         {
           "url": "https://crono4sports.com/evento/cnab-primer-bany-de-lany-solidari-2027",
           "name": "CNAB. Primer Bany de l'any solidari 2027",
-          "date": "2027-01-01",
-          "town": "Barcelona",
-          "distances": [],
-          "time": "12:00",
           "status": "excluded",
-          "reason": "Modalitat exclosa o abonament de circuit"
+          "reason": "Modalitat o abonament exclòs"
         },
         {
           "url": "https://crono4sports.com/evento/xxv-travessia-dhivern-al-port-de-gandia",
@@ -1372,6 +1439,12 @@
           "reason": "Modalitat exclosa o abonament de circuit"
         },
         {
+          "url": "https://crono4sports.com/evento/vii-travesia-canal-de-nado-playa-de-gandia",
+          "name": "VII Travesía Canal de Nado Playa de Gandia",
+          "status": "excluded",
+          "reason": "Modalitat o abonament exclòs"
+        },
+        {
           "url": "https://crono4sports.com/evento/tarraco-hybrid-series",
           "name": "Tarraco Hybrid Series",
           "date": "2027-04-03",
@@ -1436,7 +1509,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-01T09:27:19.413Z",
+      "checkedAt": "2026-12-01T23:48:09.148Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 2,
@@ -1471,7 +1544,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-01T09:27:19.413Z",
+      "checkedAt": "2026-12-01T23:48:09.148Z",
       "status": "ok",
       "catalogEntries": 9,
       "read": 9,
@@ -1590,7 +1663,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-01T09:27:19.413Z",
+      "checkedAt": "2026-12-01T23:48:09.148Z",
       "status": "ok",
       "catalogEntries": 11,
       "read": 12,
@@ -1738,7 +1811,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-01T09:27:19.413Z",
+      "checkedAt": "2026-12-01T23:48:09.148Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 3,
@@ -1784,7 +1857,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-01T09:27:19.413Z",
+      "checkedAt": "2026-12-01T23:48:09.148Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -1819,7 +1892,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-01T09:27:19.413Z",
+      "checkedAt": "2026-12-01T23:48:09.148Z",
       "status": "ok",
       "catalogEntries": 8,
       "read": 7,
