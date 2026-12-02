@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-01T23:48:09.148Z",
+  "checkedAt": "2026-12-02T09:27:21.700Z",
   "today": "2026-12-02",
   "status": "ok",
   "window": {
@@ -12,24 +12,10 @@
   "changes": [
     {
       "kind": "added",
-      "id": "auto-cronorunner-c015fbe90b96",
-      "name": "X Sant Silvestre de Montserrat 2026",
-      "url": "https://inscripciones.cronorunner.com/evento/x-sant-silvestre-de-montserrat-2026",
+      "id": "auto-cronorunner-36415c6af094",
+      "name": "I San Silvestre Benifaió 2026",
+      "url": "https://inscripciones.cronorunner.com/evento/i-san-silvestre-benifaio-2026",
       "source": "cronorunner"
-    },
-    {
-      "kind": "added",
-      "id": "auto-cronorunner-711fb43cd769",
-      "name": "X Sant Silvestre Ciutat de Carlet",
-      "url": "https://inscripciones.cronorunner.com/evento/x-sant-silvestre-ciutat-de-carlet",
-      "source": "cronorunner"
-    },
-    {
-      "kind": "added",
-      "id": "auto-sportmaniacs-66e1f4c38a69",
-      "name": "SUMATRAIL",
-      "url": "https://sportmaniacs.com/es/races/sumatrail",
-      "source": "sportmaniacs"
     }
   ],
   "pending": [
@@ -262,11 +248,11 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-01T23:48:09.148Z",
+      "checkedAt": "2026-12-02T09:27:21.700Z",
       "status": "ok",
-      "catalogEntries": 17,
-      "read": 23,
-      "eligible": 14,
+      "catalogEntries": 18,
+      "read": 24,
+      "eligible": 15,
       "errors": [],
       "decisions": [
         {
@@ -431,6 +417,28 @@
           "status": "eligible"
         },
         {
+          "url": "https://inscripciones.cronorunner.com/evento/x-sant-silvestre-de-montserrat-2026",
+          "name": "X Sant Silvestre de Montserrat 2026",
+          "date": "2026-12-27",
+          "town": "Monserrat",
+          "distances": [
+            4.5
+          ],
+          "time": "19:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/x-sant-silvestre-ciutat-de-carlet",
+          "name": "X Sant Silvestre Ciutat de Carlet",
+          "date": "2026-12-28",
+          "town": "Carlet",
+          "distances": [
+            5
+          ],
+          "time": "19:30",
+          "status": "eligible"
+        },
+        {
           "url": "https://inscripciones.cronorunner.com/evento/xvii-san-silvetre-solidaria-ciutat-de-torrent",
           "name": "XVII San Silvetre Solidària Ciutat de Torrent",
           "date": "2026-12-29",
@@ -504,25 +512,16 @@
           "status": "eligible"
         },
         {
-          "url": "https://inscripciones.cronorunner.com/evento/x-sant-silvestre-de-montserrat-2026",
-          "name": "X Sant Silvestre de Montserrat 2026",
-          "date": "2026-12-27",
-          "town": "Monserrat",
+          "url": "https://inscripciones.cronorunner.com/evento/i-san-silvestre-benifaio-2026",
+          "name": "I San Silvestre Benifaió 2026",
+          "date": "2026-12-20",
+          "town": "Benifaió",
           "distances": [
-            4.5
-          ],
-          "time": "19:00",
-          "status": "eligible"
-        },
-        {
-          "url": "https://inscripciones.cronorunner.com/evento/x-sant-silvestre-ciutat-de-carlet",
-          "name": "X Sant Silvestre Ciutat de Carlet",
-          "date": "2026-12-28",
-          "town": "Carlet",
-          "distances": [
+            0.5,
+            1,
             5
           ],
-          "time": "19:30",
+          "time": "11:00",
           "status": "eligible"
         },
         {
@@ -559,7 +558,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-01T23:48:09.148Z",
+      "checkedAt": "2026-12-02T09:27:21.700Z",
       "status": "ok",
       "catalogEntries": 29,
       "read": 21,
@@ -720,6 +719,18 @@
           "status": "eligible"
         },
         {
+          "url": "https://sportmaniacs.com/es/races/sumatrail",
+          "name": "SUMATRAIL",
+          "date": "2027-01-24",
+          "town": "Sumacàrcer",
+          "distances": [
+            12,
+            19
+          ],
+          "time": "09:00",
+          "status": "eligible"
+        },
+        {
           "url": "https://sportmaniacs.com/es/races/adt-trail-albalat-dels-tarongers-2027",
           "name": "ADT TRAIL ALBALAT DELS TARONGERS 2027",
           "date": "2027-01-31",
@@ -776,18 +787,6 @@
             9
           ],
           "time": "15:30",
-          "status": "eligible"
-        },
-        {
-          "url": "https://sportmaniacs.com/es/races/sumatrail",
-          "name": "SUMATRAIL",
-          "date": "2027-01-24",
-          "town": "Sumacàrcer",
-          "distances": [
-            12,
-            19
-          ],
-          "time": "09:00",
           "status": "eligible"
         },
         {
@@ -879,7 +878,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-01T23:48:09.148Z",
+      "checkedAt": "2026-12-02T09:27:21.700Z",
       "status": "ok",
       "catalogEntries": 15,
       "read": 14,
@@ -1082,7 +1081,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-01T23:48:09.148Z",
+      "checkedAt": "2026-12-02T09:27:21.700Z",
       "status": "ok",
       "catalogEntries": 10,
       "read": 14,
@@ -1256,7 +1255,7 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-01T23:48:09.148Z",
+      "checkedAt": "2026-12-02T09:27:21.700Z",
       "status": "ok",
       "catalogEntries": 25,
       "read": 22,
@@ -1509,7 +1508,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-01T23:48:09.148Z",
+      "checkedAt": "2026-12-02T09:27:21.700Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 2,
@@ -1544,7 +1543,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-01T23:48:09.148Z",
+      "checkedAt": "2026-12-02T09:27:21.700Z",
       "status": "ok",
       "catalogEntries": 9,
       "read": 9,
@@ -1663,7 +1662,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-01T23:48:09.148Z",
+      "checkedAt": "2026-12-02T09:27:21.700Z",
       "status": "ok",
       "catalogEntries": 11,
       "read": 12,
@@ -1811,7 +1810,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-01T23:48:09.148Z",
+      "checkedAt": "2026-12-02T09:27:21.700Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 3,
@@ -1857,7 +1856,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-01T23:48:09.148Z",
+      "checkedAt": "2026-12-02T09:27:21.700Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -1892,7 +1891,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-01T23:48:09.148Z",
+      "checkedAt": "2026-12-02T09:27:21.700Z",
       "status": "ok",
       "catalogEntries": 8,
       "read": 7,

@@ -955,7 +955,7 @@
       "note": "Activitat prèvia al marató. Distància aproximada de 5 km.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "vcr": {
             "date": "2026-12-05",
@@ -964,7 +964,7 @@
               5
             ],
             "location": "Passeig de l&#039;Albereda",
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           },
           "fdm": {
             "date": "2026-12-05",
@@ -973,7 +973,7 @@
               42.195
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -1015,7 +1015,7 @@
       "note": "Proves infantils no competitives, amb distàncies de 300, 600 i 1.200 m segons edat. Eixides escalonades de les 11:00 a les 12:00; consulta la categoria.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "vcr": {
             "date": "2026-12-05",
@@ -1026,7 +1026,7 @@
               1.2
             ],
             "location": "Passeig de l&#039;Albereda 47a",
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           },
           "fdm": {
             "date": "2026-12-05",
@@ -1037,7 +1037,7 @@
               1.2
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -1071,7 +1071,7 @@
       "verifiedAt": "2026-11-16",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "mychip": {
             "date": "2026-12-06",
@@ -1082,7 +1082,7 @@
               61
             ],
             "location": "Calle del Doctor Nácher",
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -1122,7 +1122,7 @@
       "note": "La data està publicada. La disponibilitat de dorsals i les eixides per calaixos s’han de consultar amb l’organització.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "vcr": {
             "date": "2026-12-06",
@@ -1131,7 +1131,7 @@
               42.195
             ],
             "location": "Plaça de la Marató",
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           },
           "fdm": {
             "date": "2026-12-06",
@@ -1140,7 +1140,7 @@
               42
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       },
@@ -1182,7 +1182,7 @@
       "note": "Carrera principal de 5 km a les 20:00. Les proves infantils comencen a les 17:00 amb distàncies segons edat.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "cronorunner": {
             "date": "2026-12-12",
@@ -1192,7 +1192,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       },
@@ -1224,7 +1224,7 @@
       "note": "Carrera de 8 km a les 18:30. L’opció reservada a participants del circuit és la mateixa prova, no una distància addicional.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "sportmaniacs": {
             "date": "2026-12-12",
@@ -1233,7 +1233,7 @@
               8
             ],
             "location": "Tous",
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -1266,7 +1266,7 @@
       "verifiedAt": "2026-11-23",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "mychip": {
             "date": "2026-12-13",
@@ -1276,7 +1276,7 @@
               21.64
             ],
             "location": "Calle Dr Miguel Vivó",
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -1308,7 +1308,7 @@
       "note": "Trail de 20 km i Sprint Trail d’11 km, amb eixida publicada a les 09:00.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "sportmaniacs": {
             "date": "2026-12-13",
@@ -1318,7 +1318,7 @@
               20
             ],
             "location": "Algar de Palancia",
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -1363,7 +1363,7 @@
       "note": "10 km homologats. El reglament deixa el punt exacte d’eixida pendent d’aprovació; consulta’l abans de desplaçar-te.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "vcr": {
             "date": "2026-12-13",
@@ -1372,7 +1372,7 @@
               10
             ],
             "location": "Carrer del Moll de la Duana",
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           },
           "fdm": {
             "date": "2026-12-13",
@@ -1381,7 +1381,7 @@
               10
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           },
           "sportmaniacs": {
             "date": "2026-12-13",
@@ -1390,7 +1390,7 @@
               10
             ],
             "location": "Valencia",
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -1421,7 +1421,7 @@
       "note": "Prova de 10 km del Circuit Vall de Segó. L’abonament del circuit no es compta com una altra carrera.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "sportmaniacs": {
             "date": "2026-12-13",
@@ -1430,7 +1430,7 @@
               10
             ],
             "location": "Quart de les Valls",
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -1470,7 +1470,7 @@
       "note": "Carrera de 10 km. La marxa de 7,2 km és una modalitat diferenciada i no es compta com a carrera.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "sportmaniacs": {
             "date": "2026-12-13",
@@ -1479,7 +1479,7 @@
               10
             ],
             "location": "Picassent",
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           },
           "runcancer": {
             "date": "2026-12-13",
@@ -1488,7 +1488,7 @@
               10
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -1521,7 +1521,7 @@
       "verifiedAt": "2026-11-30",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "mychip": {
             "date": "2026-12-19",
@@ -1531,7 +1531,7 @@
               22
             ],
             "location": "Plaza Mayor",
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -1562,7 +1562,7 @@
       "note": "Carrera principal de 5 km a les 18:00. Infantils de 0,5 i 1 km a les 17:30.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "cronorunner": {
             "date": "2026-12-19",
@@ -1571,7 +1571,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -1611,7 +1611,7 @@
       "note": "Prova principal de 5 km a les 18:30. Les categories infantils tenen distàncies i horaris propis.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "cronorunner": {
             "date": "2026-12-19",
@@ -1624,7 +1624,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -1661,7 +1661,7 @@
       "note": "La fitxa publica les 09:30 i categories Quarta (etiquetada 10KM) i Mitja. Consulta la distància exacta de la Quarta i els horaris de cada modalitat amb l’organització.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "rockthesport": {
             "date": "2026-12-20",
@@ -1670,7 +1670,7 @@
               21.0975
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           },
           "mychip": {
             "date": "2026-12-20",
@@ -1680,7 +1680,7 @@
               21.097
             ],
             "location": "Calle Jaume I",
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -1712,7 +1712,7 @@
       "verifiedAt": "2026-11-25",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "cronorunner": {
             "date": "2026-12-20",
@@ -1721,7 +1721,7 @@
               4.21
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -1753,7 +1753,7 @@
       "verifiedAt": "2026-11-23",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "cronorunner": {
             "date": "2026-12-20",
@@ -1762,7 +1762,7 @@
               11.6
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -1793,7 +1793,7 @@
       "note": "10K a les 10:00. Les categories infantils i el dorsal zero són opcions diferenciades de la prova principal.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "cronorunner": {
             "date": "2026-12-20",
@@ -1804,7 +1804,7 @@
               10
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -1839,7 +1839,7 @@
       "note": "La fitxa de Runática confirma 5 km i eixida a les 10:30.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "runatica": {
             "date": "2026-12-20",
@@ -1848,7 +1848,52 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
+          }
+        }
+      }
+    },
+    {
+      "id": "auto-cronorunner-36415c6af094",
+      "name": "I San Silvestre Benifaió 2026",
+      "date": "2026-12-20",
+      "time": "11:00",
+      "town": "Benifaió",
+      "lat": 39.284,
+      "lon": -0.425,
+      "location": "Benifaió; consulta l’eixida en la convocatòria",
+      "distances": [
+        0.5,
+        1,
+        5
+      ],
+      "type": "popular",
+      "sourceIds": [
+        "cronorunner"
+      ],
+      "sources": [
+        {
+          "label": "cronorunner · convocatòria",
+          "url": "https://inscripciones.cronorunner.com/evento/i-san-silvestre-benifaio-2026"
+        }
+      ],
+      "url": "https://inscripciones.cronorunner.com/evento/i-san-silvestre-benifaio-2026",
+      "note": "5k: 5 km (11:30) · 9 a 12 anys: 1 km (11:00) · 4 a 8 anys: 0.5 km (11:00)",
+      "verifiedAt": "2026-12-02",
+      "verification": "automatic",
+      "automation": {
+        "checkedAt": "2026-12-02T09:27:21.700Z",
+        "observations": {
+          "cronorunner": {
+            "date": "2026-12-20",
+            "time": "11:00",
+            "distances": [
+              0.5,
+              1,
+              5
+            ],
+            "location": null,
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -1880,7 +1925,7 @@
       "verifiedAt": "2026-11-23",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "multiesport": {
             "date": "2026-12-26",
@@ -1889,7 +1934,7 @@
               3.3
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -1929,7 +1974,7 @@
       "note": "Carrera de 10 km a les 09:00. La marxa de 3 km ix a les 10:00.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "sportmaniacs": {
             "date": "2026-12-27",
@@ -1938,7 +1983,7 @@
               10
             ],
             "location": "Alcàsser",
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           },
           "runcancer": {
             "date": "2026-12-27",
@@ -1947,7 +1992,7 @@
               10
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -1979,7 +2024,7 @@
       "note": "Carreres de 10 i 20 km a les 09:00. S’exclou la caminada de 10 km de les 09:02.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "sportmaniacs": {
             "date": "2026-12-27",
@@ -1989,7 +2034,7 @@
               20
             ],
             "location": "Barx; consulta el punt d’eixida en la convocatòria",
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -2021,7 +2066,7 @@
       "verifiedAt": "2026-12-02",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "cronorunner": {
             "date": "2026-12-27",
@@ -2030,7 +2075,7 @@
               4.5
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -2062,7 +2107,7 @@
       "verifiedAt": "2026-11-13",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "sportmaniacs": {
             "date": "2026-12-28",
@@ -2071,7 +2116,7 @@
               5
             ],
             "location": "Albuixech",
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -2103,7 +2148,7 @@
       "verifiedAt": "2026-12-02",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "cronorunner": {
             "date": "2026-12-28",
@@ -2112,7 +2157,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -2144,7 +2189,7 @@
       "verifiedAt": "2026-11-19",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "toprun": {
             "date": "2026-12-28",
@@ -2153,7 +2198,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -2185,7 +2230,7 @@
       "verifiedAt": "2026-11-11",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "cronorunner": {
             "date": "2026-12-29",
@@ -2194,7 +2239,7 @@
               3.08
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -2254,7 +2299,7 @@
       "verifiedAt": "2026-11-13",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "runatica": {
             "date": "2026-12-31",
@@ -2265,7 +2310,7 @@
               6
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -2298,7 +2343,7 @@
       "verifiedAt": "2026-11-26",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "cronorunner": {
             "date": "2026-12-31",
@@ -2308,7 +2353,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -2340,7 +2385,7 @@
       "note": "Modalitats de 7 i 15 km a les 10:00. Xeraco es troba dins dels 50 km en línia recta des de Catarroja.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "crono4sports": {
             "date": "2027-01-06",
@@ -2350,7 +2395,7 @@
               15
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -2384,7 +2429,7 @@
       "verifiedAt": "2026-11-23",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "sportmaniacs": {
             "date": "2027-01-10",
@@ -2395,7 +2440,7 @@
               44
             ],
             "location": "Canals; consulta el punt d’eixida en la convocatòria",
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -2428,7 +2473,7 @@
       "verifiedAt": "2026-11-23",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "sportmaniacs": {
             "date": "2027-01-10",
@@ -2438,7 +2483,7 @@
               10.6
             ],
             "location": "Sagunto/Sagunt",
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -2479,7 +2524,7 @@
       "note": "Horaris diferents: 5K a les 08:15 i 10K a les 09:30. El calendari descarregat inclou els dos horaris en la descripció.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "vcr": {
             "date": "2027-01-10",
@@ -2488,7 +2533,7 @@
               10
             ],
             "location": "Passeig de l&#039;Albereda",
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           },
           "fdm": {
             "date": "2027-01-10",
@@ -2498,7 +2543,7 @@
               10
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       },
@@ -2540,7 +2585,7 @@
       "verifiedAt": "2026-11-13",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "cronorunner": {
             "date": "2027-01-16",
@@ -2549,7 +2594,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -2582,7 +2627,7 @@
       "verifiedAt": "2026-11-17",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "cronorunner": {
             "date": "2027-01-17",
@@ -2592,7 +2637,7 @@
               5.8
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -2624,7 +2669,7 @@
       "note": "Rodeno Sky de 25 km a les 09:00 i Arrels d’11 km a les 09:30.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "sportmaniacs": {
             "date": "2027-01-17",
@@ -2634,7 +2679,7 @@
               25
             ],
             "location": "Puçol",
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       },
@@ -2679,7 +2724,7 @@
       "verifiedAt": "2026-11-13",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "cronorunner": {
             "date": "2027-01-24",
@@ -2691,7 +2736,7 @@
               28
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -2724,7 +2769,7 @@
       "verifiedAt": "2026-12-02",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "sportmaniacs": {
             "date": "2027-01-24",
@@ -2734,7 +2779,7 @@
               19
             ],
             "location": "Sumacàrcer",
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -2767,7 +2812,7 @@
       "verifiedAt": "2026-11-27",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "sportmaniacs": {
             "date": "2027-01-31",
@@ -2777,7 +2822,7 @@
               21
             ],
             "location": "Albalat dels Tarongers",
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -2808,7 +2853,7 @@
       "note": "XXVIII edició. La plataforma publica data, modalitat 21K i eixida a les 09:30.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "runatica": {
             "date": "2027-01-31",
@@ -2817,7 +2862,7 @@
               21
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -2848,7 +2893,7 @@
       "note": "10 km amb eixida publicada a les 10:00.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "multiesport": {
             "date": "2027-01-31",
@@ -2857,7 +2902,7 @@
               10
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -2891,7 +2936,7 @@
       "verifiedAt": "2026-11-24",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "sportmaniacs": {
             "date": "2027-02-07",
@@ -2902,7 +2947,7 @@
               40
             ],
             "location": "Llosa de Ranes (la)",
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -2934,7 +2979,7 @@
       "verifiedAt": "2026-11-23",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "multiesport": {
             "date": "2027-02-07",
@@ -2943,7 +2988,7 @@
               13.5
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -2980,7 +3025,7 @@
       "note": "Trail de 21 km a les 09:00, Sprinttrail de 15 km a les 09:15 i iniciació de 10,5 km a les 09:30. S’exclou la marxa de 10,5 km. Consulta l’accés a la base i el reglament de l’edició.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "cronorunner": {
             "date": "2027-02-07",
@@ -2991,7 +3036,7 @@
               21
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -3027,7 +3072,7 @@
       "note": "Carrera de categoria femenina amb 10 km homologats. L’edició de 2027 es trasllada al mes de febrer.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "sportmaniacs": {
             "date": "2027-02-21",
@@ -3036,7 +3081,7 @@
               10
             ],
             "location": "Valencia",
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           },
           "fdm": {
             "date": "2027-02-21",
@@ -3045,7 +3090,7 @@
               10
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -3081,7 +3126,7 @@
       "note": "Modalitats de 21 i 42 km, amb eixida publicada a les 07:00. Confirma els detalls de cada recorregut en el reglament.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "toprun": {
             "date": "2027-02-28",
@@ -3091,7 +3136,7 @@
               42
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -3124,7 +3169,7 @@
       "verifiedAt": "2026-11-23",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "runatica": {
             "date": "2027-02-28",
@@ -3134,7 +3179,7 @@
               20
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -3165,7 +3210,7 @@
       "note": "La fitxa publica 21.097 metres i eixida a les 10:00.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "crono4sports": {
             "date": "2027-02-28",
@@ -3174,7 +3219,7 @@
               21.097
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -3206,7 +3251,7 @@
       "verifiedAt": "2026-11-23",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "multiesport": {
             "date": "2027-03-07",
@@ -3215,7 +3260,7 @@
               20.5
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -3252,7 +3297,7 @@
       "note": "Dos recorreguts publicats: 15 km homologats i 7,5 km.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "vcr": {
             "date": "2027-04-25",
@@ -3262,7 +3307,7 @@
               15
             ],
             "location": "Avinguda de I&#039;Enginyer Manuel Soto 14",
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           },
           "fdm": {
             "date": "2027-04-25",
@@ -3272,7 +3317,7 @@
               15
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -3305,7 +3350,7 @@
       "verifiedAt": "2026-11-21",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "sportmaniacs": {
             "date": "2027-05-01",
@@ -3315,7 +3360,7 @@
               10
             ],
             "location": "Museros",
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -3351,7 +3396,7 @@
       "note": "Modalitats de 5 i 10 km. Participació per equips d’empresa subjecta a les condicions de l’organització; consulta els requisits i l’eixida de 2027.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "fdm": {
             "date": "2027-05-02",
@@ -3361,7 +3406,7 @@
               10
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -3393,7 +3438,7 @@
       "verifiedAt": "2026-11-30",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "sportmaniacs": {
             "date": "2027-07-03",
@@ -3402,7 +3447,7 @@
               9
             ],
             "location": "Anna",
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -3442,7 +3487,7 @@
       "note": "Data publicada per AIMS. Accés a dorsals amb període de fidelitat i sorteig. Hora pendent de verificar.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "observations": {
           "fdm": {
             "date": "2027-10-24",
@@ -3451,7 +3496,7 @@
               21.0975
             ],
             "location": null,
-            "checkedAt": "2026-12-01T23:48:09.148Z"
+            "checkedAt": "2026-12-02T09:27:21.700Z"
           }
         }
       }
@@ -3485,24 +3530,24 @@
   },
   "manualReviewAt": "2026-11-08",
   "sync": {
-    "checkedAt": "2026-12-01T23:48:09.148Z",
+    "checkedAt": "2026-12-02T09:27:21.700Z",
     "status": "ok",
-    "lastSuccessfulAt": "2026-12-01T23:48:09.148Z",
+    "lastSuccessfulAt": "2026-12-02T09:27:21.700Z",
     "sources": [
       {
         "id": "cronorunner",
         "name": "Cronorunner",
         "status": "ok",
-        "checkedAt": "2026-12-01T23:48:09.148Z",
-        "read": 23,
-        "eligible": 14,
+        "checkedAt": "2026-12-02T09:27:21.700Z",
+        "read": 24,
+        "eligible": 15,
         "errors": 0
       },
       {
         "id": "sportmaniacs",
         "name": "Sportmaniacs",
         "status": "ok",
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "read": 21,
         "eligible": 17,
         "errors": 0
@@ -3511,7 +3556,7 @@
         "id": "runatica",
         "name": "Runática",
         "status": "ok",
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "read": 14,
         "eligible": 4,
         "errors": 0
@@ -3520,7 +3565,7 @@
         "id": "multiesport",
         "name": "Multiesport",
         "status": "ok",
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "read": 14,
         "eligible": 4,
         "errors": 0
@@ -3529,7 +3574,7 @@
         "id": "crono4sports",
         "name": "Crono4Sports",
         "status": "ok",
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "read": 22,
         "eligible": 2,
         "errors": 0
@@ -3538,7 +3583,7 @@
         "id": "toprun",
         "name": "TopRun",
         "status": "ok",
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "read": 2,
         "eligible": 2,
         "errors": 0
@@ -3547,7 +3592,7 @@
         "id": "vcr",
         "name": "Valencia Ciudad del Running",
         "status": "ok",
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "read": 9,
         "eligible": 6,
         "errors": 0
@@ -3556,7 +3601,7 @@
         "id": "fdm",
         "name": "Fundació Esportiva Municipal",
         "status": "ok",
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "read": 12,
         "eligible": 9,
         "errors": 0
@@ -3565,7 +3610,7 @@
         "id": "runcancer",
         "name": "RunCáncer",
         "status": "ok",
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "read": 3,
         "eligible": 2,
         "errors": 0
@@ -3574,7 +3619,7 @@
         "id": "rockthesport",
         "name": "RockTheSport",
         "status": "ok",
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "read": 2,
         "eligible": 1,
         "errors": 0
@@ -3583,13 +3628,13 @@
         "id": "mychip",
         "name": "Mychip",
         "status": "ok",
-        "checkedAt": "2026-12-01T23:48:09.148Z",
+        "checkedAt": "2026-12-02T09:27:21.700Z",
         "read": 7,
         "eligible": 4,
         "errors": 0
       }
     ],
-    "changes": 3,
+    "changes": 1,
     "pending": 15
   },
   "automaticPending": [
