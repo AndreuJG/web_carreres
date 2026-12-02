@@ -1,4 +1,12 @@
 {
   "catalog": "11773a15a82a59f5088e31b537d176d7c5d905e5",
-  "lastSentDay": "2026-12-01"
+  "lastSentDay": "2026-12-01",
+  "pending": {
+    "catalog": "64279e665e331b9c61b886e466d5a4eadc29dd56",
+    "parts": [
+      {
+        "text": "<b>Novetats de Córrer a prop · 02/12/2026</b>\n\n<b>Nova carrera</b> · <a href=\"https://inscripciones.cronorunner.com/evento/i-san-silvestre-benifaio-2026\">I San Silvestre Benifaió 2026</a>\nBenifaió · 20/12/2026 · 0,5 / 1 / 5 km\n\n<b>Nova carrera</b> · <a href=\"https://inscripciones.cronorunner.com/evento/x-sant-silvestre-de-montserrat-2026\">X Sant Silvestre de Montserrat 2026</a>\nMonserrat · 27/12/2026 · 4,5 km\n\n<b>Nova carrera</b> · <a href=\"https://inscripciones.cronorunner.com/evento/x-sant-silvestre-ciutat-de-carlet\">X Sant Silvestre Ciutat de Carlet</a>\nCarlet · 28/12/2026 · 5 km\n\n<b>Nova carrera</b> · <a href=\"https://sportmaniacs.com/es/races/sumatrail\">SUMATRAIL</a>\nSumacàrcer · 24/01/2027 · 12 / 19 km\n\n<b>Estat de l’actualització</b>\n\nConsulta completada\n2/12/26 10:27 · hora de València\n\n<a href=\"https://carreresprop.vercel.app/\">Consulta l’agenda</a>"
+      }
+    ]
+  }
 }
