@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-03T04:56:30.232Z",
+  "checkedAt": "2026-12-03T09:27:19.846Z",
   "today": "2026-12-03",
   "status": "ok",
   "window": {
@@ -240,7 +240,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-03T04:56:30.232Z",
+      "checkedAt": "2026-12-03T09:27:19.846Z",
       "status": "ok",
       "catalogEntries": 18,
       "read": 24,
@@ -550,7 +550,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-03T04:56:30.232Z",
+      "checkedAt": "2026-12-03T09:27:19.846Z",
       "status": "ok",
       "catalogEntries": 29,
       "read": 21,
@@ -870,7 +870,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-03T04:56:30.232Z",
+      "checkedAt": "2026-12-03T09:27:19.846Z",
       "status": "ok",
       "catalogEntries": 15,
       "read": 14,
@@ -1073,7 +1073,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-03T04:56:30.232Z",
+      "checkedAt": "2026-12-03T09:27:19.846Z",
       "status": "ok",
       "catalogEntries": 10,
       "read": 14,
@@ -1247,7 +1247,7 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-03T04:56:30.232Z",
+      "checkedAt": "2026-12-03T09:27:19.846Z",
       "status": "ok",
       "catalogEntries": 25,
       "read": 22,
@@ -1500,7 +1500,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-03T04:56:30.232Z",
+      "checkedAt": "2026-12-03T09:27:19.846Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 2,
@@ -1535,7 +1535,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-03T04:56:30.232Z",
+      "checkedAt": "2026-12-03T09:27:19.846Z",
       "status": "ok",
       "catalogEntries": 9,
       "read": 9,
@@ -1654,7 +1654,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-03T04:56:30.232Z",
+      "checkedAt": "2026-12-03T09:27:19.846Z",
       "status": "ok",
       "catalogEntries": 11,
       "read": 12,
@@ -1802,7 +1802,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-03T04:56:30.232Z",
+      "checkedAt": "2026-12-03T09:27:19.846Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 3,
@@ -1848,7 +1848,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-03T04:56:30.232Z",
+      "checkedAt": "2026-12-03T09:27:19.846Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -1883,7 +1883,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-03T04:56:30.232Z",
+      "checkedAt": "2026-12-03T09:27:19.846Z",
       "status": "ok",
       "catalogEntries": 8,
       "read": 7,
