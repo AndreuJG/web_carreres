@@ -1,23 +1,15 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-02T09:27:21.700Z",
-  "today": "2026-12-02",
+  "checkedAt": "2026-12-03T04:56:30.232Z",
+  "today": "2026-12-03",
   "status": "ok",
   "window": {
-    "after": "2026-12-02",
-    "through": "2027-12-02",
+    "after": "2026-12-03",
+    "through": "2027-12-03",
     "province": "46",
     "radiusKm": null
   },
-  "changes": [
-    {
-      "kind": "added",
-      "id": "auto-cronorunner-36415c6af094",
-      "name": "I San Silvestre Benifaió 2026",
-      "url": "https://inscripciones.cronorunner.com/evento/i-san-silvestre-benifaio-2026",
-      "source": "cronorunner"
-    }
-  ],
+  "changes": [],
   "pending": [
     {
       "name": "VIII Trail Kids 3 Pics Vilamarxant",
@@ -248,7 +240,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-02T09:27:21.700Z",
+      "checkedAt": "2026-12-03T04:56:30.232Z",
       "status": "ok",
       "catalogEntries": 18,
       "read": 24,
@@ -417,6 +409,19 @@
           "status": "eligible"
         },
         {
+          "url": "https://inscripciones.cronorunner.com/evento/i-san-silvestre-benifaio-2026",
+          "name": "I San Silvestre Benifaió 2026",
+          "date": "2026-12-20",
+          "town": "Benifaió",
+          "distances": [
+            0.5,
+            1,
+            5
+          ],
+          "time": "11:00",
+          "status": "eligible"
+        },
+        {
           "url": "https://inscripciones.cronorunner.com/evento/x-sant-silvestre-de-montserrat-2026",
           "name": "X Sant Silvestre de Montserrat 2026",
           "date": "2026-12-27",
@@ -512,19 +517,6 @@
           "status": "eligible"
         },
         {
-          "url": "https://inscripciones.cronorunner.com/evento/i-san-silvestre-benifaio-2026",
-          "name": "I San Silvestre Benifaió 2026",
-          "date": "2026-12-20",
-          "town": "Benifaió",
-          "distances": [
-            0.5,
-            1,
-            5
-          ],
-          "time": "11:00",
-          "status": "eligible"
-        },
-        {
           "url": "https://inscripciones.cronorunner.com/evento/trailkids",
           "name": "VIII Trail Kids 3 Pics Vilamarxant",
           "date": "2027-01-23",
@@ -558,7 +550,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-02T09:27:21.700Z",
+      "checkedAt": "2026-12-03T04:56:30.232Z",
       "status": "ok",
       "catalogEntries": 29,
       "read": 21,
@@ -790,12 +782,6 @@
           "status": "eligible"
         },
         {
-          "url": "https://sportmaniacs.com/es/races/circuit-vall-de-sego-carreres-populars-2026",
-          "name": "CIRCUIT VALL DE SEGO CARRERES POPULARS 2026",
-          "status": "excluded",
-          "reason": "Modalitat o abonament exclòs"
-        },
-        {
           "url": "https://sportmaniacs.com/es/races/san-silvestre-gilet-2026",
           "name": "SAN SILVESTRE GILET 2026",
           "date": "2026-12-31",
@@ -806,6 +792,12 @@
           "reason": "Distància de carrera sense confirmar"
         },
         {
+          "url": "https://sportmaniacs.com/es/races/circuit-vall-de-sego-carreres-populars-2026",
+          "name": "CIRCUIT VALL DE SEGO CARRERES POPULARS 2026",
+          "status": "excluded",
+          "reason": "Modalitat o abonament exclòs"
+        },
+        {
           "url": "https://sportmaniacs.com/es/races/cursa-xtrem-almenara-i-la-marxa-al-castell-2027",
           "name": "Cursa Xtrem Almenara i la Marxa al Castell 2027",
           "status": "excluded",
@@ -813,9 +805,9 @@
         },
         {
           "url": "https://sportmaniacs.com/es/races/san-silvestre-onda-2026",
-          "name": "SAN SILVESTRE ONDA 2026",
+          "name": "SAN SILVESTRE ONDA MARCHA SOLIDARIA",
           "status": "excluded",
-          "reason": "Fora de la província"
+          "reason": "Modalitat o abonament exclòs"
         },
         {
           "url": "https://sportmaniacs.com/es/races/xv-san-silvestre-dorpesa",
@@ -836,14 +828,14 @@
           "reason": "Fora de la província"
         },
         {
-          "url": "https://sportmaniacs.com/es/races/viii-san-silvestre-les-ferreries",
-          "name": "VIII TRAIL SAN SILVESTRE LES FERRERIES",
+          "url": "https://sportmaniacs.com/es/races/xiv-san-silvestre-de-montatildea-sot-de-ferrer",
+          "name": "XIV SAN SILVESTRE DE MONTAÑA SOT DE FERRER",
           "status": "excluded",
           "reason": "Fora de la província"
         },
         {
-          "url": "https://sportmaniacs.com/es/races/xiv-san-silvestre-de-montatildea-sot-de-ferrer",
-          "name": "XIV SAN SILVESTRE DE MONTAÑA SOT DE FERRER",
+          "url": "https://sportmaniacs.com/es/races/viii-san-silvestre-les-ferreries",
+          "name": "VIII TRAIL SAN SILVESTRE LES FERRERIES",
           "status": "excluded",
           "reason": "Fora de la província"
         },
@@ -878,7 +870,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-02T09:27:21.700Z",
+      "checkedAt": "2026-12-03T04:56:30.232Z",
       "status": "ok",
       "catalogEntries": 15,
       "read": 14,
@@ -1081,7 +1073,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-02T09:27:21.700Z",
+      "checkedAt": "2026-12-03T04:56:30.232Z",
       "status": "ok",
       "catalogEntries": 10,
       "read": 14,
@@ -1255,7 +1247,7 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-02T09:27:21.700Z",
+      "checkedAt": "2026-12-03T04:56:30.232Z",
       "status": "ok",
       "catalogEntries": 25,
       "read": 22,
@@ -1508,7 +1500,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-02T09:27:21.700Z",
+      "checkedAt": "2026-12-03T04:56:30.232Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 2,
@@ -1543,7 +1535,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-02T09:27:21.700Z",
+      "checkedAt": "2026-12-03T04:56:30.232Z",
       "status": "ok",
       "catalogEntries": 9,
       "read": 9,
@@ -1662,7 +1654,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-02T09:27:21.700Z",
+      "checkedAt": "2026-12-03T04:56:30.232Z",
       "status": "ok",
       "catalogEntries": 11,
       "read": 12,
@@ -1810,7 +1802,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-02T09:27:21.700Z",
+      "checkedAt": "2026-12-03T04:56:30.232Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 3,
@@ -1856,7 +1848,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-02T09:27:21.700Z",
+      "checkedAt": "2026-12-03T04:56:30.232Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -1891,7 +1883,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-02T09:27:21.700Z",
+      "checkedAt": "2026-12-03T04:56:30.232Z",
       "status": "ok",
       "catalogEntries": 8,
       "read": 7,
