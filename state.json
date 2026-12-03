@@ -1,4 +1,12 @@
 {
   "catalog": "64279e665e331b9c61b886e466d5a4eadc29dd56",
-  "lastSentDay": "2026-12-02"
+  "lastSentDay": "2026-12-02",
+  "pending": {
+    "catalog": "933654fd06ee3f65e732b869bcc07b9696b02ab5",
+    "parts": [
+      {
+        "text": "<b>Resum diari de Córrer a prop · 03/12/2026</b>\n\nHui no hi ha novetats detectades en l’agenda.\n\nConsulta completada\n3/12/26 10:27 · hora de València\n\n<a href=\"https://carreresprop.vercel.app/\">Consulta l’agenda</a>"
+      }
+    ]
+  }
 }
