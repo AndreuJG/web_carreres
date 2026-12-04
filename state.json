@@ -1,4 +1,12 @@
 {
   "catalog": "933654fd06ee3f65e732b869bcc07b9696b02ab5",
-  "lastSentDay": "2026-12-03"
+  "lastSentDay": "2026-12-03",
+  "pending": {
+    "catalog": "4bd48d242d1aadf6d0bda0025bfe08b9a8fcc6c9",
+    "parts": [
+      {
+        "text": "<b>Novetats de Córrer a prop · 04/12/2026</b>\n\n<b>Nova carrera</b> · <a href=\"https://www.toprun.es/eventos/san-silvestre-moncada-2026\">San Silvestre de Moncada</a>\nMoncada · 27/12/2026 · 5 km\n\n<b>Estat de l’actualització</b>\n\nConsulta completada\n4/12/26 10:27 · hora de València\n\n<a href=\"https://carreresprop.vercel.app/\">Consulta l’agenda</a>"
+      }
+    ]
+  }
 }
