@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-05T09:27:19.799Z",
+  "checkedAt": "2026-12-05T14:17:17.364Z",
   "today": "2026-12-05",
   "status": "ok",
   "window": {
@@ -9,15 +9,7 @@
     "province": "46",
     "radiusKm": null
   },
-  "changes": [
-    {
-      "kind": "added",
-      "id": "auto-cronorunner-c08351671d57",
-      "name": "Gala circuit Caixa Popular l'Horta sud 2026",
-      "url": "https://inscripciones.cronorunner.com/evento/gala-circuit-caixa-popular-l-horta-sud-2026",
-      "source": "cronorunner"
-    }
-  ],
+  "changes": [],
   "pending": [
     {
       "name": "VIII Trail Kids 3 Pics Vilamarxant",
@@ -259,7 +251,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-05T09:27:19.799Z",
+      "checkedAt": "2026-12-05T14:17:17.364Z",
       "status": "ok",
       "catalogEntries": 19,
       "read": 25,
@@ -523,6 +515,17 @@
           "status": "eligible"
         },
         {
+          "url": "https://inscripciones.cronorunner.com/evento/gala-circuit-caixa-popular-l-horta-sud-2026",
+          "name": "Gala circuit Caixa Popular l'Horta sud 2026",
+          "date": "2027-02-05",
+          "town": "Alaquàs",
+          "distances": [
+            0.001
+          ],
+          "time": "18:00",
+          "status": "eligible"
+        },
+        {
           "url": "https://inscripciones.cronorunner.com/evento/carrera-lusitania",
           "name": "XVI Carrera Regimiento \"Lusitania\"",
           "date": "2027-02-07",
@@ -559,17 +562,6 @@
           "reason": "Modalitat exclosa o abonament de circuit"
         },
         {
-          "url": "https://inscripciones.cronorunner.com/evento/gala-circuit-caixa-popular-l-horta-sud-2026",
-          "name": "Gala circuit Caixa Popular l'Horta sud 2026",
-          "date": "2027-02-05",
-          "town": "Alaquàs",
-          "distances": [
-            0.001
-          ],
-          "time": "18:00",
-          "status": "eligible"
-        },
-        {
           "url": "https://inscripciones.cronorunner.com/evento/carrera-vertical-gran-hotel-bali-2027",
           "name": "Subida Vertical Gran Hotel Bali 2027",
           "status": "excluded",
@@ -580,7 +572,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-05T09:27:19.799Z",
+      "checkedAt": "2026-12-05T14:17:17.364Z",
       "status": "ok",
       "catalogEntries": 30,
       "read": 23,
@@ -918,7 +910,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-05T09:27:19.799Z",
+      "checkedAt": "2026-12-05T14:17:17.364Z",
       "status": "ok",
       "catalogEntries": 15,
       "read": 14,
@@ -1121,7 +1113,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-05T09:27:19.799Z",
+      "checkedAt": "2026-12-05T14:17:17.364Z",
       "status": "ok",
       "catalogEntries": 10,
       "read": 14,
@@ -1295,7 +1287,7 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-05T09:27:19.799Z",
+      "checkedAt": "2026-12-05T14:17:17.364Z",
       "status": "ok",
       "catalogEntries": 26,
       "read": 24,
@@ -1562,7 +1554,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-05T09:27:19.799Z",
+      "checkedAt": "2026-12-05T14:17:17.364Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -1608,9 +1600,9 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-05T09:27:19.799Z",
+      "checkedAt": "2026-12-05T14:17:17.364Z",
       "status": "ok",
-      "catalogEntries": 9,
+      "catalogEntries": 8,
       "read": 9,
       "eligible": 4,
       "errors": [],
@@ -1729,7 +1721,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-05T09:27:19.799Z",
+      "checkedAt": "2026-12-05T14:17:17.364Z",
       "status": "ok",
       "catalogEntries": 11,
       "read": 12,
@@ -1879,7 +1871,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-05T09:27:19.799Z",
+      "checkedAt": "2026-12-05T14:17:17.364Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 3,
@@ -1925,7 +1917,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-05T09:27:19.799Z",
+      "checkedAt": "2026-12-05T14:17:17.364Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -1960,7 +1952,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-05T09:27:19.799Z",
+      "checkedAt": "2026-12-05T14:17:17.364Z",
       "status": "ok",
       "catalogEntries": 8,
       "read": 7,
