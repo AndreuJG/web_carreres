@@ -1,13 +1,4 @@
 {
-  "catalog": "4bd48d242d1aadf6d0bda0025bfe08b9a8fcc6c9",
-  "lastSentDay": "2026-12-04",
-  "pending": {
-    "catalog": "e07065657828fb62c4a130340ec18cf5276f8a63",
-    "parts": [
-      {
-        "text": "<b>Novetats de Córrer a prop · 05/12/2026</b>\n\n<b>Nova carrera</b> · <a href=\"https://inscripciones.cronorunner.com/evento/gala-circuit-caixa-popular-l-horta-sud-2026\">Gala circuit Caixa Popular l'Horta sud 2026</a>\nAlaquàs · 05/02/2027 · 0 km\n\n<b>Estat de l’actualització</b>\n\nConsulta completada\n5/12/26 10:27 · hora de València\n\n<a href=\"https://carreresprop.vercel.app/\">Consulta l’agenda</a>",
-        "messageId": 22
-      }
-    ]
-  }
+  "catalog": "e07065657828fb62c4a130340ec18cf5276f8a63",
+  "lastSentDay": "2026-12-05"
 }
