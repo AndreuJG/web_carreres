@@ -3322,6 +3322,38 @@
       }
     },
     {
+      "id": "platges-del-sud-2027",
+      "name": "I Mitja Marató i 5K Platges del Sud Solidària",
+      "date": "2027-02-28",
+      "time": "09:00",
+      "town": "Miramar",
+      "lat": 38.95036,
+      "lon": -0.14007,
+      "location": "Eixida i meta a Miramar",
+      "distances": [
+        5,
+        21.097
+      ],
+      "type": "solidaria",
+      "sourceIds": [
+        "crono4sports"
+      ],
+      "sources": [
+        {
+          "label": "Platges del Sud · web oficial",
+          "url": "https://www.platgesdelsud.com/"
+        },
+        {
+          "label": "Crono4Sports · fitxa i inscripcions",
+          "url": "https://crono4sports.com/evento/i-mitja-marato-i-5k-de-les-platges-del-sud"
+        }
+      ],
+      "url": "https://crono4sports.com/evento/i-mitja-marato-i-5k-de-les-platges-del-sud",
+      "note": "Primera edició amb una mitja marató de 21,097 km i una cursa de 5 km. La mitja marató passa per Miramar, Piles, Bellreguard, Guardamar de la Safor i Daimús. Consulta l’horari de cada modalitat i la disponibilitat de dorsals a Crono4Sports.",
+      "verifiedAt": "2026-12-05",
+      "verification": "manual"
+    },
+    {
       "id": "auto-multiesport-cefc922235c0",
       "name": "XI TRAIL GEGANTS I CABUTS DE LA FONT DE LA FIGUERA TRAIL",
       "date": "2027-03-07",
@@ -3852,16 +3884,6 @@
         {
           "label": "crono4sports",
           "url": "https://crono4sports.com/evento/km-vertical-gandia-2027"
-        }
-      ]
-    },
-    {
-      "name": "I Mitja Marató i 5K de les platges del sud",
-      "reason": "Distància de carrera sense confirmar",
-      "sources": [
-        {
-          "label": "crono4sports",
-          "url": "https://crono4sports.com/evento/i-mitja-marato-i-5k-de-les-platges-del-sud"
         }
       ]
     },
