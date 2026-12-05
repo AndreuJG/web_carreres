@@ -1,15 +1,23 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-04T09:27:16.257Z",
-  "today": "2026-12-04",
+  "checkedAt": "2026-12-05T09:27:19.799Z",
+  "today": "2026-12-05",
   "status": "ok",
   "window": {
-    "after": "2026-12-04",
-    "through": "2027-12-04",
+    "after": "2026-12-05",
+    "through": "2027-12-05",
     "province": "46",
     "radiusKm": null
   },
-  "changes": [],
+  "changes": [
+    {
+      "kind": "added",
+      "id": "auto-cronorunner-c08351671d57",
+      "name": "Gala circuit Caixa Popular l'Horta sud 2026",
+      "url": "https://inscripciones.cronorunner.com/evento/gala-circuit-caixa-popular-l-horta-sud-2026",
+      "source": "cronorunner"
+    }
+  ],
   "pending": [
     {
       "name": "VIII Trail Kids 3 Pics Vilamarxant",
@@ -251,11 +259,11 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-04T09:27:16.257Z",
+      "checkedAt": "2026-12-05T09:27:19.799Z",
       "status": "ok",
-      "catalogEntries": 18,
-      "read": 24,
-      "eligible": 15,
+      "catalogEntries": 19,
+      "read": 25,
+      "eligible": 16,
       "errors": [],
       "decisions": [
         {
@@ -551,6 +559,17 @@
           "reason": "Modalitat exclosa o abonament de circuit"
         },
         {
+          "url": "https://inscripciones.cronorunner.com/evento/gala-circuit-caixa-popular-l-horta-sud-2026",
+          "name": "Gala circuit Caixa Popular l'Horta sud 2026",
+          "date": "2027-02-05",
+          "town": "Alaquàs",
+          "distances": [
+            0.001
+          ],
+          "time": "18:00",
+          "status": "eligible"
+        },
+        {
           "url": "https://inscripciones.cronorunner.com/evento/carrera-vertical-gran-hotel-bali-2027",
           "name": "Subida Vertical Gran Hotel Bali 2027",
           "status": "excluded",
@@ -561,9 +580,9 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-04T09:27:16.257Z",
+      "checkedAt": "2026-12-05T09:27:19.799Z",
       "status": "ok",
-      "catalogEntries": 31,
+      "catalogEntries": 30,
       "read": 23,
       "eligible": 18,
       "errors": [],
@@ -710,6 +729,18 @@
           "status": "eligible"
         },
         {
+          "url": "https://sportmaniacs.com/es/races/10k-valencia-ibercaja-by-kiprun-2027",
+          "name": "10K VALENCIA IBERCAJA by Kiprun 2027",
+          "date": "2027-01-10",
+          "town": "València",
+          "distances": [
+            5,
+            10
+          ],
+          "time": "08:15",
+          "status": "eligible"
+        },
+        {
           "url": "https://sportmaniacs.com/es/races/vii-picaio-cim-trail-2027",
           "name": "VII PICAIO CIM TRAIL 2027",
           "date": "2027-01-17",
@@ -790,18 +821,6 @@
             9
           ],
           "time": "15:30",
-          "status": "eligible"
-        },
-        {
-          "url": "https://sportmaniacs.com/es/races/10k-valencia-ibercaja-by-kiprun-2027",
-          "name": "10K VALENCIA IBERCAJA by Kiprun 2027",
-          "date": "2027-01-10",
-          "town": "València",
-          "distances": [
-            5,
-            10
-          ],
-          "time": "08:15",
           "status": "eligible"
         },
         {
@@ -893,19 +912,13 @@
           "time": "08:00",
           "status": "excluded",
           "reason": "Fora de la província"
-        },
-        {
-          "url": "https://sportmaniacs.com/es/races/xxi-volta-a-peu-la-vall-dalba-3-pujades-a-lermita",
-          "name": "XXI VOLTA A PEU LA VALL D'ALBA (3 PUJADES A L'ERMITA)",
-          "status": "excluded",
-          "reason": "Fora de la província"
         }
       ]
     },
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-04T09:27:16.257Z",
+      "checkedAt": "2026-12-05T09:27:19.799Z",
       "status": "ok",
       "catalogEntries": 15,
       "read": 14,
@@ -1108,7 +1121,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-04T09:27:16.257Z",
+      "checkedAt": "2026-12-05T09:27:19.799Z",
       "status": "ok",
       "catalogEntries": 10,
       "read": 14,
@@ -1282,10 +1295,10 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-04T09:27:16.257Z",
+      "checkedAt": "2026-12-05T09:27:19.799Z",
       "status": "ok",
       "catalogEntries": 26,
-      "read": 23,
+      "read": 24,
       "eligible": 2,
       "errors": [],
       "decisions": [
@@ -1401,8 +1414,12 @@
         {
           "url": "https://crono4sports.com/evento/cnab-primer-bany-de-lany-solidari-2027",
           "name": "CNAB. Primer Bany de l'any solidari 2027",
+          "date": "2027-01-01",
+          "town": "Barcelona",
+          "distances": [],
+          "time": "12:00",
           "status": "excluded",
-          "reason": "Modalitat o abonament exclòs"
+          "reason": "Modalitat exclosa o abonament de circuit"
         },
         {
           "url": "https://crono4sports.com/evento/xxv-travessia-dhivern-al-port-de-gandia",
@@ -1545,7 +1562,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-04T09:27:16.257Z",
+      "checkedAt": "2026-12-05T09:27:19.799Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -1591,11 +1608,11 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-04T09:27:16.257Z",
+      "checkedAt": "2026-12-05T09:27:19.799Z",
       "status": "ok",
       "catalogEntries": 9,
       "read": 9,
-      "eligible": 6,
+      "eligible": 4,
       "errors": [],
       "decisions": [
         {
@@ -1619,7 +1636,8 @@
             5
           ],
           "time": "09:00",
-          "status": "eligible"
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
           "url": "https://www.valenciaciudaddelrunning.com/evento/mini-maraton-valencia-msc/",
@@ -1632,7 +1650,8 @@
             1.2
           ],
           "time": "11:00",
-          "status": "eligible"
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
           "url": "https://www.valenciaciudaddelrunning.com/evento/maraton-valencia/",
@@ -1710,11 +1729,11 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-04T09:27:16.257Z",
+      "checkedAt": "2026-12-05T09:27:19.799Z",
       "status": "ok",
       "catalogEntries": 11,
       "read": 12,
-      "eligible": 9,
+      "eligible": 7,
       "errors": [],
       "decisions": [
         {
@@ -1726,7 +1745,8 @@
             42.195
           ],
           "time": "09:00",
-          "status": "eligible"
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
           "url": "https://www.fdmvalencia.es/eventos/mini-maraton-valencia-msc-2026/",
@@ -1739,7 +1759,8 @@
             1.2
           ],
           "time": "11:00",
-          "status": "eligible"
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
           "url": "https://www.fdmvalencia.es/eventos/maraton-valencia-trinidad-alfonso-zurich-2026/",
@@ -1858,7 +1879,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-04T09:27:16.257Z",
+      "checkedAt": "2026-12-05T09:27:19.799Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 3,
@@ -1904,7 +1925,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-04T09:27:16.257Z",
+      "checkedAt": "2026-12-05T09:27:19.799Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -1939,7 +1960,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-04T09:27:16.257Z",
+      "checkedAt": "2026-12-05T09:27:19.799Z",
       "status": "ok",
       "catalogEntries": 8,
       "read": 7,
