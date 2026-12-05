@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-05T14:17:17.364Z",
+  "checkedAt": "2026-12-05T18:11:49.210Z",
   "today": "2026-12-05",
   "status": "ok",
   "window": {
@@ -132,16 +132,6 @@
       ]
     },
     {
-      "name": "I Mitja Marató i 5K de les platges del sud",
-      "reason": "Distància de carrera sense confirmar",
-      "sources": [
-        {
-          "label": "crono4sports",
-          "url": "https://crono4sports.com/evento/i-mitja-marato-i-5k-de-les-platges-del-sud"
-        }
-      ]
-    },
-    {
       "name": "San Silvestre Solidaria Carpesa",
       "reason": "Distància de carrera sense confirmar",
       "sources": [
@@ -251,7 +241,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-05T14:17:17.364Z",
+      "checkedAt": "2026-12-05T18:11:49.210Z",
       "status": "ok",
       "catalogEntries": 19,
       "read": 25,
@@ -572,7 +562,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-05T14:17:17.364Z",
+      "checkedAt": "2026-12-05T18:11:49.210Z",
       "status": "ok",
       "catalogEntries": 30,
       "read": 23,
@@ -910,7 +900,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-05T14:17:17.364Z",
+      "checkedAt": "2026-12-05T18:11:49.210Z",
       "status": "ok",
       "catalogEntries": 15,
       "read": 14,
@@ -1113,7 +1103,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-05T14:17:17.364Z",
+      "checkedAt": "2026-12-05T18:11:49.210Z",
       "status": "ok",
       "catalogEntries": 10,
       "read": 14,
@@ -1287,11 +1277,11 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-05T14:17:17.364Z",
+      "checkedAt": "2026-12-05T18:11:49.210Z",
       "status": "ok",
       "catalogEntries": 26,
       "read": 24,
-      "eligible": 2,
+      "eligible": 3,
       "errors": [],
       "decisions": [
         {
@@ -1315,6 +1305,18 @@
             21.097
           ],
           "time": "10:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://crono4sports.com/evento/i-mitja-marato-i-5k-de-les-platges-del-sud",
+          "name": "I Mitja Marató i 5K de les platges del sud",
+          "date": "2027-02-28",
+          "town": "Miramar",
+          "distances": [
+            5,
+            21.097
+          ],
+          "time": "09:00",
           "status": "eligible"
         },
         {
@@ -1454,16 +1456,6 @@
           "reason": "Modalitat exclosa o abonament de circuit"
         },
         {
-          "url": "https://crono4sports.com/evento/i-mitja-marato-i-5k-de-les-platges-del-sud",
-          "name": "I Mitja Marató i 5K de les platges del sud",
-          "date": "2027-02-28",
-          "town": "Miramar",
-          "distances": [],
-          "time": "09:00",
-          "status": "excluded",
-          "reason": "Distància de carrera sense confirmar"
-        },
-        {
           "url": "https://crono4sports.com/evento/talents-hybrid-games-26",
           "name": "Talents Hybrid Games",
           "date": "2027-03-13",
@@ -1554,7 +1546,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-05T14:17:17.364Z",
+      "checkedAt": "2026-12-05T18:11:49.210Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -1600,7 +1592,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-05T14:17:17.364Z",
+      "checkedAt": "2026-12-05T18:11:49.210Z",
       "status": "ok",
       "catalogEntries": 8,
       "read": 9,
@@ -1721,7 +1713,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-05T14:17:17.364Z",
+      "checkedAt": "2026-12-05T18:11:49.210Z",
       "status": "ok",
       "catalogEntries": 11,
       "read": 12,
@@ -1871,7 +1863,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-05T14:17:17.364Z",
+      "checkedAt": "2026-12-05T18:11:49.210Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 3,
@@ -1917,7 +1909,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-05T14:17:17.364Z",
+      "checkedAt": "2026-12-05T18:11:49.210Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -1952,9 +1944,9 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-05T14:17:17.364Z",
+      "checkedAt": "2026-12-05T18:11:49.210Z",
       "status": "ok",
-      "catalogEntries": 8,
+      "catalogEntries": 7,
       "read": 7,
       "eligible": 4,
       "errors": [],
@@ -2043,12 +2035,6 @@
           ],
           "time": "09:30",
           "status": "eligible"
-        },
-        {
-          "url": "https://www.mychip.es/e/iii-trail-nocturno-cabeco-dor-busot",
-          "name": "III Trail Nocturno Cabeço D'Or, Busot",
-          "status": "excluded",
-          "reason": "Fora de la província"
         },
         {
           "url": "https://www.mychip.es/e/sprint-trail-la-mola-calp-9e-circuit-trail-marina-2627",
