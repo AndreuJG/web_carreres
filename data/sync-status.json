@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-06T09:27:17.840Z",
+  "checkedAt": "2026-12-06T14:22:13.742Z",
   "today": "2026-12-06",
   "status": "partial",
   "window": {
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "name": "XIV Cursa popular solidaria Beniarjo",
+      "name": "XIV Cursa popular solidària Beniarjó",
       "reason": "Distància de carrera sense confirmar",
       "sources": [
         {
@@ -231,7 +231,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-06T09:27:17.840Z",
+      "checkedAt": "2026-12-06T14:22:13.742Z",
       "status": "ok",
       "catalogEntries": 19,
       "read": 25,
@@ -552,7 +552,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-06T09:27:17.840Z",
+      "checkedAt": "2026-12-06T14:22:13.742Z",
       "status": "ok",
       "catalogEntries": 30,
       "read": 23,
@@ -890,7 +890,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-06T09:27:17.840Z",
+      "checkedAt": "2026-12-06T14:22:13.742Z",
       "status": "ok",
       "catalogEntries": 15,
       "read": 14,
@@ -1093,7 +1093,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-06T09:27:17.840Z",
+      "checkedAt": "2026-12-06T14:22:13.742Z",
       "status": "ok",
       "catalogEntries": 10,
       "read": 14,
@@ -1267,7 +1267,7 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-06T09:27:17.840Z",
+      "checkedAt": "2026-12-06T14:22:13.742Z",
       "status": "ok",
       "catalogEntries": 27,
       "read": 24,
@@ -1321,7 +1321,7 @@
         },
         {
           "url": "https://crono4sports.com/evento/xiv-cursa-popular-solidaria-beniarjo",
-          "name": "XIV Cursa popular solidaria Beniarjo",
+          "name": "XIV Cursa popular solidària Beniarjó",
           "date": "2026-12-08",
           "town": "Beniarjó",
           "distances": [],
@@ -1542,7 +1542,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-06T09:27:17.840Z",
+      "checkedAt": "2026-12-06T14:22:13.742Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -1588,7 +1588,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-06T09:27:17.840Z",
+      "checkedAt": "2026-12-06T14:22:13.742Z",
       "status": "partial",
       "catalogEntries": 7,
       "read": 8,
@@ -1701,7 +1701,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-06T09:27:17.840Z",
+      "checkedAt": "2026-12-06T14:22:13.742Z",
       "status": "ok",
       "catalogEntries": 11,
       "read": 12,
@@ -1852,7 +1852,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-06T09:27:17.840Z",
+      "checkedAt": "2026-12-06T14:22:13.742Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 3,
@@ -1898,7 +1898,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-06T09:27:17.840Z",
+      "checkedAt": "2026-12-06T14:22:13.742Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -1933,7 +1933,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-06T09:27:17.840Z",
+      "checkedAt": "2026-12-06T14:22:13.742Z",
       "status": "ok",
       "catalogEntries": 6,
       "read": 7,
