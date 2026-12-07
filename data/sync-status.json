@@ -1,15 +1,23 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-06T14:22:13.742Z",
-  "today": "2026-12-06",
+  "checkedAt": "2026-12-07T09:27:26.007Z",
+  "today": "2026-12-07",
   "status": "partial",
   "window": {
-    "after": "2026-12-06",
-    "through": "2027-12-06",
+    "after": "2026-12-07",
+    "through": "2027-12-07",
     "province": "46",
     "radiusKm": null
   },
-  "changes": [],
+  "changes": [
+    {
+      "kind": "added",
+      "id": "auto-fdm-6582cef1653d",
+      "name": "15K Nocturna València Gana Energía 2027",
+      "url": "https://www.fdmvalencia.es/eventos/15k-nocturna-valencia-gana-energia-2027/",
+      "source": "fdm"
+    }
+  ],
   "pending": [
     {
       "name": "VIII Trail Kids 3 Pics Vilamarxant",
@@ -231,7 +239,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-06T14:22:13.742Z",
+      "checkedAt": "2026-12-07T09:27:26.007Z",
       "status": "ok",
       "catalogEntries": 19,
       "read": 25,
@@ -552,7 +560,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-06T14:22:13.742Z",
+      "checkedAt": "2026-12-07T09:27:26.007Z",
       "status": "ok",
       "catalogEntries": 30,
       "read": 23,
@@ -890,7 +898,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-06T14:22:13.742Z",
+      "checkedAt": "2026-12-07T09:27:26.007Z",
       "status": "ok",
       "catalogEntries": 15,
       "read": 14,
@@ -1093,7 +1101,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-06T14:22:13.742Z",
+      "checkedAt": "2026-12-07T09:27:26.007Z",
       "status": "ok",
       "catalogEntries": 10,
       "read": 14,
@@ -1267,10 +1275,10 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-06T14:22:13.742Z",
+      "checkedAt": "2026-12-07T09:27:26.007Z",
       "status": "ok",
-      "catalogEntries": 27,
-      "read": 24,
+      "catalogEntries": 26,
+      "read": 23,
       "eligible": 3,
       "errors": [],
       "decisions": [
@@ -1308,16 +1316,6 @@
           ],
           "time": "10:00",
           "status": "eligible"
-        },
-        {
-          "url": "https://crono4sports.com/evento/xix-volta-a-peu-lalqueria-de-la-comtessa",
-          "name": "XIX Volta a Peu L'Alqueria de la Comtessa",
-          "date": "2026-12-06",
-          "town": "L’ Alqueria de la Comtessa, Valencia",
-          "distances": [],
-          "time": "09:30",
-          "status": "excluded",
-          "reason": "Fora del període"
         },
         {
           "url": "https://crono4sports.com/evento/xiv-cursa-popular-solidaria-beniarjo",
@@ -1542,7 +1540,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-06T14:22:13.742Z",
+      "checkedAt": "2026-12-07T09:27:26.007Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -1588,9 +1586,9 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-06T14:22:13.742Z",
+      "checkedAt": "2026-12-07T09:27:26.007Z",
       "status": "partial",
-      "catalogEntries": 7,
+      "catalogEntries": 6,
       "read": 8,
       "eligible": 3,
       "errors": [
@@ -1701,11 +1699,11 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-06T14:22:13.742Z",
+      "checkedAt": "2026-12-07T09:27:26.007Z",
       "status": "ok",
-      "catalogEntries": 11,
-      "read": 12,
-      "eligible": 6,
+      "catalogEntries": 12,
+      "read": 13,
+      "eligible": 7,
       "errors": [],
       "decisions": [
         {
@@ -1846,13 +1844,24 @@
           "time": "10:00",
           "status": "excluded",
           "reason": "Distància de carrera sense confirmar"
+        },
+        {
+          "url": "https://www.fdmvalencia.es/eventos/15k-nocturna-valencia-gana-energia-2027/",
+          "name": "15K Nocturna València Gana Energía 2027",
+          "date": "2027-09-25",
+          "town": "València",
+          "distances": [
+            21.0975
+          ],
+          "time": "22:30",
+          "status": "eligible"
         }
       ]
     },
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-06T14:22:13.742Z",
+      "checkedAt": "2026-12-07T09:27:26.007Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 3,
@@ -1898,7 +1907,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-06T14:22:13.742Z",
+      "checkedAt": "2026-12-07T09:27:26.007Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -1933,9 +1942,9 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-06T14:22:13.742Z",
+      "checkedAt": "2026-12-07T09:27:26.007Z",
       "status": "ok",
-      "catalogEntries": 6,
+      "catalogEntries": 8,
       "read": 7,
       "eligible": 3,
       "errors": [],
@@ -2043,6 +2052,18 @@
           "name": "XX CARRERA POR MONTAÑA Y MARCHA A PIÉ SERRA DEL COTO",
           "status": "excluded",
           "reason": "Modalitat o abonament exclòs"
+        },
+        {
+          "url": "https://www.mychip.es/e/xxxvi-san-silvestre-monovera",
+          "name": "XXXVI San Silvestre Monovera",
+          "status": "excluded",
+          "reason": "Fora de la província"
+        },
+        {
+          "url": "https://www.mychip.es/e/xiii-san-silvestre-altea-2026",
+          "name": "XIII San Silvestre, Altea 2026",
+          "status": "excluded",
+          "reason": "Fora de la província"
         }
       ]
     }
