@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-07T09:27:26.007Z",
+  "checkedAt": "2026-12-07T16:55:53.308Z",
   "today": "2026-12-07",
   "status": "partial",
   "window": {
@@ -9,15 +9,7 @@
     "province": "46",
     "radiusKm": null
   },
-  "changes": [
-    {
-      "kind": "added",
-      "id": "auto-fdm-6582cef1653d",
-      "name": "15K Nocturna València Gana Energía 2027",
-      "url": "https://www.fdmvalencia.es/eventos/15k-nocturna-valencia-gana-energia-2027/",
-      "source": "fdm"
-    }
-  ],
+  "changes": [],
   "pending": [
     {
       "name": "VIII Trail Kids 3 Pics Vilamarxant",
@@ -239,7 +231,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-07T09:27:26.007Z",
+      "checkedAt": "2026-12-07T16:55:53.308Z",
       "status": "ok",
       "catalogEntries": 19,
       "read": 25,
@@ -560,7 +552,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-07T09:27:26.007Z",
+      "checkedAt": "2026-12-07T16:55:53.308Z",
       "status": "ok",
       "catalogEntries": 30,
       "read": 23,
@@ -898,7 +890,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-07T09:27:26.007Z",
+      "checkedAt": "2026-12-07T16:55:53.308Z",
       "status": "ok",
       "catalogEntries": 15,
       "read": 14,
@@ -1101,7 +1093,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-07T09:27:26.007Z",
+      "checkedAt": "2026-12-07T16:55:53.308Z",
       "status": "ok",
       "catalogEntries": 10,
       "read": 14,
@@ -1275,7 +1267,7 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-07T09:27:26.007Z",
+      "checkedAt": "2026-12-07T16:55:53.308Z",
       "status": "ok",
       "catalogEntries": 26,
       "read": 23,
@@ -1540,7 +1532,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-07T09:27:26.007Z",
+      "checkedAt": "2026-12-07T16:55:53.308Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -1586,7 +1578,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-07T09:27:26.007Z",
+      "checkedAt": "2026-12-07T16:55:53.308Z",
       "status": "partial",
       "catalogEntries": 6,
       "read": 8,
@@ -1699,7 +1691,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-07T09:27:26.007Z",
+      "checkedAt": "2026-12-07T16:55:53.308Z",
       "status": "ok",
       "catalogEntries": 12,
       "read": 13,
@@ -1815,6 +1807,17 @@
           "status": "eligible"
         },
         {
+          "url": "https://www.fdmvalencia.es/eventos/15k-nocturna-valencia-gana-energia-2027/",
+          "name": "15K Nocturna València Gana Energía 2027",
+          "date": "2027-09-25",
+          "town": "València",
+          "distances": [
+            21.0975
+          ],
+          "time": "22:30",
+          "status": "eligible"
+        },
+        {
           "url": "https://www.fdmvalencia.es/eventos/medio-maraton-valencia-trinidad-alfonso-wizz-air-2027/",
           "name": "Medio Maratón València Trinidad Alfonso Wizz Air 2027",
           "date": "2027-10-24",
@@ -1844,24 +1847,13 @@
           "time": "10:00",
           "status": "excluded",
           "reason": "Distància de carrera sense confirmar"
-        },
-        {
-          "url": "https://www.fdmvalencia.es/eventos/15k-nocturna-valencia-gana-energia-2027/",
-          "name": "15K Nocturna València Gana Energía 2027",
-          "date": "2027-09-25",
-          "town": "València",
-          "distances": [
-            21.0975
-          ],
-          "time": "22:30",
-          "status": "eligible"
         }
       ]
     },
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-07T09:27:26.007Z",
+      "checkedAt": "2026-12-07T16:55:53.308Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 3,
@@ -1907,7 +1899,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-07T09:27:26.007Z",
+      "checkedAt": "2026-12-07T16:55:53.308Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -1942,7 +1934,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-07T09:27:26.007Z",
+      "checkedAt": "2026-12-07T16:55:53.308Z",
       "status": "ok",
       "catalogEntries": 8,
       "read": 7,
