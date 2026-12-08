@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-08T16:38:35.398Z",
+  "checkedAt": "2026-12-08T19:25:25.682Z",
   "today": "2026-12-08",
-  "status": "partial",
+  "status": "ok",
   "window": {
     "after": "2026-12-08",
     "through": "2027-12-08",
@@ -221,7 +221,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-08T16:38:35.398Z",
+      "checkedAt": "2026-12-08T19:25:25.682Z",
       "status": "ok",
       "catalogEntries": 19,
       "read": 25,
@@ -542,7 +542,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-08T16:38:35.398Z",
+      "checkedAt": "2026-12-08T19:25:25.682Z",
       "status": "ok",
       "catalogEntries": 31,
       "read": 23,
@@ -886,7 +886,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-08T16:38:35.398Z",
+      "checkedAt": "2026-12-08T19:25:25.682Z",
       "status": "ok",
       "catalogEntries": 15,
       "read": 14,
@@ -1089,7 +1089,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-08T16:38:35.398Z",
+      "checkedAt": "2026-12-08T19:25:25.682Z",
       "status": "ok",
       "catalogEntries": 10,
       "read": 14,
@@ -1263,7 +1263,7 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-08T16:38:35.398Z",
+      "checkedAt": "2026-12-08T19:25:25.682Z",
       "status": "ok",
       "catalogEntries": 26,
       "read": 23,
@@ -1528,7 +1528,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-08T16:38:35.398Z",
+      "checkedAt": "2026-12-08T19:25:25.682Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -1574,54 +1574,13 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-08T16:38:35.398Z",
-      "status": "partial",
+      "checkedAt": "2026-12-08T19:25:25.682Z",
+      "status": "ok",
       "catalogEntries": 6,
-      "read": 8,
+      "read": 5,
       "eligible": 3,
-      "errors": [
-        {
-          "url": "https://www.valenciaciudaddelrunning.com/evento/mini-maraton-valencia-msc/",
-          "message": "Fitxa sense dades estructurades de carrera"
-        }
-      ],
+      "errors": [],
       "decisions": [
-        {
-          "url": "https://www.valenciaciudaddelrunning.com/evento/valencia-contra-el-cancer/",
-          "name": "Valencia Contra el Cáncer",
-          "date": "2026-11-22",
-          "town": "València",
-          "distances": [
-            6
-          ],
-          "time": "08:30",
-          "status": "excluded",
-          "reason": "Fora del període"
-        },
-        {
-          "url": "https://www.valenciaciudaddelrunning.com/evento/bimbo-valencia-breakfast-run/",
-          "name": "Bimbo Valencia Breakfast Run",
-          "date": "2026-12-05",
-          "town": "València",
-          "distances": [
-            5
-          ],
-          "time": "09:00",
-          "status": "excluded",
-          "reason": "Fora del període"
-        },
-        {
-          "url": "https://www.valenciaciudaddelrunning.com/evento/maraton-valencia/",
-          "name": "Maratón Valencia 2026",
-          "date": "2026-12-06",
-          "town": "València",
-          "distances": [
-            42.195
-          ],
-          "time": "08:15",
-          "status": "excluded",
-          "reason": "Fora del període"
-        },
         {
           "url": "https://www.valenciaciudaddelrunning.com/evento/10k-pas-ras-port-de-valencia/",
           "name": "10K Pas Ras al Port de València",
@@ -1687,7 +1646,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-08T16:38:35.398Z",
+      "checkedAt": "2026-12-08T19:25:25.682Z",
       "status": "ok",
       "catalogEntries": 12,
       "read": 13,
@@ -1849,7 +1808,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-08T16:38:35.398Z",
+      "checkedAt": "2026-12-08T19:25:25.682Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 3,
@@ -1895,7 +1854,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-08T16:38:35.398Z",
+      "checkedAt": "2026-12-08T19:25:25.682Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -1930,7 +1889,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-08T16:38:35.398Z",
+      "checkedAt": "2026-12-08T19:25:25.682Z",
       "status": "ok",
       "catalogEntries": 8,
       "read": 7,
