@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {parseDay,parseTime,distancesFrom,notRunning,candidateDecision,createTownResolver,mergeCandidates,sameRace} from '../scripts/sync/core.mjs';
 import {cronoEdition,sportDetail,multiDetail} from '../scripts/sync/parsers.mjs';
-import {discover,SOURCE_DEFINITIONS} from '../scripts/sync/sources.mjs';
+import {discover,seedLinks,SOURCE_DEFINITIONS} from '../scripts/sync/sources.mjs';
 import {createClient} from '../scripts/sync/http.mjs';
 import {validateCatalog} from '../scripts/sync/validate.mjs';
 import {loadCatalog} from '../lib/catalog.js';
@@ -57,6 +57,21 @@ test('paginació Sportmaniacs: recorre les futures i para en les dates passades'
  const request=async url=>{calls.push(url);return{text:url.includes('page=1')?card('2027-01-10'):card('2026-11-08')}};
  const result=await discover(SOURCE_DEFINITIONS.find(s=>s.id==='sportmaniacs'),request,day);
  assert.equal(calls.length,4);assert.equal(result.items.length,1);
+});
+test('VCR conserva les fitxes futures i redescobrix una URL d’una edició passada si torna al calendari',async()=>{
+ const source=SOURCE_DEFINITIONS.find(s=>s.id==='vcr');
+ const miniUrl=`${source.base}/evento/mini-maraton-valencia-msc/`;
+ const futureUrl=`${source.base}/evento/10k-valencia/`;
+ const races=[
+  {id:'mini-2026',url:miniUrl,name:'Mini Marató València MSC',date:'2026-12-05',sources:[]},
+  {id:'10k-2027',url:futureUrl,name:'10K València',date:'2027-01-10',sources:[]}
+ ];
+ const today='2026-12-08';
+ assert.deepEqual(seedLinks(source,{races},today).map(item=>item.url),[futureUrl]);
+ const published={ '@type':'SportsEvent',name:'Mini Marató València MSC',startDate:'2027-12-04',url:miniUrl};
+ const html=`<script type="application/ld+json">${JSON.stringify(published)}</script>`;
+ const result=await discover(source,async()=>({text:html}),today);
+ assert.equal(result.items.find(item=>item.url===miniUrl)?.date,'2027-12-04');
 });
 test('geografia: Tabernas d’Almeria no és Tavernes; desconegudes no s’inferixen de «carrera»',async()=>{
  const gazetteer=JSON.parse(await readFile(new URL('../scripts/sync/towns.json',import.meta.url),'utf8'));

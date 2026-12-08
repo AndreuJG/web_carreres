@@ -23,7 +23,7 @@ async function runSource(def){
  const result={id:def.id,name:def.name,checkedAt,status:'ok',catalogEntries:0,read:0,eligible:0,errors:[],decisions:[],candidates:[]};
  let discovery={items:[],errors:[]};
  try{discovery=await discover(def,request,today);result.catalogEntries=discovery.items.length;result.errors.push(...discovery.errors);}catch(error){result.errors.push({stage:'catalog',message:error.message});}
- const seed=seedLinks(def,catalog),items=new Map(seed.map(x=>[canonical(x.url),x]));
+ const seed=seedLinks(def,catalog,today),items=new Map(seed.map(x=>[canonical(x.url),x]));
  for(const item of discovery.items)items.set(canonical(item.url),{...items.get(canonical(item.url)),...item});
  for(const item of items.values()){
   if(circuitPass(item.name)||notRunning(item.name)){result.decisions.push({url:item.url,name:item.name,status:'excluded',reason:'Modalitat o abonament exclòs'});continue;}

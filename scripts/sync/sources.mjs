@@ -86,10 +86,14 @@ export async function discover(def,request,today){
  return {items,errors};
 }
 
-export function seedLinks(def,catalog){
+export function seedLinks(def,catalog,today){
  const map=new Map();
- for(const race of catalog.races) for(const source of [{url:race.url},...race.sources]) {
-  try{const url=new URL(source.url);if(url.hostname.replace(/^www\./,'')===new URL(def.base).hostname.replace(/^www\./,'')&&def.path.test(url.pathname))map.set(canonical(url.href),{url:url.href,name:race.name,town:race.town,date:race.date,existingId:race.id});}catch{}
+ for(const race of catalog.races) {
+  // VCR retires past event pages. Future editions can still be found in its live calendar.
+  if(def.id==='vcr' && race.date<today)continue;
+  for(const source of [{url:race.url},...race.sources]) {
+   try{const url=new URL(source.url);if(url.hostname.replace(/^www\./,'')===new URL(def.base).hostname.replace(/^www\./,'')&&def.path.test(url.pathname))map.set(canonical(url.href),{url:url.href,name:race.name,town:race.town,date:race.date,existingId:race.id});}catch{}
+  }
  }
  return [...map.values()];
 }
