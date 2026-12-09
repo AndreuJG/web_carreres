@@ -1,15 +1,23 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-08T19:25:25.682Z",
-  "today": "2026-12-08",
+  "checkedAt": "2026-12-09T09:27:20.314Z",
+  "today": "2026-12-09",
   "status": "ok",
   "window": {
-    "after": "2026-12-08",
-    "through": "2027-12-08",
+    "after": "2026-12-09",
+    "through": "2027-12-09",
     "province": "46",
     "radiusKm": null
   },
-  "changes": [],
+  "changes": [
+    {
+      "kind": "added",
+      "id": "auto-cronorunner-ce4230f579fd",
+      "name": "II Sant Silvestre Bressol de la taronja - Carcaixent",
+      "url": "https://inscripciones.cronorunner.com/evento/ii-sant-silvestre-bressol-de-la-taronja-carcaixent",
+      "source": "cronorunner"
+    }
+  ],
   "pending": [
     {
       "name": "VIII Trail Kids 3 Pics Vilamarxant",
@@ -150,6 +158,16 @@
           "url": "https://www.fdmvalencia.es/eventos/volta-a-peu-valencia-2027/"
         }
       ]
+    },
+    {
+      "name": "X SAN SILVESTRE DE CULLERA",
+      "reason": "Distància de carrera sense confirmar",
+      "sources": [
+        {
+          "label": "mychip",
+          "url": "https://www.mychip.es/e/x-san-silvestre-de-cullera"
+        }
+      ]
     }
   ],
   "routePending": [
@@ -221,11 +239,11 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-08T19:25:25.682Z",
+      "checkedAt": "2026-12-09T09:27:20.314Z",
       "status": "ok",
-      "catalogEntries": 19,
-      "read": 25,
-      "eligible": 16,
+      "catalogEntries": 20,
+      "read": 26,
+      "eligible": 17,
       "errors": [],
       "decisions": [
         {
@@ -509,6 +527,17 @@
           "status": "eligible"
         },
         {
+          "url": "https://inscripciones.cronorunner.com/evento/ii-sant-silvestre-bressol-de-la-taronja-carcaixent",
+          "name": "II Sant Silvestre Bressol de la taronja - Carcaixent",
+          "date": "2026-12-27",
+          "town": "Carcaixent",
+          "distances": [
+            5
+          ],
+          "time": "11:00",
+          "status": "eligible"
+        },
+        {
           "url": "https://inscripciones.cronorunner.com/evento/trailkids",
           "name": "VIII Trail Kids 3 Pics Vilamarxant",
           "date": "2027-01-23",
@@ -542,7 +571,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-08T19:25:25.682Z",
+      "checkedAt": "2026-12-09T09:27:20.314Z",
       "status": "ok",
       "catalogEntries": 31,
       "read": 23,
@@ -886,7 +915,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-08T19:25:25.682Z",
+      "checkedAt": "2026-12-09T09:27:20.314Z",
       "status": "ok",
       "catalogEntries": 15,
       "read": 14,
@@ -1089,7 +1118,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-08T19:25:25.682Z",
+      "checkedAt": "2026-12-09T09:27:20.314Z",
       "status": "ok",
       "catalogEntries": 10,
       "read": 14,
@@ -1263,10 +1292,10 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-08T19:25:25.682Z",
+      "checkedAt": "2026-12-09T09:27:20.314Z",
       "status": "ok",
-      "catalogEntries": 26,
-      "read": 23,
+      "catalogEntries": 25,
+      "read": 22,
       "eligible": 3,
       "errors": [],
       "decisions": [
@@ -1304,16 +1333,6 @@
           ],
           "time": "10:00",
           "status": "eligible"
-        },
-        {
-          "url": "https://crono4sports.com/evento/xiv-cursa-popular-solidaria-beniarjo",
-          "name": "XIV Cursa popular solidària Beniarjó",
-          "date": "2026-12-08",
-          "town": "Beniarjó",
-          "distances": [],
-          "time": "09:30",
-          "status": "excluded",
-          "reason": "Fora del període"
         },
         {
           "url": "https://crono4sports.com/evento/marsilvestre-solidaria-2026",
@@ -1528,7 +1547,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-08T19:25:25.682Z",
+      "checkedAt": "2026-12-09T09:27:20.314Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -1574,7 +1593,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-08T19:25:25.682Z",
+      "checkedAt": "2026-12-09T09:27:20.314Z",
       "status": "ok",
       "catalogEntries": 6,
       "read": 5,
@@ -1646,7 +1665,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-08T19:25:25.682Z",
+      "checkedAt": "2026-12-09T09:27:20.314Z",
       "status": "ok",
       "catalogEntries": 12,
       "read": 13,
@@ -1808,7 +1827,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-08T19:25:25.682Z",
+      "checkedAt": "2026-12-09T09:27:20.314Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 3,
@@ -1854,7 +1873,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-08T19:25:25.682Z",
+      "checkedAt": "2026-12-09T09:27:20.314Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -1889,10 +1908,10 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-08T19:25:25.682Z",
+      "checkedAt": "2026-12-09T09:27:20.314Z",
       "status": "ok",
-      "catalogEntries": 8,
-      "read": 7,
+      "catalogEntries": 9,
+      "read": 8,
       "eligible": 3,
       "errors": [],
       "decisions": [
@@ -2011,6 +2030,16 @@
           "name": "XIII San Silvestre, Altea 2026",
           "status": "excluded",
           "reason": "Fora de la província"
+        },
+        {
+          "url": "https://www.mychip.es/e/x-san-silvestre-de-cullera",
+          "name": "X SAN SILVESTRE DE CULLERA",
+          "date": "2026-12-27",
+          "town": "Cullera",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Distància de carrera sense confirmar"
         }
       ]
     }
