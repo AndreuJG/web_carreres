@@ -1,13 +1,4 @@
 {
-  "catalog": "d9b3222090fb67bb104cb6994c2da7b2ae1790fc",
-  "lastSentDay": "2026-12-08",
-  "pending": {
-    "catalog": "2400906168f3c499fd80112d55f164ae700866dc",
-    "parts": [
-      {
-        "text": "<b>Novetats de Córrer a prop · 09/12/2026</b>\n\n<b>Nova carrera</b> · <a href=\"https://inscripciones.cronorunner.com/evento/ii-sant-silvestre-bressol-de-la-taronja-carcaixent\">II Sant Silvestre Bressol de la taronja - Carcaixent</a>\nCarcaixent · 27/12/2026 · 5 km\n\n<b>Estat de l’actualització</b>\n\nConsulta completada\n9/12/26 10:27 · hora de València\n\n<a href=\"https://carreresprop.vercel.app/\">Consulta l’agenda</a>",
-        "messageId": 26
-      }
-    ]
-  }
+  "catalog": "2400906168f3c499fd80112d55f164ae700866dc",
+  "lastSentDay": "2026-12-09"
 }
