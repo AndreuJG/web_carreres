@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-09T18:54:42.348Z",
-  "today": "2026-12-09",
+  "checkedAt": "2026-12-10T09:27:19.184Z",
+  "today": "2026-12-10",
   "status": "ok",
   "window": {
-    "after": "2026-12-09",
-    "through": "2027-12-09",
+    "after": "2026-12-10",
+    "through": "2027-12-10",
     "province": "46",
     "radiusKm": null
   },
@@ -19,64 +19,8 @@
       "source": "cronorunner"
     },
     {
-      "kind": "added",
-      "id": "auto-fdm-92afd112e145",
-      "name": "XXVIII Carrera Popular Galápagos 3F – Circuit de Carreres Caixa Popular Ciutat de València 2027",
-      "url": "https://www.fdmvalencia.es/eventos/xxviii-carrera-popular-galapagos-3f-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
-      "source": "fdm"
-    },
-    {
-      "kind": "added",
-      "id": "auto-fdm-4603b3ea9309",
-      "name": "XII Carrera Never Stop Running ‘Nunca te rindas’ – Circuit de Carreres Caixa Popular Ciutat de València 2027",
-      "url": "https://www.fdmvalencia.es/eventos/xii-carrera-never-stop-running-nunca-te-rindas-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
-      "source": "fdm"
-    },
-    {
-      "kind": "added",
-      "id": "auto-fdm-7d797b97288d",
-      "name": "VIII Volta a Peu Runners Ciutat de València – Circuit de Carreres Caixa Popular Ciutat de València 2027",
-      "url": "https://www.fdmvalencia.es/eventos/viii-volta-a-peu-runners-ciutat-de-valencia-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
-      "source": "fdm"
-    },
-    {
-      "kind": "added",
-      "id": "auto-fdm-f037ffe321e5",
-      "name": "VIII Volta a Peu per la Discapacitat – Circuit de Carreres Caixa Popular Ciutat de València 2027",
-      "url": "https://www.fdmvalencia.es/eventos/viii-volta-a-peu-per-la-discapacitat-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
-      "source": "fdm"
-    },
-    {
-      "kind": "added",
-      "id": "auto-fdm-494b0f1d49c9",
-      "name": "XII Carrera José Antonio Redolat – Circuit de Carreres Caixa Popular Ciutat de València 2027",
-      "url": "https://www.fdmvalencia.es/eventos/xii-carrera-jose-antonio-redolat-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
-      "source": "fdm"
-    },
-    {
-      "kind": "added",
-      "id": "auto-fdm-a3916bf9b35e",
-      "name": "IX Carrera Marta Fernández de Castro – Circuit de Carreres Caixa Popular Ciutat de València 2027",
-      "url": "https://www.fdmvalencia.es/eventos/ix-carrera-marta-fernandez-de-castro-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
-      "source": "fdm"
-    },
-    {
-      "kind": "added",
-      "id": "auto-fdm-accbccb777b8",
-      "name": "XLIX Volta a Peu als Barris de Sant Marcel·lí i Sant Isidre contra la Violència de Gènere – Circuit de Carreres Caixa Popular Ciutat de València 2027",
-      "url": "https://www.fdmvalencia.es/eventos/xlix-volta-a-peu-als-barris-de-sant-marcelli-i-sant-isidre-contra-la-violencia-de-genere-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
-      "source": "fdm"
-    },
-    {
-      "kind": "added",
-      "id": "auto-fdm-fea1a8d11c80",
-      "name": "XVII Volta a Peu de les Falles – Circuit de Carreres Caixa Popular Ciutat de València 2027",
-      "url": "https://www.fdmvalencia.es/eventos/xvii-volta-a-peu-de-les-falles-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
-      "source": "fdm"
-    },
-    {
       "kind": "updated",
-      "id": "auto-mychip-0bbe5e4d41aa",
+      "id": "auto-mychip-746386bf2b53",
       "fields": [
         "time"
       ],
@@ -304,7 +248,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-09T18:54:42.348Z",
+      "checkedAt": "2026-12-10T09:27:19.184Z",
       "status": "ok",
       "catalogEntries": 20,
       "read": 26,
@@ -486,17 +430,6 @@
           "status": "eligible"
         },
         {
-          "url": "https://inscripciones.cronorunner.com/evento/ii-sant-silvestre-bressol-de-la-taronja-carcaixent",
-          "name": "IV Sant Silvestre Bressol de la taronja - Carcaixent",
-          "date": "2027-01-03",
-          "town": "Carcaixent",
-          "distances": [
-            5
-          ],
-          "time": "11:00",
-          "status": "eligible"
-        },
-        {
           "url": "https://inscripciones.cronorunner.com/evento/x-sant-silvestre-de-montserrat-2026",
           "name": "X Sant Silvestre de Montserrat 2026",
           "date": "2026-12-27",
@@ -539,6 +472,17 @@
             5
           ],
           "time": "18:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/ii-sant-silvestre-bressol-de-la-taronja-carcaixent",
+          "name": "IV Sant Silvestre Bressol de la taronja - Carcaixent",
+          "date": "2026-12-27",
+          "town": "Carcaixent",
+          "distances": [
+            5
+          ],
+          "time": "11:00",
           "status": "eligible"
         },
         {
@@ -636,7 +580,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-09T18:54:42.348Z",
+      "checkedAt": "2026-12-10T09:27:19.184Z",
       "status": "ok",
       "catalogEntries": 32,
       "read": 23,
@@ -986,7 +930,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-09T18:54:42.348Z",
+      "checkedAt": "2026-12-10T09:27:19.184Z",
       "status": "ok",
       "catalogEntries": 15,
       "read": 14,
@@ -1189,7 +1133,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-09T18:54:42.348Z",
+      "checkedAt": "2026-12-10T09:27:19.184Z",
       "status": "ok",
       "catalogEntries": 10,
       "read": 14,
@@ -1363,7 +1307,7 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-09T18:54:42.348Z",
+      "checkedAt": "2026-12-10T09:27:19.184Z",
       "status": "ok",
       "catalogEntries": 25,
       "read": 22,
@@ -1618,7 +1562,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-09T18:54:42.348Z",
+      "checkedAt": "2026-12-10T09:27:19.184Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -1664,7 +1608,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-09T18:54:42.348Z",
+      "checkedAt": "2026-12-10T09:27:19.184Z",
       "status": "ok",
       "catalogEntries": 6,
       "read": 5,
@@ -1736,7 +1680,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-09T18:54:42.348Z",
+      "checkedAt": "2026-12-10T09:27:19.184Z",
       "status": "ok",
       "catalogEntries": 20,
       "read": 21,
@@ -1817,6 +1761,39 @@
           "status": "eligible"
         },
         {
+          "url": "https://www.fdmvalencia.es/eventos/xxviii-carrera-popular-galapagos-3f-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
+          "name": "XXVIII Carrera Popular Galápagos 3F – Circuit de Carreres Caixa Popular Ciutat de València 2027",
+          "date": "2027-01-17",
+          "town": "València",
+          "distances": [
+            5
+          ],
+          "time": "09:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://www.fdmvalencia.es/eventos/xii-carrera-never-stop-running-nunca-te-rindas-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
+          "name": "XII Carrera Never Stop Running ‘Nunca te rindas’ – Circuit de Carreres Caixa Popular Ciutat de València 2027",
+          "date": "2027-01-31",
+          "town": "València",
+          "distances": [
+            5
+          ],
+          "time": "09:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://www.fdmvalencia.es/eventos/viii-volta-a-peu-runners-ciutat-de-valencia-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
+          "name": "VIII Volta a Peu Runners Ciutat de València – Circuit de Carreres Caixa Popular Ciutat de València 2027",
+          "date": "2027-02-14",
+          "town": "València",
+          "distances": [
+            5
+          ],
+          "time": "09:00",
+          "status": "eligible"
+        },
+        {
           "url": "https://www.fdmvalencia.es/eventos/carrera-10kfem-2027/",
           "name": "Carrera 10KFem 2027",
           "date": "2027-02-21",
@@ -1825,6 +1802,17 @@
             10
           ],
           "time": "09:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://www.fdmvalencia.es/eventos/viii-volta-a-peu-per-la-discapacitat-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
+          "name": "VIII Volta a Peu per la Discapacitat – Circuit de Carreres Caixa Popular Ciutat de València 2027",
+          "date": "2027-04-10",
+          "town": "València",
+          "distances": [
+            5
+          ],
+          "time": "18:00",
           "status": "eligible"
         },
         {
@@ -1852,82 +1840,6 @@
           "status": "eligible"
         },
         {
-          "url": "https://www.fdmvalencia.es/eventos/15k-nocturna-valencia-gana-energia-2027/",
-          "name": "15K Nocturna València Gana Energía 2027",
-          "date": "2027-09-25",
-          "town": "València",
-          "distances": [
-            21.0975
-          ],
-          "time": "22:30",
-          "status": "eligible"
-        },
-        {
-          "url": "https://www.fdmvalencia.es/eventos/medio-maraton-valencia-trinidad-alfonso-wizz-air-2027/",
-          "name": "Medio Maratón València Trinidad Alfonso Wizz Air 2027",
-          "date": "2027-10-24",
-          "town": "València",
-          "distances": [
-            21.0975
-          ],
-          "time": "08:25",
-          "status": "eligible"
-        },
-        {
-          "url": "https://www.fdmvalencia.es/eventos/xxviii-carrera-popular-galapagos-3f-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
-          "name": "XXVIII Carrera Popular Galápagos 3F – Circuit de Carreres Caixa Popular Ciutat de València 2027",
-          "date": "2027-01-17",
-          "town": "València",
-          "distances": [
-            5
-          ],
-          "time": "09:00",
-          "status": "eligible"
-        },
-        {
-          "url": "https://www.fdmvalencia.es/eventos/gran-premio-internacional-de-atletismo-ciudad-de-valencia-2027/",
-          "name": "Meeting Maratón València 2027",
-          "date": "2027-01-28",
-          "town": "València",
-          "distances": [],
-          "time": "17:00",
-          "status": "excluded",
-          "reason": "Distància de carrera sense confirmar"
-        },
-        {
-          "url": "https://www.fdmvalencia.es/eventos/xii-carrera-never-stop-running-nunca-te-rindas-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
-          "name": "XII Carrera Never Stop Running ‘Nunca te rindas’ – Circuit de Carreres Caixa Popular Ciutat de València 2027",
-          "date": "2027-01-31",
-          "town": "València",
-          "distances": [
-            5
-          ],
-          "time": "09:00",
-          "status": "eligible"
-        },
-        {
-          "url": "https://www.fdmvalencia.es/eventos/viii-volta-a-peu-runners-ciutat-de-valencia-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
-          "name": "VIII Volta a Peu Runners Ciutat de València – Circuit de Carreres Caixa Popular Ciutat de València 2027",
-          "date": "2027-02-14",
-          "town": "València",
-          "distances": [
-            5
-          ],
-          "time": "09:00",
-          "status": "eligible"
-        },
-        {
-          "url": "https://www.fdmvalencia.es/eventos/viii-volta-a-peu-per-la-discapacitat-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
-          "name": "VIII Volta a Peu per la Discapacitat – Circuit de Carreres Caixa Popular Ciutat de València 2027",
-          "date": "2027-04-10",
-          "town": "València",
-          "distances": [
-            5
-          ],
-          "time": "18:00",
-          "status": "eligible"
-        },
-        {
           "url": "https://www.fdmvalencia.es/eventos/xii-carrera-jose-antonio-redolat-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
           "name": "XII Carrera José Antonio Redolat – Circuit de Carreres Caixa Popular Ciutat de València 2027",
           "date": "2027-05-09",
@@ -1937,16 +1849,6 @@
           ],
           "time": "09:00",
           "status": "eligible"
-        },
-        {
-          "url": "https://www.fdmvalencia.es/eventos/volta-a-peu-valencia-2027/",
-          "name": "Volta a Peu València 2027",
-          "date": "2027-05-16",
-          "town": "València",
-          "distances": [],
-          "time": "10:00",
-          "status": "excluded",
-          "reason": "Distància de carrera sense confirmar"
         },
         {
           "url": "https://www.fdmvalencia.es/eventos/ix-carrera-marta-fernandez-de-castro-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
@@ -1971,6 +1873,17 @@
           "status": "eligible"
         },
         {
+          "url": "https://www.fdmvalencia.es/eventos/15k-nocturna-valencia-gana-energia-2027/",
+          "name": "15K Nocturna València Gana Energía 2027",
+          "date": "2027-09-25",
+          "town": "València",
+          "distances": [
+            21.0975
+          ],
+          "time": "22:30",
+          "status": "eligible"
+        },
+        {
           "url": "https://www.fdmvalencia.es/eventos/xvii-volta-a-peu-de-les-falles-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
           "name": "XVII Volta a Peu de les Falles – Circuit de Carreres Caixa Popular Ciutat de València 2027",
           "date": "2027-10-03",
@@ -1980,13 +1893,44 @@
           ],
           "time": "09:00",
           "status": "eligible"
+        },
+        {
+          "url": "https://www.fdmvalencia.es/eventos/medio-maraton-valencia-trinidad-alfonso-wizz-air-2027/",
+          "name": "Medio Maratón València Trinidad Alfonso Wizz Air 2027",
+          "date": "2027-10-24",
+          "town": "València",
+          "distances": [
+            21.0975
+          ],
+          "time": "08:25",
+          "status": "eligible"
+        },
+        {
+          "url": "https://www.fdmvalencia.es/eventos/gran-premio-internacional-de-atletismo-ciudad-de-valencia-2027/",
+          "name": "Meeting Maratón València 2027",
+          "date": "2027-01-28",
+          "town": "València",
+          "distances": [],
+          "time": "17:00",
+          "status": "excluded",
+          "reason": "Distància de carrera sense confirmar"
+        },
+        {
+          "url": "https://www.fdmvalencia.es/eventos/volta-a-peu-valencia-2027/",
+          "name": "Volta a Peu València 2027",
+          "date": "2027-05-16",
+          "town": "València",
+          "distances": [],
+          "time": "10:00",
+          "status": "excluded",
+          "reason": "Distància de carrera sense confirmar"
         }
       ]
     },
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-09T18:54:42.348Z",
+      "checkedAt": "2026-12-10T09:27:19.184Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 3,
@@ -2032,7 +1976,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-09T18:54:42.348Z",
+      "checkedAt": "2026-12-10T09:27:19.184Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -2067,7 +2011,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-09T18:54:42.348Z",
+      "checkedAt": "2026-12-10T09:27:19.184Z",
       "status": "ok",
       "catalogEntries": 9,
       "read": 8,
@@ -2133,7 +2077,7 @@
             14.8,
             21.64
           ],
-          "time": "08:00",
+          "time": "09:00",
           "status": "eligible"
         },
         {
