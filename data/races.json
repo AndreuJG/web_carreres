@@ -1322,7 +1322,25 @@
           }
         }
       },
-      "automaticNote": "Canvi detectat el 2026-12-10: time. Consulta la convocatòria actualitzada; les notes de la revisió manual són històriques."
+      "automaticNote": "Canvi detectat el 2026-12-10: time. Consulta la convocatòria actualitzada; les notes de la revisió manual són històriques.",
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2024,
+          "modality": "Trail 22 km",
+          "url": "https://ca.wikiloc.com/rutes-correr/ix-trail-xeresa-monduver-188510116",
+          "sourceUrl": "https://ca.wikiloc.com/rutes-correr/ix-trail-xeresa-monduver-188510116",
+          "source": "comunitat"
+        },
+        {
+          "kind": "wikiloc",
+          "year": 2024,
+          "modality": "Sprinttrail 12 km",
+          "url": "https://www.wikiloc.com/running-trails/sprinttrail-trail-xeresa-24-12km-530d-161243492",
+          "sourceUrl": "https://www.wikiloc.com/running-trails/sprinttrail-trail-xeresa-24-12km-530d-161243492",
+          "source": "comunitat"
+        }
+      ]
     },
     {
       "id": "pas-ras-2026",
@@ -1536,7 +1554,25 @@
           }
         }
       },
-      "automaticNote": "Canvi detectat el 2026-12-09: time. Consulta la convocatòria actualitzada; les notes de la revisió manual són històriques."
+      "automaticNote": "Canvi detectat el 2026-12-09: time. Consulta la convocatòria actualitzada; les notes de la revisió manual són històriques.",
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2023,
+          "modality": "Sprint Trail 10 km",
+          "url": "https://ca.wikiloc.com/rutes-cursa-de-muntanya/tramuva-10k-sprint-trail-vallada-2023-145544466",
+          "sourceUrl": "https://ca.wikiloc.com/rutes-cursa-de-muntanya/tramuva-10k-sprint-trail-vallada-2023-145544466",
+          "source": "organització"
+        },
+        {
+          "kind": "wikiloc",
+          "year": 2023,
+          "modality": "Trail 22 km",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/tramuva-22k-trail-vallada-2023-145129978",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera-por-montana/tramuva-22k-trail-vallada-2023-145129978",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "silvestre-almussafes-2026",
@@ -3493,7 +3529,17 @@
             "checkedAt": "2026-12-10T20:49:42.110Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2027,
+          "modality": "21,097 km",
+          "url": "https://www.wikiloc.com/running-trails/mitja-marao-platges-del-sud-2027-284634555?og=JnVP5azpZDA&wa=share",
+          "sourceUrl": "https://www.arabellreguard.es/3442048_la-mitja-marato-platges-del-sud-penja-el-cartell-de-complet-i-la-5k-i-el-dorsal-0-mantenen-la-causa-oberta",
+          "source": "comunitat"
+        }
+      ]
     },
     {
       "id": "mitja-xativa-2027",
