@@ -1345,6 +1345,16 @@
     {
       "id": "pas-ras-2026",
       "name": "Pas Ras al Port de València",
+      "routes": [
+        {
+          "kind": "map",
+          "year": 2026,
+          "modality": "10 km",
+          "url": "https://www.pasras.es/recorrido/",
+          "sourceUrl": "https://www.pasras.es/recorrido/",
+          "source": "organització"
+        }
+      ],
       "date": "2026-12-13",
       "time": "09:00",
       "town": "València",
