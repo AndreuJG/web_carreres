@@ -1,13 +1,4 @@
 {
-  "catalog": "ebb3540802361d049a042a3e0cba2753332157fa",
-  "lastSentDay": "2026-12-10",
-  "pending": {
-    "catalog": "d8ac8524e5b5ab4394775246a22ebe28b63186d9",
-    "parts": [
-      {
-        "text": "<b>Resum diari de Córrer a prop · 11/12/2026</b>\n\nHui no hi ha novetats detectades en l’agenda.\n\nConsulta completada\n11/12/26 10:27 · hora de València\n\n<a href=\"https://carreresprop.vercel.app/\">Consulta l’agenda</a>",
-        "messageId": 28
-      }
-    ]
-  }
+  "catalog": "d8ac8524e5b5ab4394775246a22ebe28b63186d9",
+  "lastSentDay": "2026-12-11"
 }
