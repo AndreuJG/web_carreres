@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-11T09:27:19.173Z",
+  "checkedAt": "2026-12-11T21:55:38.058Z",
   "today": "2026-12-11",
   "status": "ok",
   "window": {
@@ -78,6 +78,26 @@
         {
           "label": "multiesport",
           "url": "https://multiesport.es/event/backyard-borjas-extreme-xativa-2027/"
+        }
+      ]
+    },
+    {
+      "name": "2027 XIX PUJADA A LA PENYA DEL FRARE",
+      "reason": "Població sense coordenades inequívoces",
+      "sources": [
+        {
+          "label": "multiesport",
+          "url": "https://multiesport.es/event/2027-xix-pujada-a-la-penya-del-frare/"
+        }
+      ]
+    },
+    {
+      "name": "2027 CABEÇÓ TRAIL DE AIGÜES",
+      "reason": "Població sense coordenades inequívoces",
+      "sources": [
+        {
+          "label": "multiesport",
+          "url": "https://multiesport.es/event/2027-cabeco-trail-de-aigues/"
         }
       ]
     },
@@ -241,7 +261,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-11T09:27:19.173Z",
+      "checkedAt": "2026-12-11T21:55:38.058Z",
       "status": "ok",
       "catalogEntries": 20,
       "read": 26,
@@ -573,9 +593,9 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-11T09:27:19.173Z",
+      "checkedAt": "2026-12-11T21:55:38.058Z",
       "status": "ok",
-      "catalogEntries": 34,
+      "catalogEntries": 35,
       "read": 24,
       "eligible": 18,
       "errors": [],
@@ -917,6 +937,12 @@
           "reason": "Fora de la província"
         },
         {
+          "url": "https://sportmaniacs.com/es/races/xviii-trail-castellnovo-2026",
+          "name": "XVIII TRAIL CASTELLNOVO 2026",
+          "status": "excluded",
+          "reason": "Fora de la província"
+        },
+        {
           "url": "https://sportmaniacs.com/es/races/cursa-tombatossals-2026",
           "name": "CURSA TOMBATOSSALS 2026",
           "status": "excluded",
@@ -941,9 +967,9 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-11T09:27:19.173Z",
+      "checkedAt": "2026-12-11T21:55:38.058Z",
       "status": "ok",
-      "catalogEntries": 15,
+      "catalogEntries": 16,
       "read": 14,
       "eligible": 4,
       "errors": [],
@@ -1069,6 +1095,12 @@
           "reason": "Fora de la província"
         },
         {
+          "url": "https://www.runatica.com/event/zoma-hybrid-race-alzira-2027",
+          "name": "Zoma Hybrid Race Alzira",
+          "status": "excluded",
+          "reason": "Modalitat o abonament exclòs"
+        },
+        {
           "url": "https://www.runatica.com/event/xxviii-marxa-a-peu-per-borriol-2027",
           "name": "XXVIII Marxa a Peu per Borriol",
           "status": "excluded",
@@ -1144,10 +1176,10 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-11T09:27:19.173Z",
+      "checkedAt": "2026-12-11T21:55:38.058Z",
       "status": "ok",
-      "catalogEntries": 10,
-      "read": 14,
+      "catalogEntries": 16,
+      "read": 20,
       "eligible": 4,
       "errors": [],
       "decisions": [
@@ -1302,6 +1334,42 @@
           "reason": "Fora de la província"
         },
         {
+          "url": "https://multiesport.es/event/2027-xix-pujada-a-la-penya-del-frare/",
+          "name": "2027 XIX PUJADA A LA PENYA DEL FRARE",
+          "date": "2027-02-27",
+          "town": "Muro d¨Alcoi",
+          "distances": [
+            14.23
+          ],
+          "time": "08:30",
+          "status": "excluded",
+          "reason": "Població sense coordenades inequívoces"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-cabeco-trail-de-aigues/",
+          "name": "2027 CABEÇÓ TRAIL DE AIGÜES",
+          "date": "2027-03-07",
+          "town": "Aigües de Bussot",
+          "distances": [
+            10.22
+          ],
+          "time": "08:45",
+          "status": "excluded",
+          "reason": "Població sense coordenades inequívoces"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-serra-grossa-trail/",
+          "name": "2027 SERRA GROSSA TRAIL",
+          "date": "2027-04-04",
+          "town": "Alicante",
+          "distances": [
+            10
+          ],
+          "time": null,
+          "status": "excluded",
+          "reason": "Fora de la província"
+        },
+        {
           "url": "https://multiesport.es/event/apiarium-reconco-trail-domingo-2/",
           "name": "APIARIUM RECONCO TRAIL SÁBADO + DOMINGO",
           "date": "2027-04-18",
@@ -1312,13 +1380,49 @@
           "time": "09:00",
           "status": "excluded",
           "reason": "Fora de la província"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-primavera-confrides/",
+          "name": "2027 PRIMAVERA CONFRIDES",
+          "date": "2027-05-08",
+          "town": "Confrides",
+          "distances": [
+            21.42
+          ],
+          "time": null,
+          "status": "excluded",
+          "reason": "Fora de la província"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-aquatrail-del-cabo/",
+          "name": "2027 AQUATRAIL DEL CABO",
+          "date": "2027-08-01",
+          "town": "Alicante",
+          "distances": [
+            1
+          ],
+          "time": null,
+          "status": "excluded",
+          "reason": "Fora de la província"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-cross-el-calvari/",
+          "name": "2027 CROSS EL CALVARI",
+          "date": "2027-03-14",
+          "town": "Mutxamel",
+          "distances": [
+            10
+          ],
+          "time": "09:30",
+          "status": "excluded",
+          "reason": "Fora de la província"
         }
       ]
     },
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-11T09:27:19.173Z",
+      "checkedAt": "2026-12-11T21:55:38.058Z",
       "status": "ok",
       "catalogEntries": 25,
       "read": 22,
@@ -1573,7 +1677,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-11T09:27:19.173Z",
+      "checkedAt": "2026-12-11T21:55:38.058Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -1619,7 +1723,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-11T09:27:19.173Z",
+      "checkedAt": "2026-12-11T21:55:38.058Z",
       "status": "ok",
       "catalogEntries": 6,
       "read": 5,
@@ -1691,7 +1795,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-11T09:27:19.173Z",
+      "checkedAt": "2026-12-11T21:55:38.058Z",
       "status": "ok",
       "catalogEntries": 20,
       "read": 21,
@@ -1941,7 +2045,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-11T09:27:19.173Z",
+      "checkedAt": "2026-12-11T21:55:38.058Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 3,
@@ -1987,7 +2091,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-11T09:27:19.173Z",
+      "checkedAt": "2026-12-11T21:55:38.058Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -2022,7 +2126,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-11T09:27:19.173Z",
+      "checkedAt": "2026-12-11T21:55:38.058Z",
       "status": "ok",
       "catalogEntries": 9,
       "read": 8,
