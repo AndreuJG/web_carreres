@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-11T21:55:38.058Z",
-  "today": "2026-12-11",
+  "checkedAt": "2026-12-12T09:27:16.655Z",
+  "today": "2026-12-12",
   "status": "ok",
   "window": {
-    "after": "2026-12-11",
-    "through": "2027-12-11",
+    "after": "2026-12-12",
+    "through": "2027-12-12",
     "province": "46",
     "radiusKm": null
   },
@@ -261,11 +261,11 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-11T21:55:38.058Z",
+      "checkedAt": "2026-12-12T09:27:16.655Z",
       "status": "ok",
       "catalogEntries": 20,
       "read": 26,
-      "eligible": 17,
+      "eligible": 16,
       "errors": [],
       "decisions": [
         {
@@ -366,7 +366,8 @@
             5
           ],
           "time": "18:30",
-          "status": "eligible"
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
           "url": "https://inscripciones.cronorunner.com/evento/ix-sant-silvestre-2026",
@@ -593,11 +594,11 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-11T21:55:38.058Z",
+      "checkedAt": "2026-12-12T09:27:16.655Z",
       "status": "ok",
-      "catalogEntries": 35,
-      "read": 24,
-      "eligible": 18,
+      "catalogEntries": 33,
+      "read": 23,
+      "eligible": 17,
       "errors": [],
       "decisions": [
         {
@@ -635,7 +636,8 @@
             8
           ],
           "time": "18:30",
-          "status": "eligible"
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
           "url": "https://sportmaniacs.com/es/races/vi-trail-algar-de-palancia-20k-iv-sprint-trail-11k-2026",
@@ -947,27 +949,13 @@
           "name": "CURSA TOMBATOSSALS 2026",
           "status": "excluded",
           "reason": "Fora de la província"
-        },
-        {
-          "url": "https://sportmaniacs.com/es/races/campeonato-autonmico-de-mushing-sprint-tierra-barracas-middot-castelln-12-13-de-diciembre-de-2026",
-          "name": "Natural Greatness Wild Race Campeonato Autonomico Mushing Tierra Comunidad Valenciana 2026",
-          "date": "2026-12-12",
-          "town": "Barracas",
-          "distances": [
-            1.2,
-            3.1,
-            5.9
-          ],
-          "time": "08:00",
-          "status": "excluded",
-          "reason": "Fora de la província"
         }
       ]
     },
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-11T21:55:38.058Z",
+      "checkedAt": "2026-12-12T09:27:16.655Z",
       "status": "ok",
       "catalogEntries": 16,
       "read": 14,
@@ -1176,7 +1164,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-11T21:55:38.058Z",
+      "checkedAt": "2026-12-12T09:27:16.655Z",
       "status": "ok",
       "catalogEntries": 16,
       "read": 20,
@@ -1422,7 +1410,7 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-11T21:55:38.058Z",
+      "checkedAt": "2026-12-12T09:27:16.655Z",
       "status": "ok",
       "catalogEntries": 25,
       "read": 22,
@@ -1465,20 +1453,20 @@
           "status": "eligible"
         },
         {
+          "url": "https://crono4sports.com/evento/iv-medieval-xtrem-race-peniscola",
+          "name": "IV Medieval Xtrem Race Peñíscola",
+          "status": "excluded",
+          "reason": "Fora de la província"
+        },
+        {
           "url": "https://crono4sports.com/evento/marsilvestre-solidaria-2026",
           "name": "VII MARSILVESTRE SOLIDARIA",
-          "date": "2026-12-12",
+          "date": "2026-12-13",
           "town": "Alboraya",
           "distances": [],
           "time": "10:30",
           "status": "excluded",
           "reason": "Modalitat exclosa o abonament de circuit"
-        },
-        {
-          "url": "https://crono4sports.com/evento/iv-medieval-xtrem-race-peniscola",
-          "name": "IV Medieval Xtrem Race Peñíscola",
-          "status": "excluded",
-          "reason": "Fora de la província"
         },
         {
           "url": "https://crono4sports.com/evento/xxiii-cursa-popular-penya-real",
@@ -1677,7 +1665,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-11T21:55:38.058Z",
+      "checkedAt": "2026-12-12T09:27:16.655Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -1723,7 +1711,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-11T21:55:38.058Z",
+      "checkedAt": "2026-12-12T09:27:16.655Z",
       "status": "ok",
       "catalogEntries": 6,
       "read": 5,
@@ -1795,7 +1783,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-11T21:55:38.058Z",
+      "checkedAt": "2026-12-12T09:27:16.655Z",
       "status": "ok",
       "catalogEntries": 20,
       "read": 21,
@@ -2045,7 +2033,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-11T21:55:38.058Z",
+      "checkedAt": "2026-12-12T09:27:16.655Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 3,
@@ -2091,7 +2079,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-11T21:55:38.058Z",
+      "checkedAt": "2026-12-12T09:27:16.655Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -2126,7 +2114,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-11T21:55:38.058Z",
+      "checkedAt": "2026-12-12T09:27:16.655Z",
       "status": "ok",
       "catalogEntries": 9,
       "read": 8,
