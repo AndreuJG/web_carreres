@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-12T09:27:16.655Z",
+  "checkedAt": "2026-12-12T20:41:26.892Z",
   "today": "2026-12-12",
   "status": "ok",
   "window": {
@@ -98,16 +98,6 @@
         {
           "label": "multiesport",
           "url": "https://multiesport.es/event/2027-cabeco-trail-de-aigues/"
-        }
-      ]
-    },
-    {
-      "name": "XXIII Cursa popular Penya Real",
-      "reason": "Població sense coordenades inequívoces",
-      "sources": [
-        {
-          "label": "crono4sports",
-          "url": "https://crono4sports.com/evento/xxiii-cursa-popular-penya-real"
         }
       ]
     },
@@ -261,7 +251,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-12T09:27:16.655Z",
+      "checkedAt": "2026-12-12T20:41:26.892Z",
       "status": "ok",
       "catalogEntries": 20,
       "read": 26,
@@ -594,7 +584,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-12T09:27:16.655Z",
+      "checkedAt": "2026-12-12T20:41:26.892Z",
       "status": "ok",
       "catalogEntries": 33,
       "read": 23,
@@ -955,7 +945,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-12T09:27:16.655Z",
+      "checkedAt": "2026-12-12T20:41:26.892Z",
       "status": "ok",
       "catalogEntries": 16,
       "read": 14,
@@ -1164,7 +1154,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-12T09:27:16.655Z",
+      "checkedAt": "2026-12-12T20:41:26.892Z",
       "status": "ok",
       "catalogEntries": 16,
       "read": 20,
@@ -1410,10 +1400,10 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-12T09:27:16.655Z",
+      "checkedAt": "2026-12-12T20:41:26.892Z",
       "status": "ok",
       "catalogEntries": 25,
-      "read": 22,
+      "read": 21,
       "eligible": 3,
       "errors": [],
       "decisions": [
@@ -1471,12 +1461,8 @@
         {
           "url": "https://crono4sports.com/evento/xxiii-cursa-popular-penya-real",
           "name": "XXIII Cursa popular Penya Real",
-          "date": "2026-12-13",
-          "town": "El Real de Gandia, Valencia",
-          "distances": [],
-          "time": "09:30",
           "status": "excluded",
-          "reason": "Població sense coordenades inequívoces"
+          "reason": "Fora de la província"
         },
         {
           "url": "https://crono4sports.com/evento/travesia-de-navidad-alicante-2026",
@@ -1665,7 +1651,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-12T09:27:16.655Z",
+      "checkedAt": "2026-12-12T20:41:26.892Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -1711,7 +1697,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-12T09:27:16.655Z",
+      "checkedAt": "2026-12-12T20:41:26.892Z",
       "status": "ok",
       "catalogEntries": 6,
       "read": 5,
@@ -1783,7 +1769,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-12T09:27:16.655Z",
+      "checkedAt": "2026-12-12T20:41:26.892Z",
       "status": "ok",
       "catalogEntries": 20,
       "read": 21,
@@ -2033,7 +2019,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-12T09:27:16.655Z",
+      "checkedAt": "2026-12-12T20:41:26.892Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 3,
@@ -2079,7 +2065,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-12T09:27:16.655Z",
+      "checkedAt": "2026-12-12T20:41:26.892Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -2114,7 +2100,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-12T09:27:16.655Z",
+      "checkedAt": "2026-12-12T20:41:26.892Z",
       "status": "ok",
       "catalogEntries": 9,
       "read": 8,
