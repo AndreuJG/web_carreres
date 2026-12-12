@@ -5,7 +5,8 @@
     "catalog": "7639a15f81005db3b7dd278701445fa5ae1d2da1",
     "parts": [
       {
-        "text": "<b>Resum diari de Córrer a prop · 12/12/2026</b>\n\nHui no hi ha novetats detectades en l’agenda.\n\nConsulta completada\n12/12/26 10:27 · hora de València\n\n<a href=\"https://carreresprop.vercel.app/\">Consulta l’agenda</a>"
+        "text": "<b>Resum diari de Córrer a prop · 12/12/2026</b>\n\nHui no hi ha novetats detectades en l’agenda.\n\nConsulta completada\n12/12/26 10:27 · hora de València\n\n<a href=\"https://carreresprop.vercel.app/\">Consulta l’agenda</a>",
+        "inFlight": true
       }
     ]
   }
