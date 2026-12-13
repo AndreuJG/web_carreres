@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-12T20:41:26.892Z",
-  "today": "2026-12-12",
+  "checkedAt": "2026-12-13T09:27:15.524Z",
+  "today": "2026-12-13",
   "status": "ok",
   "window": {
-    "after": "2026-12-12",
-    "through": "2027-12-12",
+    "after": "2026-12-13",
+    "through": "2027-12-13",
     "province": "46",
     "radiusKm": null
   },
@@ -251,9 +251,9 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-12T20:41:26.892Z",
+      "checkedAt": "2026-12-13T09:27:15.524Z",
       "status": "ok",
-      "catalogEntries": 20,
+      "catalogEntries": 19,
       "read": 26,
       "eligible": 16,
       "errors": [],
@@ -584,11 +584,11 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-12T20:41:26.892Z",
+      "checkedAt": "2026-12-13T09:27:15.524Z",
       "status": "ok",
-      "catalogEntries": 33,
+      "catalogEntries": 27,
       "read": 23,
-      "eligible": 17,
+      "eligible": 13,
       "errors": [],
       "decisions": [
         {
@@ -639,7 +639,8 @@
             20
           ],
           "time": "09:00",
-          "status": "eligible"
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
           "url": "https://sportmaniacs.com/es/races/pas-ras-2026",
@@ -650,7 +651,8 @@
             10
           ],
           "time": "09:00",
-          "status": "eligible"
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
           "url": "https://sportmaniacs.com/es/races/iii-10k-la-vall-de-sego-2026-quart-de-les-valls",
@@ -661,7 +663,8 @@
             10
           ],
           "time": "09:00",
-          "status": "eligible"
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
           "url": "https://sportmaniacs.com/es/races/runcancer-picassent-2026",
@@ -672,7 +675,8 @@
             10
           ],
           "time": "10:30",
-          "status": "eligible"
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
           "url": "https://sportmaniacs.com/es/races/runcancer-alcasser-2026",
@@ -927,25 +931,13 @@
           "name": "SAN SILVESTRE 2026-LES ALQUERIES",
           "status": "excluded",
           "reason": "Fora de la província"
-        },
-        {
-          "url": "https://sportmaniacs.com/es/races/xviii-trail-castellnovo-2026",
-          "name": "XVIII TRAIL CASTELLNOVO 2026",
-          "status": "excluded",
-          "reason": "Fora de la província"
-        },
-        {
-          "url": "https://sportmaniacs.com/es/races/cursa-tombatossals-2026",
-          "name": "CURSA TOMBATOSSALS 2026",
-          "status": "excluded",
-          "reason": "Fora de la província"
         }
       ]
     },
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-12T20:41:26.892Z",
+      "checkedAt": "2026-12-13T09:27:15.524Z",
       "status": "ok",
       "catalogEntries": 16,
       "read": 14,
@@ -1154,7 +1146,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-12T20:41:26.892Z",
+      "checkedAt": "2026-12-13T09:27:15.524Z",
       "status": "ok",
       "catalogEntries": 16,
       "read": 20,
@@ -1400,7 +1392,7 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-12T20:41:26.892Z",
+      "checkedAt": "2026-12-13T09:27:15.524Z",
       "status": "ok",
       "catalogEntries": 25,
       "read": 21,
@@ -1456,7 +1448,7 @@
           "distances": [],
           "time": "10:30",
           "status": "excluded",
-          "reason": "Modalitat exclosa o abonament de circuit"
+          "reason": "Fora del període"
         },
         {
           "url": "https://crono4sports.com/evento/xxiii-cursa-popular-penya-real",
@@ -1651,7 +1643,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-12T20:41:26.892Z",
+      "checkedAt": "2026-12-13T09:27:15.524Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -1697,11 +1689,11 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-12T20:41:26.892Z",
+      "checkedAt": "2026-12-13T09:27:15.524Z",
       "status": "ok",
       "catalogEntries": 6,
       "read": 5,
-      "eligible": 3,
+      "eligible": 2,
       "errors": [],
       "decisions": [
         {
@@ -1713,7 +1705,8 @@
             10
           ],
           "time": "09:00",
-          "status": "eligible"
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
           "url": "https://www.valenciaciudaddelrunning.com/evento/10k-valencia/",
@@ -1769,11 +1762,11 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-12T20:41:26.892Z",
+      "checkedAt": "2026-12-13T09:27:15.524Z",
       "status": "ok",
       "catalogEntries": 20,
       "read": 21,
-      "eligible": 15,
+      "eligible": 14,
       "errors": [],
       "decisions": [
         {
@@ -1823,7 +1816,8 @@
             10
           ],
           "time": "09:00",
-          "status": "eligible"
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
           "url": "https://www.fdmvalencia.es/es/eventos/san-silvestre-valencia-2026/",
@@ -2019,11 +2013,11 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-12T20:41:26.892Z",
+      "checkedAt": "2026-12-13T09:27:15.524Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 3,
-      "eligible": 2,
+      "eligible": 1,
       "errors": [],
       "decisions": [
         {
@@ -2047,7 +2041,8 @@
             10
           ],
           "time": "10:30",
-          "status": "eligible"
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
           "url": "https://runcancer.com/events/alcasser-2026/",
@@ -2065,7 +2060,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-12T20:41:26.892Z",
+      "checkedAt": "2026-12-13T09:27:15.524Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -2100,11 +2095,11 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-12T20:41:26.892Z",
+      "checkedAt": "2026-12-13T09:27:15.524Z",
       "status": "ok",
-      "catalogEntries": 9,
+      "catalogEntries": 7,
       "read": 8,
-      "eligible": 3,
+      "eligible": 2,
       "errors": [],
       "decisions": [
         {
@@ -2167,7 +2162,8 @@
             21.64
           ],
           "time": "09:00",
-          "status": "eligible"
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
           "url": "https://www.mychip.es/e/xv-trail-muntanya-de-vallada",
@@ -2192,12 +2188,6 @@
           ],
           "time": "09:30",
           "status": "eligible"
-        },
-        {
-          "url": "https://www.mychip.es/e/sprint-trail-la-mola-calp-9e-circuit-trail-marina-2627",
-          "name": "XXII TRAIL SERRA D'OLTÀ ‐ CALP, 9e. Circuit Trail Marina 26/27",
-          "status": "excluded",
-          "reason": "Fora de la província"
         },
         {
           "url": "https://www.mychip.es/e/42-carrera-popular-caixabank-villa-de-aranjuez",
