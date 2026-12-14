@@ -8,6 +8,12 @@
   },
   "sources": [
     {
+      "id": "dorsal1",
+      "name": "Dorsal1",
+      "url": "https://dorsal1.com/inscripciones/",
+      "description": "Fitxa d’inscripció de la San Silvestre de Requena."
+    },
+    {
       "id": "cronorunner",
       "name": "Cronorunner",
       "url": "https://inscripciones.cronorunner.com/eventos",
@@ -85,6 +91,65 @@
     }
   ],
   "races": [
+    {
+      "id": "silvestre-requena-2026",
+      "name": "Carrera San Silvestre Requena",
+      "date": "2026-12-26",
+      "time": "19:00",
+      "town": "Requena",
+      "lat": 39.48834,
+      "lon": -1.10044,
+      "location": "Requena",
+      "distances": [
+        4.7
+      ],
+      "type": "popular",
+      "sourceIds": [
+        "dorsal1"
+      ],
+      "sources": [
+        {
+          "label": "Dorsal1 · fitxa i inscripcions",
+          "url": "https://dorsal1.com/producto/carrera-san-silvestre-requena-2026/"
+        }
+      ],
+      "url": "https://dorsal1.com/producto/carrera-san-silvestre-requena-2026/",
+      "note": "Cursa d’adults de 4,7 km. La convocatòria també anuncia proves infantils.",
+      "verifiedAt": "2026-12-14",
+      "verification": "manual"
+    },
+    {
+      "id": "trail-requena-rebollar-2027",
+      "name": "XIII Trail Requena, el Rebollar",
+      "date": "2027-04-18",
+      "time": "09:00",
+      "town": "Requena",
+      "lat": 39.46834,
+      "lon": -1.01199,
+      "location": "Centre d’El Rebollar, pedania de Requena",
+      "distances": [
+        14,
+        22
+      ],
+      "type": "trail",
+      "sourceIds": [
+        "rockthesport"
+      ],
+      "sources": [
+        {
+          "label": "RockTheSport · fitxa i inscripcions",
+          "url": "https://www.rockthesport.com/es/evento/xiii-trail-requena-el-rebollar"
+        },
+        {
+          "label": "Club Trail Requena · reglament de 2027",
+          "url": "https://rtsfiles.blob.core.windows.net/documentos/8f4837cd-dcb6-4b23-af1a-3ef302e87211.pdf"
+        }
+      ],
+      "url": "https://www.rockthesport.com/es/evento/xiii-trail-requena-el-rebollar",
+      "note": "Trail de 22 km i SprintTrail de 14 km. L’organització també programa una caminada de 10 km. L’hora d’eixida és la prevista en el reglament.",
+      "verifiedAt": "2026-12-14",
+      "verification": "manual"
+    },
     {
       "id": "catarroja-2026",
       "name": "10K Volta a Peu Port de Catarroja",
