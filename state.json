@@ -1,4 +1,12 @@
 {
   "catalog": "7e7aa5028d042c31c539db815ddf67ff8a3cbbf5",
-  "lastSentDay": "2026-12-13"
+  "lastSentDay": "2026-12-13",
+  "pending": {
+    "catalog": "0d3353f7a386d52594b48587834a8859dcc21c9b",
+    "parts": [
+      {
+        "text": "<b>Novetats de Córrer a prop · 14/12/2026</b>\n\n<b>Nova carrera</b> · <a href=\"https://www.mychip.es/e/xvii-sant-silvestre-algemesi-2026\">XVII Sant Silvestre Algemesí, 2026</a>\nAlgemesí · 30/12/2026 · 4 km\n\n<b>Nova carrera</b> · <a href=\"https://www.fdmvalencia.es/eventos/maraton-valencia-trinidad-alfonso-zurich-2027/\">Maratón València Trinidad Alfonso Zurich 2027</a>\nValència · 05/12/2027 · 42 km\n\n<b>Estat de l’actualització</b>\n\nConsulta completada\n14/12/26 10:27 · hora de València\n\n<a href=\"https://carreresprop.vercel.app/\">Consulta l’agenda</a>"
+      }
+    ]
+  }
 }
