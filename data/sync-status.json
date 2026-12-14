@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-14T09:27:19.410Z",
+  "checkedAt": "2026-12-14T22:28:25.973Z",
   "today": "2026-12-14",
   "status": "ok",
   "window": {
@@ -9,22 +9,7 @@
     "province": "46",
     "radiusKm": null
   },
-  "changes": [
-    {
-      "kind": "added",
-      "id": "auto-fdm-70a47c2b5c21",
-      "name": "Maratón València Trinidad Alfonso Zurich 2027",
-      "url": "https://www.fdmvalencia.es/eventos/maraton-valencia-trinidad-alfonso-zurich-2027/",
-      "source": "fdm"
-    },
-    {
-      "kind": "added",
-      "id": "auto-mychip-2587f56c155e",
-      "name": "XVII Sant Silvestre Algemesí, 2026",
-      "url": "https://www.mychip.es/e/xvii-sant-silvestre-algemesi-2026",
-      "source": "mychip"
-    }
-  ],
+  "changes": [],
   "pending": [
     {
       "name": "VIII Trail Kids 3 Pics Vilamarxant",
@@ -147,6 +132,16 @@
       ]
     },
     {
+      "name": "XIX Volta a Peu L'Alqueria de la Comtessa",
+      "reason": "Població sense coordenades inequívoces",
+      "sources": [
+        {
+          "label": "crono4sports",
+          "url": "https://crono4sports.com/evento/xix-volta-a-peu-lalqueria-de-la-comtessa"
+        }
+      ]
+    },
+    {
       "name": "San Silvestre Solidaria Carpesa",
       "reason": "Distància de carrera sense confirmar",
       "sources": [
@@ -183,6 +178,16 @@
         {
           "label": "fdm",
           "url": "https://www.fdmvalencia.es/eventos/volta-a-peu-valencia-2027/"
+        }
+      ]
+    },
+    {
+      "name": "Mini Maratón València MSC 2027",
+      "reason": "Distància de carrera sense confirmar",
+      "sources": [
+        {
+          "label": "fdm",
+          "url": "https://www.fdmvalencia.es/eventos/mini-maraton-valencia-msc-2027/"
         }
       ]
     },
@@ -266,7 +271,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-14T09:27:19.410Z",
+      "checkedAt": "2026-12-14T22:28:25.973Z",
       "status": "ok",
       "catalogEntries": 19,
       "read": 26,
@@ -599,7 +604,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-14T09:27:19.410Z",
+      "checkedAt": "2026-12-14T22:28:25.973Z",
       "status": "ok",
       "catalogEntries": 27,
       "read": 23,
@@ -659,7 +664,7 @@
         },
         {
           "url": "https://sportmaniacs.com/es/races/pas-ras-2026",
-          "name": "Pas Ras 2026",
+          "name": "38º Pas Ras al port de Valencia",
           "date": "2026-12-13",
           "town": "València",
           "distances": [
@@ -952,7 +957,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-14T09:27:19.410Z",
+      "checkedAt": "2026-12-14T22:28:25.973Z",
       "status": "ok",
       "catalogEntries": 17,
       "read": 15,
@@ -1178,7 +1183,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-14T09:27:19.410Z",
+      "checkedAt": "2026-12-14T22:28:25.973Z",
       "status": "ok",
       "catalogEntries": 16,
       "read": 20,
@@ -1425,10 +1430,10 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-14T09:27:19.410Z",
+      "checkedAt": "2026-12-14T22:28:25.973Z",
       "status": "ok",
-      "catalogEntries": 22,
-      "read": 20,
+      "catalogEntries": 23,
+      "read": 21,
       "eligible": 3,
       "errors": [],
       "decisions": [
@@ -1536,6 +1541,16 @@
           "time": "08:45",
           "status": "excluded",
           "reason": "Distància de carrera sense confirmar"
+        },
+        {
+          "url": "https://crono4sports.com/evento/xix-volta-a-peu-lalqueria-de-la-comtessa",
+          "name": "XIX Volta a Peu L'Alqueria de la Comtessa",
+          "date": "2027-01-10",
+          "town": "L’ Alqueria de la Comtessa, Valencia",
+          "distances": [],
+          "time": "09:30",
+          "status": "excluded",
+          "reason": "Població sense coordenades inequívoces"
         },
         {
           "url": "https://crono4sports.com/evento/triple3-fitness",
@@ -1654,7 +1669,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-14T09:27:19.410Z",
+      "checkedAt": "2026-12-14T22:28:25.973Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -1700,7 +1715,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-14T09:27:19.410Z",
+      "checkedAt": "2026-12-14T22:28:25.973Z",
       "status": "ok",
       "catalogEntries": 5,
       "read": 4,
@@ -1761,10 +1776,10 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-14T09:27:19.410Z",
+      "checkedAt": "2026-12-14T22:28:25.973Z",
       "status": "ok",
-      "catalogEntries": 21,
-      "read": 22,
+      "catalogEntries": 22,
+      "read": 23,
       "eligible": 15,
       "errors": [],
       "decisions": [
@@ -1988,6 +2003,17 @@
           "status": "eligible"
         },
         {
+          "url": "https://www.fdmvalencia.es/eventos/maraton-valencia-trinidad-alfonso-zurich-2027/",
+          "name": "Maratón València Trinidad Alfonso Zurich 2027",
+          "date": "2027-12-05",
+          "town": "València",
+          "distances": [
+            42
+          ],
+          "time": "08:15",
+          "status": "eligible"
+        },
+        {
           "url": "https://www.fdmvalencia.es/eventos/gran-premio-internacional-de-atletismo-ciudad-de-valencia-2027/",
           "name": "Meeting Maratón València 2027",
           "date": "2027-01-28",
@@ -2008,22 +2034,21 @@
           "reason": "Distància de carrera sense confirmar"
         },
         {
-          "url": "https://www.fdmvalencia.es/eventos/maraton-valencia-trinidad-alfonso-zurich-2027/",
-          "name": "Maratón València Trinidad Alfonso Zurich 2027",
-          "date": "2027-12-05",
+          "url": "https://www.fdmvalencia.es/eventos/mini-maraton-valencia-msc-2027/",
+          "name": "Mini Maratón València MSC 2027",
+          "date": "2027-12-04",
           "town": "València",
-          "distances": [
-            42
-          ],
-          "time": "08:15",
-          "status": "eligible"
+          "distances": [],
+          "time": "11:00",
+          "status": "excluded",
+          "reason": "Distància de carrera sense confirmar"
         }
       ]
     },
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-14T09:27:19.410Z",
+      "checkedAt": "2026-12-14T22:28:25.973Z",
       "status": "ok",
       "catalogEntries": 1,
       "read": 3,
@@ -2070,7 +2095,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-14T09:27:19.410Z",
+      "checkedAt": "2026-12-14T22:28:25.973Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -2105,7 +2130,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-14T09:27:19.410Z",
+      "checkedAt": "2026-12-14T22:28:25.973Z",
       "status": "ok",
       "catalogEntries": 9,
       "read": 9,
@@ -2200,6 +2225,17 @@
           "status": "eligible"
         },
         {
+          "url": "https://www.mychip.es/e/xvii-sant-silvestre-algemesi-2026",
+          "name": "XVII Sant Silvestre Algemesí, 2026",
+          "date": "2026-12-30",
+          "town": "Algemesí",
+          "distances": [
+            4
+          ],
+          "time": "19:30",
+          "status": "eligible"
+        },
+        {
           "url": "https://www.mychip.es/e/42-carrera-popular-caixabank-villa-de-aranjuez",
           "name": "42 CARRERA POPULAR CAIXABANK VILLA DE ARANJUEZ",
           "status": "excluded",
@@ -2232,17 +2268,6 @@
           "time": "18:30",
           "status": "excluded",
           "reason": "Distància de carrera sense confirmar"
-        },
-        {
-          "url": "https://www.mychip.es/e/xvii-sant-silvestre-algemesi-2026",
-          "name": "XVII Sant Silvestre Algemesí, 2026",
-          "date": "2026-12-30",
-          "town": "Algemesí",
-          "distances": [
-            4
-          ],
-          "time": "19:30",
-          "status": "eligible"
         },
         {
           "url": "https://www.mychip.es/e/san-silvestre-vallera-2026",
