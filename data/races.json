@@ -148,7 +148,25 @@
       "url": "https://www.rockthesport.com/es/evento/xiii-trail-requena-el-rebollar",
       "note": "Trail de 22 km i SprintTrail de 14 km. L’organització també programa una caminada de 10 km. L’hora d’eixida és la prevista en el reglament.",
       "verifiedAt": "2026-12-14",
-      "verification": "manual"
+      "verification": "manual",
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2025,
+          "modality": "Sprint Trail 14 km",
+          "url": "https://ca.wikiloc.com/rutes-cursa-de-muntanya/ruta-en-requena-el-rebollar-trail-14-km-2025-213041322",
+          "sourceUrl": "https://ca.wikiloc.com/rutes-cursa-de-muntanya/ruta-en-requena-el-rebollar-trail-14-km-2025-213041322",
+          "source": "comunitat"
+        },
+        {
+          "kind": "wikiloc",
+          "year": 2024,
+          "modality": "Trail 23,66 km",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/trail-requena-el-rebollar-2024-167188351",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera-por-montana/trail-requena-el-rebollar-2024-167188351",
+          "source": "comunitat"
+        }
+      ]
     },
     {
       "id": "catarroja-2026",
@@ -1740,7 +1758,17 @@
             "checkedAt": "2026-12-14T09:27:19.410Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "pdf",
+          "year": 2026,
+          "modality": "5 km",
+          "url": "https://inscripciones.cronorunner.com/api/events/editions/82/regulation#page=3",
+          "sourceUrl": "https://inscripciones.cronorunner.com/api/events/editions/82/regulation#page=3",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "paiporta-picanya-2026",
@@ -1752,7 +1780,7 @@
       "lon": -0.418,
       "location": "Paiporta; consulta el punt d’eixida en la convocatòria",
       "distances": [
-        10,
+        10.548,
         21.0975
       ],
       "type": "popular",
@@ -1768,11 +1796,15 @@
         {
           "label": "mychip · lectura automàtica",
           "url": "https://www.mychip.es/e/quarta-i-mitja-marato-paiporta-picanya-2026"
+        },
+        {
+          "label": "Club d’Atletisme Paiporta · reglament de 2026",
+          "url": "https://rtsfiles.blob.core.windows.net/documentos/cdd7c38f-e14a-4fc1-94a6-2cc904b3fe4d.pdf"
         }
       ],
       "url": "https://web.rockthesport.com/es/event/quarta-i-mitja-marato-paiporta-picanya-2026",
-      "note": "La fitxa publica les 09:30 i categories Quarta (etiquetada 10KM) i Mitja. Consulta la distància exacta de la Quarta i els horaris de cada modalitat amb l’organització.",
-      "verifiedAt": "2026-11-08",
+      "note": "La Quarta fa una volta de 10,548 km i ix a les 09:30. La Mitja fa dues voltes i ix a les 10:00, segons el reglament.",
+      "verifiedAt": "2026-12-14",
       "automation": {
         "checkedAt": "2026-12-14T09:27:19.410Z",
         "observations": {
@@ -1795,8 +1827,21 @@
             "location": "Calle Jaume I",
             "checkedAt": "2026-12-14T09:27:19.410Z"
           }
+        },
+        "lockedFields": [
+          "distances"
+        ]
+      },
+      "routes": [
+        {
+          "kind": "pdf",
+          "year": 2026,
+          "modality": "10,548 km / 21,097 km",
+          "url": "https://rtsfiles.blob.core.windows.net/documentos/cdd7c38f-e14a-4fc1-94a6-2cc904b3fe4d.pdf#page=4",
+          "sourceUrl": "https://rtsfiles.blob.core.windows.net/documentos/cdd7c38f-e14a-4fc1-94a6-2cc904b3fe4d.pdf",
+          "source": "organització"
         }
-      }
+      ]
     },
     {
       "id": "auto-cronorunner-26615409ae2d",
@@ -1878,7 +1923,17 @@
             "checkedAt": "2026-12-14T09:27:19.410Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2016,
+          "modality": "12,5 km",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/sansil-trail-calles-chelva-calles-15993629",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera-por-montana/sansil-trail-calles-chelva-calles-15993629",
+          "source": "comunitat"
+        }
+      ]
     },
     {
       "id": "foios-2026",
@@ -2150,7 +2205,17 @@
             "checkedAt": "2026-12-14T09:27:19.410Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2023,
+          "modality": "Sprint Trail 10 km",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/ii-trail-barx-10k-41415633",
+          "sourceUrl": "https://trifitness31.eu/v-san-silvestre-trail-barx/",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "auto-cronorunner-ce4230f579fd",
@@ -2505,7 +2570,17 @@
       ],
       "url": "https://www.fdmvalencia.es/es/eventos/san-silvestre-valencia-2026/",
       "note": "La fitxa municipal publica el 30 de desembre, 5 km i eixida a les 20:00.",
-      "verifiedAt": "2026-11-08"
+      "verifiedAt": "2026-11-08",
+      "routes": [
+        {
+          "kind": "pdf",
+          "year": 2026,
+          "modality": "5 km",
+          "url": "https://www.valencia.es/documents/d/guest/reglamento_san_silvestre_2026#page=1",
+          "sourceUrl": "https://www.fdmvalencia.es/es/eventos/san-silvestre-valencia-2026/",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "auto-runatica-90d97607e4f9",
@@ -2680,7 +2755,25 @@
             "checkedAt": "2026-12-14T09:27:19.410Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2025,
+          "modality": "Sprint Trail 12 km",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/sprint-y-caminata-trail-la-foguera-canals-197272969",
+          "sourceUrl": "https://trifitness31.eu/iv-trail-la-foguera-canals/",
+          "source": "organització"
+        },
+        {
+          "kind": "wikiloc",
+          "year": 2025,
+          "modality": "Trail",
+          "url": "https://www.wikiloc.com/trail-running-trails/trail-la-foguera-canals-2025-197353816",
+          "sourceUrl": "https://trifitness31.eu/iv-trail-la-foguera-canals/",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "auto-sportmaniacs-1332d1e59cf4",
@@ -3032,7 +3125,17 @@
             "checkedAt": "2026-12-14T09:27:19.410Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2025,
+          "modality": "Ràpid Trail 14 km",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/trail-3-pics-les-rodanes-14k-199305211",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera-por-montana/trail-3-pics-les-rodanes-14k-199305211",
+          "source": "comunitat"
+        }
+      ]
     },
     {
       "id": "auto-sportmaniacs-66e1f4c38a69",
@@ -3325,7 +3428,25 @@
             "checkedAt": "2026-12-14T09:27:19.410Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2024,
+          "modality": "Sprint Trail 13 km",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/santa-ana-trail-llosa-de-ranes-161106759",
+          "sourceUrl": "https://www.runatica.com/event/doc/24042101reglamento.pdf",
+          "source": "organització"
+        },
+        {
+          "kind": "wikiloc",
+          "year": 2024,
+          "modality": "Trail 20 km",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/santa-ana-trail-llosa-de-ranes-161148952",
+          "sourceUrl": "https://www.runatica.com/event/doc/24042101reglamento.pdf",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "auto-multiesport-4563b7f470f3",
