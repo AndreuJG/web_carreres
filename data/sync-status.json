@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T09:27:18.196Z",
+  "checkedAt": "2026-12-16T15:56:28.420Z",
   "today": "2026-12-16",
   "status": "ok",
   "window": {
@@ -9,7 +9,22 @@
     "province": "46",
     "radiusKm": null
   },
-  "changes": [],
+  "changes": [
+    {
+      "kind": "added",
+      "id": "auto-cronorunner-3e53628801d5",
+      "name": "II 8K Sant Antoni de Fortaleny",
+      "url": "https://inscripciones.cronorunner.com/evento/ii-8k-sant-antoni-de-fortaleny",
+      "source": "cronorunner"
+    },
+    {
+      "kind": "added",
+      "id": "auto-sportmaniacs-1cdc977be226",
+      "name": "22º CIRCUIT DE CARRERES CAIXA POPULAR CIUTAT DE VALÈNCIA",
+      "url": "https://sportmaniacs.com/es/races/22ordm-circuit-de-carreres-caixa-popular-ciutat-de-valncia",
+      "source": "sportmaniacs"
+    }
+  ],
   "pending": [
     {
       "name": "VIII Trail Kids 3 Pics Vilamarxant",
@@ -271,11 +286,11 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-16T09:27:18.196Z",
+      "checkedAt": "2026-12-16T15:56:28.420Z",
       "status": "ok",
       "catalogEntries": 19,
       "read": 26,
-      "eligible": 16,
+      "eligible": 17,
       "errors": [],
       "decisions": [
         {
@@ -588,10 +603,11 @@
           "name": "II 8K Sant Antoni de Fortaleny",
           "date": "2027-01-24",
           "town": "Fortaleny",
-          "distances": [],
-          "time": null,
-          "status": "excluded",
-          "reason": "Modalitat exclosa o abonament de circuit"
+          "distances": [
+            8
+          ],
+          "time": "10:00",
+          "status": "eligible"
         },
         {
           "url": "https://inscripciones.cronorunner.com/evento/carrera-vertical-gran-hotel-bali-2027",
@@ -604,11 +620,11 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-16T09:27:18.196Z",
+      "checkedAt": "2026-12-16T15:56:28.420Z",
       "status": "ok",
-      "catalogEntries": 28,
-      "read": 24,
-      "eligible": 14,
+      "catalogEntries": 29,
+      "read": 25,
+      "eligible": 15,
       "errors": [],
       "decisions": [
         {
@@ -866,6 +882,17 @@
           "status": "eligible"
         },
         {
+          "url": "https://sportmaniacs.com/es/races/22ordm-circuit-de-carreres-caixa-popular-ciutat-de-valncia",
+          "name": "22º CIRCUIT DE CARRERES CAIXA POPULAR CIUTAT DE VALÈNCIA",
+          "date": "2027-10-10",
+          "town": "València",
+          "distances": [
+            40
+          ],
+          "time": null,
+          "status": "eligible"
+        },
+        {
           "url": "https://sportmaniacs.com/es/races/tarahumara-trail---btt-2027",
           "name": "TARAHUMARA TRAIL - BTT 2027",
           "status": "excluded",
@@ -970,7 +997,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-16T09:27:18.196Z",
+      "checkedAt": "2026-12-16T15:56:28.420Z",
       "status": "ok",
       "catalogEntries": 17,
       "read": 15,
@@ -1196,7 +1223,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-16T09:27:18.196Z",
+      "checkedAt": "2026-12-16T15:56:28.420Z",
       "status": "ok",
       "catalogEntries": 15,
       "read": 19,
@@ -1431,7 +1458,7 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-16T09:27:18.196Z",
+      "checkedAt": "2026-12-16T15:56:28.420Z",
       "status": "ok",
       "catalogEntries": 22,
       "read": 20,
@@ -1660,7 +1687,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-16T09:27:18.196Z",
+      "checkedAt": "2026-12-16T15:56:28.420Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -1706,7 +1733,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-16T09:27:18.196Z",
+      "checkedAt": "2026-12-16T15:56:28.420Z",
       "status": "ok",
       "catalogEntries": 5,
       "read": 4,
@@ -1767,7 +1794,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-16T09:27:18.196Z",
+      "checkedAt": "2026-12-16T15:56:28.420Z",
       "status": "ok",
       "catalogEntries": 22,
       "read": 23,
@@ -2039,7 +2066,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-16T09:27:18.196Z",
+      "checkedAt": "2026-12-16T15:56:28.420Z",
       "status": "ok",
       "catalogEntries": 1,
       "read": 3,
@@ -2086,7 +2113,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-16T09:27:18.196Z",
+      "checkedAt": "2026-12-16T15:56:28.420Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -2121,7 +2148,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-16T09:27:18.196Z",
+      "checkedAt": "2026-12-16T15:56:28.420Z",
       "status": "ok",
       "catalogEntries": 9,
       "read": 9,
