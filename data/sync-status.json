@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T01:06:18.739Z",
+  "checkedAt": "2026-12-16T09:27:18.196Z",
   "today": "2026-12-16",
   "status": "ok",
   "window": {
@@ -9,15 +9,7 @@
     "province": "46",
     "radiusKm": null
   },
-  "changes": [
-    {
-      "kind": "added",
-      "id": "auto-sportmaniacs-5d434dca7d0f",
-      "name": "XVIII Edición de la Subida al Pico de Chelva 2027",
-      "url": "https://sportmaniacs.com/es/races/xviii-edicion-de-la-subida-al-pico-de-chelva-2027",
-      "source": "sportmaniacs"
-    }
-  ],
+  "changes": [],
   "pending": [
     {
       "name": "VIII Trail Kids 3 Pics Vilamarxant",
@@ -279,7 +271,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-16T01:06:18.739Z",
+      "checkedAt": "2026-12-16T09:27:18.196Z",
       "status": "ok",
       "catalogEntries": 19,
       "read": 26,
@@ -612,7 +604,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-16T01:06:18.739Z",
+      "checkedAt": "2026-12-16T09:27:18.196Z",
       "status": "ok",
       "catalogEntries": 28,
       "read": 24,
@@ -838,6 +830,19 @@
           "status": "eligible"
         },
         {
+          "url": "https://sportmaniacs.com/es/races/xviii-edicion-de-la-subida-al-pico-de-chelva-2027",
+          "name": "XVIII Edición de la Subida al Pico de Chelva 2027",
+          "date": "2027-04-11",
+          "town": "Chelva",
+          "distances": [
+            10.5,
+            16,
+            30
+          ],
+          "time": "08:30",
+          "status": "eligible"
+        },
+        {
           "url": "https://sportmaniacs.com/es/races/3ordm-memorandum-alina-sanfelix",
           "name": "3º MEMORANDUM ALINA SANFELIX",
           "date": "2027-05-01",
@@ -858,19 +863,6 @@
             9
           ],
           "time": "15:30",
-          "status": "eligible"
-        },
-        {
-          "url": "https://sportmaniacs.com/es/races/xviii-edicion-de-la-subida-al-pico-de-chelva-2027",
-          "name": "XVIII Edición de la Subida al Pico de Chelva 2027",
-          "date": "2027-04-11",
-          "town": "Chelva",
-          "distances": [
-            10.5,
-            16,
-            30
-          ],
-          "time": "08:30",
           "status": "eligible"
         },
         {
@@ -978,7 +970,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-16T01:06:18.739Z",
+      "checkedAt": "2026-12-16T09:27:18.196Z",
       "status": "ok",
       "catalogEntries": 17,
       "read": 15,
@@ -1204,7 +1196,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-16T01:06:18.739Z",
+      "checkedAt": "2026-12-16T09:27:18.196Z",
       "status": "ok",
       "catalogEntries": 15,
       "read": 19,
@@ -1439,10 +1431,10 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-16T01:06:18.739Z",
+      "checkedAt": "2026-12-16T09:27:18.196Z",
       "status": "ok",
-      "catalogEntries": 23,
-      "read": 21,
+      "catalogEntries": 22,
+      "read": 20,
       "eligible": 3,
       "errors": [],
       "decisions": [
@@ -1634,16 +1626,6 @@
           "reason": "Modalitat exclosa o abonament de circuit"
         },
         {
-          "url": "https://crono4sports.com/evento/valhalla-games",
-          "name": "Valhalla Games",
-          "date": "2027-04-17",
-          "town": "Vila-real",
-          "distances": [],
-          "time": "09:00",
-          "status": "excluded",
-          "reason": "Modalitat exclosa o abonament de circuit"
-        },
-        {
           "url": "https://crono4sports.com/evento/olympus-race-andorra",
           "name": "Olympus Race Andorra",
           "date": "2027-05-01",
@@ -1678,7 +1660,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-16T01:06:18.739Z",
+      "checkedAt": "2026-12-16T09:27:18.196Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -1724,7 +1706,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-16T01:06:18.739Z",
+      "checkedAt": "2026-12-16T09:27:18.196Z",
       "status": "ok",
       "catalogEntries": 5,
       "read": 4,
@@ -1785,7 +1767,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-16T01:06:18.739Z",
+      "checkedAt": "2026-12-16T09:27:18.196Z",
       "status": "ok",
       "catalogEntries": 22,
       "read": 23,
@@ -2057,7 +2039,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-16T01:06:18.739Z",
+      "checkedAt": "2026-12-16T09:27:18.196Z",
       "status": "ok",
       "catalogEntries": 1,
       "read": 3,
@@ -2104,7 +2086,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-16T01:06:18.739Z",
+      "checkedAt": "2026-12-16T09:27:18.196Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -2139,7 +2121,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-16T01:06:18.739Z",
+      "checkedAt": "2026-12-16T09:27:18.196Z",
       "status": "ok",
       "catalogEntries": 9,
       "read": 9,
