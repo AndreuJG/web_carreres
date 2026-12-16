@@ -1,13 +1,4 @@
 {
-  "catalog": "4c192d18aabae67f72338b4ea264857301154d9f",
-  "lastSentDay": "2026-12-15",
-  "pending": {
-    "catalog": "764c000a57eed70d540d6267d8bffafa63434191",
-    "parts": [
-      {
-        "text": "<b>Novetats de Córrer a prop · 16/12/2026</b>\n\n<b>Nova carrera</b> · <a href=\"https://sportmaniacs.com/es/races/xviii-edicion-de-la-subida-al-pico-de-chelva-2027\">XVIII Edición de la Subida al Pico de Chelva 2027</a>\nChelva · 11/04/2027 · 10,5 / 16 / 30 km\n\n<b>Estat de l’actualització</b>\n\nConsulta completada\n16/12/26 10:27 · hora de València\n\n<a href=\"https://carreresprop.vercel.app/\">Consulta l’agenda</a>",
-        "messageId": 33
-      }
-    ]
-  }
+  "catalog": "764c000a57eed70d540d6267d8bffafa63434191",
+  "lastSentDay": "2026-12-16"
 }
