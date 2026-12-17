@@ -1,30 +1,15 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T15:56:28.420Z",
-  "today": "2026-12-16",
+  "checkedAt": "2026-12-17T09:27:20.966Z",
+  "today": "2026-12-17",
   "status": "ok",
   "window": {
-    "after": "2026-12-16",
-    "through": "2027-12-16",
+    "after": "2026-12-17",
+    "through": "2027-12-17",
     "province": "46",
     "radiusKm": null
   },
-  "changes": [
-    {
-      "kind": "added",
-      "id": "auto-cronorunner-3e53628801d5",
-      "name": "II 8K Sant Antoni de Fortaleny",
-      "url": "https://inscripciones.cronorunner.com/evento/ii-8k-sant-antoni-de-fortaleny",
-      "source": "cronorunner"
-    },
-    {
-      "kind": "added",
-      "id": "auto-sportmaniacs-1cdc977be226",
-      "name": "22º CIRCUIT DE CARRERES CAIXA POPULAR CIUTAT DE VALÈNCIA",
-      "url": "https://sportmaniacs.com/es/races/22ordm-circuit-de-carreres-caixa-popular-ciutat-de-valncia",
-      "source": "sportmaniacs"
-    }
-  ],
+  "changes": [],
   "pending": [
     {
       "name": "VIII Trail Kids 3 Pics Vilamarxant",
@@ -153,6 +138,16 @@
         {
           "label": "crono4sports",
           "url": "https://crono4sports.com/evento/xix-volta-a-peu-lalqueria-de-la-comtessa"
+        }
+      ]
+    },
+    {
+      "name": "XI Cursa Popular Rafelcofer",
+      "reason": "Distància de carrera sense confirmar",
+      "sources": [
+        {
+          "label": "crono4sports",
+          "url": "https://crono4sports.com/evento/xi-cursa-popular-rafelcofer"
         }
       ]
     },
@@ -286,7 +281,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-16T15:56:28.420Z",
+      "checkedAt": "2026-12-17T09:27:20.966Z",
       "status": "ok",
       "catalogEntries": 19,
       "read": 26,
@@ -562,6 +557,17 @@
           "status": "eligible"
         },
         {
+          "url": "https://inscripciones.cronorunner.com/evento/ii-8k-sant-antoni-de-fortaleny",
+          "name": "II 8K Sant Antoni de Fortaleny",
+          "date": "2027-01-24",
+          "town": "Fortaleny",
+          "distances": [
+            8
+          ],
+          "time": "10:00",
+          "status": "eligible"
+        },
+        {
           "url": "https://inscripciones.cronorunner.com/evento/gala-circuit-caixa-popular-l-horta-sud-2026",
           "name": "Gala circuit Caixa Popular l'Horta sud 2026",
           "date": "2027-02-05",
@@ -599,17 +605,6 @@
           "reason": "Població sense coordenades inequívoces"
         },
         {
-          "url": "https://inscripciones.cronorunner.com/evento/ii-8k-sant-antoni-de-fortaleny",
-          "name": "II 8K Sant Antoni de Fortaleny",
-          "date": "2027-01-24",
-          "town": "Fortaleny",
-          "distances": [
-            8
-          ],
-          "time": "10:00",
-          "status": "eligible"
-        },
-        {
           "url": "https://inscripciones.cronorunner.com/evento/carrera-vertical-gran-hotel-bali-2027",
           "name": "Subida Vertical Gran Hotel Bali 2027",
           "status": "excluded",
@@ -620,9 +615,9 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-16T15:56:28.420Z",
+      "checkedAt": "2026-12-17T09:27:20.966Z",
       "status": "ok",
-      "catalogEntries": 29,
+      "catalogEntries": 31,
       "read": 25,
       "eligible": 15,
       "errors": [],
@@ -939,6 +934,18 @@
           "reason": "Població sense coordenades inequívoces"
         },
         {
+          "url": "https://sportmaniacs.com/es/races/x-trail-les-useres",
+          "name": "X TRAIL LES USERES",
+          "status": "excluded",
+          "reason": "Fora de la província"
+        },
+        {
+          "url": "https://sportmaniacs.com/es/races/iii-marat-les-useres-43k",
+          "name": "III MARATÓ LES USERES (43K)",
+          "status": "excluded",
+          "reason": "Fora de la província"
+        },
+        {
           "url": "https://sportmaniacs.com/es/races/cursa-xtrem-almenara-i-la-marxa-al-castell-2027",
           "name": "Cursa Xtrem Almenara i la Marxa al Castell 2027",
           "status": "excluded",
@@ -997,7 +1004,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-16T15:56:28.420Z",
+      "checkedAt": "2026-12-17T09:27:20.966Z",
       "status": "ok",
       "catalogEntries": 17,
       "read": 15,
@@ -1223,7 +1230,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-16T15:56:28.420Z",
+      "checkedAt": "2026-12-17T09:27:20.966Z",
       "status": "ok",
       "catalogEntries": 15,
       "read": 19,
@@ -1458,10 +1465,10 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-16T15:56:28.420Z",
+      "checkedAt": "2026-12-17T09:27:20.966Z",
       "status": "ok",
-      "catalogEntries": 22,
-      "read": 20,
+      "catalogEntries": 24,
+      "read": 22,
       "eligible": 3,
       "errors": [],
       "decisions": [
@@ -1581,6 +1588,16 @@
           "reason": "Població sense coordenades inequívoces"
         },
         {
+          "url": "https://crono4sports.com/evento/xi-cursa-popular-rafelcofer",
+          "name": "XI Cursa Popular Rafelcofer",
+          "date": "2027-01-17",
+          "town": "Rafelcofer",
+          "distances": [],
+          "time": "09:30",
+          "status": "excluded",
+          "reason": "Distància de carrera sense confirmar"
+        },
+        {
           "url": "https://crono4sports.com/evento/triple3-fitness",
           "name": "Triple3 Fitness",
           "date": "2027-02-13",
@@ -1653,6 +1670,16 @@
           "reason": "Modalitat exclosa o abonament de circuit"
         },
         {
+          "url": "https://crono4sports.com/evento/valhalla-games",
+          "name": "Valhalla Games",
+          "date": "2027-04-17",
+          "town": "Vila-real",
+          "distances": [],
+          "time": "09:00",
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
           "url": "https://crono4sports.com/evento/olympus-race-andorra",
           "name": "Olympus Race Andorra",
           "date": "2027-05-01",
@@ -1687,7 +1714,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-16T15:56:28.420Z",
+      "checkedAt": "2026-12-17T09:27:20.966Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -1733,7 +1760,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-16T15:56:28.420Z",
+      "checkedAt": "2026-12-17T09:27:20.966Z",
       "status": "ok",
       "catalogEntries": 5,
       "read": 4,
@@ -1794,7 +1821,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-16T15:56:28.420Z",
+      "checkedAt": "2026-12-17T09:27:20.966Z",
       "status": "ok",
       "catalogEntries": 22,
       "read": 23,
@@ -2066,7 +2093,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-16T15:56:28.420Z",
+      "checkedAt": "2026-12-17T09:27:20.966Z",
       "status": "ok",
       "catalogEntries": 1,
       "read": 3,
@@ -2113,7 +2140,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-16T15:56:28.420Z",
+      "checkedAt": "2026-12-17T09:27:20.966Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -2148,7 +2175,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-16T15:56:28.420Z",
+      "checkedAt": "2026-12-17T09:27:20.966Z",
       "status": "ok",
       "catalogEntries": 9,
       "read": 9,
