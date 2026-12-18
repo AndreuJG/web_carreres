@@ -1,15 +1,46 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T11:38:30.490Z",
-  "today": "2026-12-17",
+  "checkedAt": "2026-12-18T09:27:22.373Z",
+  "today": "2026-12-18",
   "status": "ok",
   "window": {
-    "after": "2026-12-17",
-    "through": "2027-12-17",
+    "after": "2026-12-18",
+    "through": "2027-12-18",
     "province": "46",
     "radiusKm": null
   },
-  "changes": [],
+  "changes": [
+    {
+      "kind": "added",
+      "id": "auto-cronorunner-490e79040205",
+      "name": "XXV Volta a peu pel xúquer - Riola",
+      "url": "https://inscripciones.cronorunner.com/evento/xxv-volta-a-peu-pel-xuquer-riola",
+      "source": "cronorunner"
+    },
+    {
+      "kind": "updated",
+      "id": "ibercaja-2027",
+      "fields": [
+        "time",
+        "distances"
+      ],
+      "source": "vcr"
+    },
+    {
+      "kind": "added",
+      "id": "auto-vcr-acf720e36f0b",
+      "name": "15K Nocturna Valencia",
+      "url": "https://www.valenciaciudaddelrunning.com/evento/15k-nocturna-valencia/",
+      "source": "vcr"
+    },
+    {
+      "kind": "added",
+      "id": "auto-vcr-958a3b84260f",
+      "name": "10K Pas Ras al Port de València",
+      "url": "https://www.valenciaciudaddelrunning.com/evento/10k-pas-ras-port-de-valencia/",
+      "source": "vcr"
+    }
+  ],
   "pending": [
     {
       "name": "VIII Trail Kids 3 Pics Vilamarxant",
@@ -172,6 +203,66 @@
       ]
     },
     {
+      "name": "Carrera de Empresas Valencia 2026",
+      "reason": "Distància de carrera sense confirmar",
+      "sources": [
+        {
+          "label": "vcr",
+          "url": "https://www.valenciaciudaddelrunning.com/evento/carrera-de-empresas-valencia/"
+        }
+      ]
+    },
+    {
+      "name": "Volta a Peu Valencia 2027",
+      "reason": "Distància de carrera sense confirmar",
+      "sources": [
+        {
+          "label": "vcr",
+          "url": "https://www.valenciaciudaddelrunning.com/evento/volta-a-peu-valencia/"
+        }
+      ]
+    },
+    {
+      "name": "Ponle Freno Valencia 2026",
+      "reason": "Distància de carrera sense confirmar",
+      "sources": [
+        {
+          "label": "vcr",
+          "url": "https://www.valenciaciudaddelrunning.com/evento/ponle-freno-valencia/"
+        }
+      ]
+    },
+    {
+      "name": "MTRI Valencia 2027",
+      "reason": "Distància de carrera sense confirmar",
+      "sources": [
+        {
+          "label": "vcr",
+          "url": "https://www.valenciaciudaddelrunning.com/evento/triatlon-valencia/"
+        }
+      ]
+    },
+    {
+      "name": "Valencia Contra el Cáncer",
+      "reason": "Distància de carrera sense confirmar",
+      "sources": [
+        {
+          "label": "vcr",
+          "url": "https://www.valenciaciudaddelrunning.com/evento/valencia-contra-el-cancer/"
+        }
+      ]
+    },
+    {
+      "name": "Carrera por la Solidaridad Valencia",
+      "reason": "Distància de carrera sense confirmar",
+      "sources": [
+        {
+          "label": "vcr",
+          "url": "https://www.valenciaciudaddelrunning.com/evento/carrera-por-la-solidaridad-valencia/"
+        }
+      ]
+    },
+    {
       "name": "Meeting Maratón València 2027",
       "reason": "Distància de carrera sense confirmar",
       "sources": [
@@ -281,11 +372,11 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-17T11:38:30.490Z",
+      "checkedAt": "2026-12-18T09:27:22.373Z",
       "status": "ok",
-      "catalogEntries": 19,
-      "read": 26,
-      "eligible": 17,
+      "catalogEntries": 20,
+      "read": 27,
+      "eligible": 18,
       "errors": [],
       "decisions": [
         {
@@ -391,7 +482,7 @@
         },
         {
           "url": "https://inscripciones.cronorunner.com/evento/ix-sant-silvestre-2026",
-          "name": "IX Sant Silvestre 2026",
+          "name": "IX Sant Silvestre Almussafes 2026",
           "date": "2026-12-19",
           "town": "Almussafes",
           "distances": [
@@ -609,13 +700,24 @@
           "name": "Subida Vertical Gran Hotel Bali 2027",
           "status": "excluded",
           "reason": "Fora de la província"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xxv-volta-a-peu-pel-xuquer-riola",
+          "name": "XXV Volta a peu pel xúquer - Riola",
+          "date": "2027-07-24",
+          "town": "Riola",
+          "distances": [
+            8
+          ],
+          "time": "09:00",
+          "status": "eligible"
         }
       ]
     },
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-17T11:38:30.490Z",
+      "checkedAt": "2026-12-18T09:27:22.373Z",
       "status": "ok",
       "catalogEntries": 31,
       "read": 25,
@@ -1004,10 +1106,10 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-17T11:38:30.490Z",
+      "checkedAt": "2026-12-18T09:27:22.373Z",
       "status": "ok",
-      "catalogEntries": 17,
-      "read": 15,
+      "catalogEntries": 20,
+      "read": 18,
       "eligible": 4,
       "errors": [],
       "decisions": [
@@ -1213,6 +1315,49 @@
           "reason": "Fora de la província"
         },
         {
+          "url": "https://www.runatica.com/event/vii-trails-denes-morella-2027",
+          "name": "VII Trails Denes de Morella",
+          "date": "2027-05-15",
+          "town": "Morella",
+          "distances": [
+            14,
+            25,
+            42
+          ],
+          "time": "07:30",
+          "status": "excluded",
+          "reason": "Fora de la província"
+        },
+        {
+          "url": "https://www.runatica.com/event/xv-cxm-albentosa-2027",
+          "name": "XV CxM Albentosa",
+          "date": "2027-05-15",
+          "town": "Albentosa",
+          "distances": [
+            0.5,
+            3,
+            9,
+            11,
+            13,
+            23
+          ],
+          "time": null,
+          "status": "excluded",
+          "reason": "Fora de la província"
+        },
+        {
+          "url": "https://www.runatica.com/event/iv-pujada-castell-denes-morella-2027",
+          "name": "IV Pujada al Castell Denes de Morella Irier Edition",
+          "date": "2027-05-16",
+          "town": "Morella",
+          "distances": [
+            2
+          ],
+          "time": "12:00",
+          "status": "excluded",
+          "reason": "Fora de la província"
+        },
+        {
           "url": "https://www.runatica.com/event/mongolia-trail-run-2027",
           "name": "Mongolia Trail Run",
           "date": "2027-08-01",
@@ -1230,7 +1375,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-17T11:38:30.490Z",
+      "checkedAt": "2026-12-18T09:27:22.373Z",
       "status": "ok",
       "catalogEntries": 15,
       "read": 19,
@@ -1465,9 +1610,9 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-17T11:38:30.490Z",
+      "checkedAt": "2026-12-18T09:27:22.373Z",
       "status": "ok",
-      "catalogEntries": 24,
+      "catalogEntries": 25,
       "read": 22,
       "eligible": 3,
       "errors": [],
@@ -1680,6 +1825,12 @@
           "reason": "Modalitat exclosa o abonament de circuit"
         },
         {
+          "url": "https://crono4sports.com/evento/iii-travesia-a-nado-cap-de-la-nao",
+          "name": "III Travesía a Nado Cap de la Nao",
+          "status": "excluded",
+          "reason": "Modalitat o abonament exclòs"
+        },
+        {
           "url": "https://crono4sports.com/evento/olympus-race-andorra",
           "name": "Olympus Race Andorra",
           "date": "2027-05-01",
@@ -1714,7 +1865,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-17T11:38:30.490Z",
+      "checkedAt": "2026-12-18T09:27:22.373Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -1760,11 +1911,11 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-17T11:38:30.490Z",
+      "checkedAt": "2026-12-18T09:27:22.373Z",
       "status": "ok",
-      "catalogEntries": 5,
-      "read": 4,
-      "eligible": 2,
+      "catalogEntries": 24,
+      "read": 22,
+      "eligible": 14,
       "errors": [],
       "decisions": [
         {
@@ -1811,17 +1962,215 @@
           "reason": "Distància de carrera sense confirmar"
         },
         {
+          "url": "https://www.valenciaciudaddelrunning.com/evento/5k-vamos/",
+          "name": "5K Valencia Ibercaja 2027",
+          "date": "2027-01-10",
+          "town": "València",
+          "distances": [
+            5
+          ],
+          "time": "08:15",
+          "status": "eligible"
+        },
+        {
+          "url": "https://www.valenciaciudaddelrunning.com/evento/carrera-popular-galapagos-3f/",
+          "name": "Carrera Popular Galápagos 3F",
+          "date": "2027-01-17",
+          "town": "València",
+          "distances": [
+            5
+          ],
+          "time": "09:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://www.valenciaciudaddelrunning.com/evento/carrera-never-stop-running-nunca-te-rindas/",
+          "name": "XI Carrera Never Stop Running ‘Nunca te rindas’",
+          "date": "2027-01-31",
+          "town": "València",
+          "distances": [
+            5
+          ],
+          "time": "09:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://www.valenciaciudaddelrunning.com/evento/volta-runners-ciutat-de-valencia/",
+          "name": "VII Volta a Peu Runners Ciutat de València",
+          "date": "2027-02-14",
+          "town": "València",
+          "distances": [
+            5
+          ],
+          "time": "08:30",
+          "status": "eligible"
+        },
+        {
+          "url": "https://www.valenciaciudaddelrunning.com/evento/valencia-duatlon/",
+          "name": "València Duatlón 2026 by MTRI",
+          "status": "excluded",
+          "reason": "Modalitat o abonament exclòs"
+        },
+        {
+          "url": "https://www.valenciaciudaddelrunning.com/evento/carrera-10kfem/",
+          "name": "Carrera 10KFem – Día de la Mujer… ¡Deportista!",
+          "date": "2027-02-21",
+          "town": "València",
+          "distances": [
+            10
+          ],
+          "time": "09:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://www.valenciaciudaddelrunning.com/evento/volta-a-peu-per-la-discapacitat/",
+          "name": "VII Volta a Peu per la Discapacitat",
+          "date": "2027-04-10",
+          "town": "València",
+          "distances": [
+            5
+          ],
+          "time": "18:00",
+          "status": "eligible"
+        },
+        {
           "url": "https://www.valenciaciudaddelrunning.com/evento/ironman-valencia/",
           "name": "IRONMAN 70.3 Valencia 2027",
           "status": "excluded",
           "reason": "Modalitat o abonament exclòs"
+        },
+        {
+          "url": "https://www.valenciaciudaddelrunning.com/evento/carrera-de-empresas-valencia/",
+          "name": "Carrera de Empresas Valencia 2026",
+          "date": "2027-05-02",
+          "town": "València",
+          "distances": [],
+          "time": "09:00",
+          "status": "excluded",
+          "reason": "Distància de carrera sense confirmar"
+        },
+        {
+          "url": "https://www.valenciaciudaddelrunning.com/evento/carrera-jose-antonio-redolat/",
+          "name": "XI Carrera José Antonio Redolat",
+          "date": "2027-05-09",
+          "town": "València",
+          "distances": [
+            5
+          ],
+          "time": "09:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://www.valenciaciudaddelrunning.com/evento/volta-a-peu-valencia/",
+          "name": "Volta a Peu Valencia 2027",
+          "date": "2027-05-16",
+          "town": "València",
+          "distances": [],
+          "time": "10:00",
+          "status": "excluded",
+          "reason": "Distància de carrera sense confirmar"
+        },
+        {
+          "url": "https://www.valenciaciudaddelrunning.com/evento/ponle-freno-valencia/",
+          "name": "Ponle Freno Valencia 2026",
+          "date": "2027-06-06",
+          "town": "València",
+          "distances": [],
+          "time": "09:00",
+          "status": "excluded",
+          "reason": "Distància de carrera sense confirmar"
+        },
+        {
+          "url": "https://www.valenciaciudaddelrunning.com/evento/triatlon-valencia/",
+          "name": "MTRI Valencia 2027",
+          "date": "2027-06-12",
+          "town": "València",
+          "distances": [],
+          "time": "08:00",
+          "status": "excluded",
+          "reason": "Distància de carrera sense confirmar"
+        },
+        {
+          "url": "https://www.valenciaciudaddelrunning.com/evento/volta-a-peu-als-barris-de-sant-marcelli-i-sant-isidre/",
+          "name": "Volta a Peu als Barris de Sant Marcel·lí i Sant Isidre contra la violencia de gènere",
+          "date": "2027-09-19",
+          "town": "Sant Isidre",
+          "distances": [
+            5
+          ],
+          "time": "09:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://www.valenciaciudaddelrunning.com/evento/15k-nocturna-valencia/",
+          "name": "15K Nocturna Valencia",
+          "date": "2027-09-25",
+          "town": "València",
+          "distances": [
+            15
+          ],
+          "time": "22:30",
+          "status": "eligible"
+        },
+        {
+          "url": "https://www.valenciaciudaddelrunning.com/evento/volta-de-les-falles/",
+          "name": "Volta a Peu de les Falles 2027",
+          "date": "2027-10-03",
+          "town": "València",
+          "distances": [
+            5
+          ],
+          "time": "09:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://www.valenciaciudaddelrunning.com/evento/valencia-contra-el-cancer/",
+          "name": "Valencia Contra el Cáncer",
+          "date": "2027-10-17",
+          "town": "València",
+          "distances": [],
+          "time": "08:30",
+          "status": "excluded",
+          "reason": "Distància de carrera sense confirmar"
+        },
+        {
+          "url": "https://www.valenciaciudaddelrunning.com/evento/carrera-por-la-solidaridad-valencia/",
+          "name": "Carrera por la Solidaridad Valencia",
+          "date": "2027-11-07",
+          "town": "València",
+          "distances": [],
+          "time": "09:00",
+          "status": "excluded",
+          "reason": "Distància de carrera sense confirmar"
+        },
+        {
+          "url": "https://www.valenciaciudaddelrunning.com/evento/maraton-valencia/",
+          "name": "Maratón Valencia 2027",
+          "date": "2027-12-05",
+          "town": "València",
+          "distances": [
+            42.195
+          ],
+          "time": "08:15",
+          "status": "eligible"
+        },
+        {
+          "url": "https://www.valenciaciudaddelrunning.com/evento/10k-pas-ras-port-de-valencia/",
+          "name": "10K Pas Ras al Port de València",
+          "date": "2027-12-12",
+          "town": "València",
+          "distances": [
+            10
+          ],
+          "time": "09:00",
+          "status": "eligible"
         }
       ]
     },
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-17T11:38:30.490Z",
+      "checkedAt": "2026-12-18T09:27:22.373Z",
       "status": "ok",
       "catalogEntries": 22,
       "read": 23,
@@ -2093,7 +2442,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-17T11:38:30.490Z",
+      "checkedAt": "2026-12-18T09:27:22.373Z",
       "status": "ok",
       "catalogEntries": 1,
       "read": 3,
@@ -2140,7 +2489,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-17T11:38:30.490Z",
+      "checkedAt": "2026-12-18T09:27:22.373Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -2175,7 +2524,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-17T11:38:30.490Z",
+      "checkedAt": "2026-12-18T09:27:22.373Z",
       "status": "ok",
       "catalogEntries": 9,
       "read": 9,
