@@ -1,4 +1,12 @@
 {
   "catalog": "1e95e93e97abf6917852c5809cf6b31ae6e9377d",
-  "lastSentDay": "2026-12-18"
+  "lastSentDay": "2026-12-18",
+  "pending": {
+    "catalog": "867da5bfc0de5bd82c64a9fff575b4a3aa583398",
+    "parts": [
+      {
+        "text": "<b>Novetats de Córrer a prop · 19/12/2026</b>\n\n<b>Nova carrera</b> · <a href=\"https://www.valenciaciudaddelrunning.com/evento/medio-maraton-valencia/\">Medio Maratón Valencia 2027</a>\nValència · 24/10/2027 · 42,2 km\n\n<b>Estat de l’actualització</b>\n\nConsulta completada\n19/12/26 10:27 · hora de València\n\n<a href=\"https://carreresprop.vercel.app/\">Consulta l’agenda</a>"
+      }
+    ]
+  }
 }
