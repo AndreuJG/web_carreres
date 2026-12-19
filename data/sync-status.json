@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T09:27:21.909Z",
+  "checkedAt": "2026-12-19T10:43:44.254Z",
   "today": "2026-12-19",
   "status": "ok",
   "window": {
@@ -26,13 +26,6 @@
         "time",
         "distances"
       ],
-      "source": "vcr"
-    },
-    {
-      "kind": "added",
-      "id": "auto-vcr-47dbe63adceb",
-      "name": "Medio Maratón Valencia 2027",
-      "url": "https://www.valenciaciudaddelrunning.com/evento/medio-maraton-valencia/",
       "source": "vcr"
     }
   ],
@@ -367,7 +360,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-19T09:27:21.909Z",
+      "checkedAt": "2026-12-19T10:43:44.254Z",
       "status": "ok",
       "catalogEntries": 20,
       "read": 27,
@@ -714,7 +707,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-19T09:27:21.909Z",
+      "checkedAt": "2026-12-19T10:43:44.254Z",
       "status": "ok",
       "catalogEntries": 31,
       "read": 25,
@@ -1103,7 +1096,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-19T09:27:21.909Z",
+      "checkedAt": "2026-12-19T10:43:44.254Z",
       "status": "ok",
       "catalogEntries": 20,
       "read": 18,
@@ -1372,7 +1365,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-19T09:27:21.909Z",
+      "checkedAt": "2026-12-19T10:43:44.254Z",
       "status": "ok",
       "catalogEntries": 15,
       "read": 19,
@@ -1607,7 +1600,7 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-19T09:27:21.909Z",
+      "checkedAt": "2026-12-19T10:43:44.254Z",
       "status": "ok",
       "catalogEntries": 25,
       "read": 21,
@@ -1858,7 +1851,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-19T09:27:21.909Z",
+      "checkedAt": "2026-12-19T10:43:44.254Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -1904,7 +1897,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-19T09:27:21.909Z",
+      "checkedAt": "2026-12-19T10:43:44.254Z",
       "status": "ok",
       "catalogEntries": 26,
       "read": 23,
@@ -2045,6 +2038,17 @@
           "status": "eligible"
         },
         {
+          "url": "https://www.valenciaciudaddelrunning.com/evento/medio-maraton-valencia/",
+          "name": "Medio Maratón Valencia 2027",
+          "date": "2027-10-24",
+          "town": "València",
+          "distances": [
+            42.195
+          ],
+          "time": "08:25",
+          "status": "eligible"
+        },
+        {
           "url": "https://www.valenciaciudaddelrunning.com/evento/maraton-valencia/",
           "name": "Maratón Valencia 2027",
           "date": "2027-12-05",
@@ -2155,17 +2159,6 @@
           "reason": "Distància de carrera sense confirmar"
         },
         {
-          "url": "https://www.valenciaciudaddelrunning.com/evento/medio-maraton-valencia/",
-          "name": "Medio Maratón Valencia 2027",
-          "date": "2027-10-24",
-          "town": "València",
-          "distances": [
-            42.195
-          ],
-          "time": "08:25",
-          "status": "eligible"
-        },
-        {
           "url": "https://www.valenciaciudaddelrunning.com/evento/carrera-por-la-solidaridad-valencia/",
           "name": "Carrera por la Solidaridad Valencia",
           "date": "2027-11-07",
@@ -2180,7 +2173,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-19T09:27:21.909Z",
+      "checkedAt": "2026-12-19T10:43:44.254Z",
       "status": "ok",
       "catalogEntries": 22,
       "read": 23,
@@ -2452,7 +2445,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-19T09:27:21.909Z",
+      "checkedAt": "2026-12-19T10:43:44.254Z",
       "status": "ok",
       "catalogEntries": 1,
       "read": 3,
@@ -2499,7 +2492,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-19T09:27:21.909Z",
+      "checkedAt": "2026-12-19T10:43:44.254Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -2534,7 +2527,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-19T09:27:21.909Z",
+      "checkedAt": "2026-12-19T10:43:44.254Z",
       "status": "ok",
       "catalogEntries": 8,
       "read": 9,
