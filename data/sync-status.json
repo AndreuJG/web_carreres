@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-18T11:15:14.676Z",
-  "today": "2026-12-18",
+  "checkedAt": "2026-12-19T09:27:21.909Z",
+  "today": "2026-12-19",
   "status": "ok",
   "window": {
-    "after": "2026-12-18",
-    "through": "2027-12-18",
+    "after": "2026-12-19",
+    "through": "2027-12-19",
     "province": "46",
     "radiusKm": null
   },
@@ -26,6 +26,13 @@
         "time",
         "distances"
       ],
+      "source": "vcr"
+    },
+    {
+      "kind": "added",
+      "id": "auto-vcr-47dbe63adceb",
+      "name": "Medio Maratón Valencia 2027",
+      "url": "https://www.valenciaciudaddelrunning.com/evento/medio-maraton-valencia/",
       "source": "vcr"
     }
   ],
@@ -360,11 +367,11 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-18T11:15:14.676Z",
+      "checkedAt": "2026-12-19T09:27:21.909Z",
       "status": "ok",
       "catalogEntries": 20,
       "read": 27,
-      "eligible": 18,
+      "eligible": 16,
       "errors": [],
       "decisions": [
         {
@@ -477,7 +484,8 @@
             5
           ],
           "time": "18:00",
-          "status": "eligible"
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
           "url": "https://inscripciones.cronorunner.com/evento/xiv-cursa-de-nadal-de-betera",
@@ -492,7 +500,8 @@
             5
           ],
           "time": "17:00",
-          "status": "eligible"
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
           "url": "https://inscripciones.cronorunner.com/evento/vi-sant-silvestre-ciutat-de-xirivella",
@@ -705,7 +714,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-18T11:15:14.676Z",
+      "checkedAt": "2026-12-19T09:27:21.909Z",
       "status": "ok",
       "catalogEntries": 31,
       "read": 25,
@@ -1094,7 +1103,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-18T11:15:14.676Z",
+      "checkedAt": "2026-12-19T09:27:21.909Z",
       "status": "ok",
       "catalogEntries": 20,
       "read": 18,
@@ -1363,7 +1372,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-18T11:15:14.676Z",
+      "checkedAt": "2026-12-19T09:27:21.909Z",
       "status": "ok",
       "catalogEntries": 15,
       "read": 19,
@@ -1598,10 +1607,10 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-18T11:15:14.676Z",
+      "checkedAt": "2026-12-19T09:27:21.909Z",
       "status": "ok",
       "catalogEntries": 25,
-      "read": 22,
+      "read": 21,
       "eligible": 3,
       "errors": [],
       "decisions": [
@@ -1643,12 +1652,8 @@
         {
           "url": "https://crono4sports.com/evento/travesia-de-navidad-alicante-2026",
           "name": "Travesía de Navidad Alicante 2026",
-          "date": "2026-12-20",
-          "town": "Alicante",
-          "distances": [],
-          "time": "09:15",
           "status": "excluded",
-          "reason": "Modalitat exclosa o abonament de circuit"
+          "reason": "Modalitat o abonament exclòs"
         },
         {
           "url": "https://crono4sports.com/evento/san-silvestre-de-betxi",
@@ -1853,7 +1858,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-18T11:15:14.676Z",
+      "checkedAt": "2026-12-19T09:27:21.909Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -1899,11 +1904,11 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-18T11:15:14.676Z",
+      "checkedAt": "2026-12-19T09:27:21.909Z",
       "status": "ok",
-      "catalogEntries": 24,
-      "read": 22,
-      "eligible": 14,
+      "catalogEntries": 26,
+      "read": 23,
+      "eligible": 15,
       "errors": [],
       "decisions": [
         {
@@ -2114,6 +2119,12 @@
           "reason": "Distància de carrera sense confirmar"
         },
         {
+          "url": "https://www.valenciaciudaddelrunning.com/evento/carrera-marta-fernandez-de-castro/",
+          "name": "VIII Carrera Marta Fernández de Castro",
+          "status": "excluded",
+          "reason": "Fora de la província"
+        },
+        {
           "url": "https://www.valenciaciudaddelrunning.com/evento/ponle-freno-valencia/",
           "name": "Ponle Freno Valencia 2026",
           "date": "2027-06-06",
@@ -2144,6 +2155,17 @@
           "reason": "Distància de carrera sense confirmar"
         },
         {
+          "url": "https://www.valenciaciudaddelrunning.com/evento/medio-maraton-valencia/",
+          "name": "Medio Maratón Valencia 2027",
+          "date": "2027-10-24",
+          "town": "València",
+          "distances": [
+            42.195
+          ],
+          "time": "08:25",
+          "status": "eligible"
+        },
+        {
           "url": "https://www.valenciaciudaddelrunning.com/evento/carrera-por-la-solidaridad-valencia/",
           "name": "Carrera por la Solidaridad Valencia",
           "date": "2027-11-07",
@@ -2158,7 +2180,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-18T11:15:14.676Z",
+      "checkedAt": "2026-12-19T09:27:21.909Z",
       "status": "ok",
       "catalogEntries": 22,
       "read": 23,
@@ -2430,7 +2452,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-18T11:15:14.676Z",
+      "checkedAt": "2026-12-19T09:27:21.909Z",
       "status": "ok",
       "catalogEntries": 1,
       "read": 3,
@@ -2477,7 +2499,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-18T11:15:14.676Z",
+      "checkedAt": "2026-12-19T09:27:21.909Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -2512,11 +2534,11 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-18T11:15:14.676Z",
+      "checkedAt": "2026-12-19T09:27:21.909Z",
       "status": "ok",
-      "catalogEntries": 9,
+      "catalogEntries": 8,
       "read": 9,
-      "eligible": 3,
+      "eligible": 2,
       "errors": [],
       "decisions": [
         {
@@ -2592,7 +2614,8 @@
             22
           ],
           "time": "10:00",
-          "status": "eligible"
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
           "url": "https://www.mychip.es/e/quarta-i-mitja-marato-paiporta-picanya-2026",
