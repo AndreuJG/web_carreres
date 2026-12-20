@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "origin": {
     "name": "Catarroja",
     "lat": 39.402,
@@ -2125,8 +2125,8 @@
       "lon": -0.3,
       "location": "Barx; consulta el punt d’eixida en la convocatòria",
       "distances": [
-        10,
-        20
+        11,
+        21
       ],
       "type": "trail",
       "sourceIds": [
@@ -2136,11 +2136,15 @@
         {
           "label": "Sportmaniacs · convocatòria",
           "url": "https://sportmaniacs.com/es/races/v-san-silvestre-trail-barx"
+        },
+        {
+          "label": "Trifitness31 · reglament de 2026",
+          "url": "https://trifitness31.eu/wp-content/uploads/2026/10/REGLAMENTO-san-silvestre-BARX.pdf"
         }
       ],
       "url": "https://sportmaniacs.com/es/races/v-san-silvestre-trail-barx",
-      "note": "Carreres de 10 i 20 km a les 09:00. S’exclou la caminada de 10 km de les 09:02.",
-      "verifiedAt": "2026-11-08",
+      "note": "Carreres d’11 i 21 km a les 09:00 segons el reglament de 2026. El track oficial és el mateix per a les dues: el 21K fa dues voltes. S’exclou la caminada d’11 km de les 09:02.",
+      "verifiedAt": "2026-12-20",
       "automation": {
         "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
@@ -2154,15 +2158,18 @@
             "location": "Barx; consulta el punt d’eixida en la convocatòria",
             "checkedAt": "2026-12-20T10:46:50.434Z"
           }
-        }
+        },
+        "lockedFields": [
+          "distances"
+        ]
       },
       "routes": [
         {
           "kind": "wikiloc",
-          "year": 2023,
-          "modality": "Sprint Trail 10 km",
+          "year": 2026,
+          "modality": "11 km i 21 km (dues voltes)",
           "url": "https://es.wikiloc.com/rutas-carrera-por-montana/ii-trail-barx-10k-41415633",
-          "sourceUrl": "https://trifitness31.eu/v-san-silvestre-trail-barx/",
+          "sourceUrl": "https://trifitness31.eu/wp-content/uploads/2026/10/REGLAMENTO-san-silvestre-BARX.pdf",
           "source": "organització"
         }
       ]
@@ -2248,7 +2255,17 @@
             "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "pdf",
+          "year": 2025,
+          "modality": "4,5 km",
+          "url": "https://cronorunner.com/competiciones/422/ediciones/1988/ficheros/Reglamento.pdf",
+          "sourceUrl": "https://cronorunner.com/competiciones/422/ediciones/1988/ficheros/Reglamento.pdf",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "auto-toprun-f0b4aa0fd688",
@@ -2258,9 +2275,9 @@
       "town": "Moncada",
       "lat": 39.545,
       "lon": -0.395,
-      "location": "Moncada; consulta l’eixida en la convocatòria",
+      "location": "Avinguda de Fernando el Católico (junt a l’avinguda Mediterrània)",
       "distances": [
-        5
+        2.5
       ],
       "type": "popular",
       "sourceIds": [
@@ -2270,11 +2287,15 @@
         {
           "label": "toprun · convocatòria",
           "url": "https://www.toprun.es/eventos/san-silvestre-moncada-2026"
+        },
+        {
+          "label": "Toprun · reglament de 2026",
+          "url": "https://www.toprun.es/events/docs/Reglamento261227001.pdf?v1764868209"
         }
       ],
       "url": "https://www.toprun.es/eventos/san-silvestre-moncada-2026",
-      "note": "Convocatòria incorporada automàticament des de la plataforma. Confirma les modalitats, els horaris i els dorsals a la font.",
-      "verifiedAt": "2026-12-04",
+      "note": "Circuit urbà d’uns 2.500 m segons el reglament de 2026. Inscripció solidària amb Càritas Moncada; sense cronometratge.",
+      "verifiedAt": "2026-12-20",
       "verification": "automatic",
       "automation": {
         "checkedAt": "2026-12-20T10:46:50.434Z",
@@ -2288,7 +2309,10 @@
             "location": null,
             "checkedAt": "2026-12-20T10:46:50.434Z"
           }
-        }
+        },
+        "lockedFields": [
+          "distances"
+        ]
       }
     },
     {
@@ -2587,7 +2611,6 @@
       "lon": -0.46667,
       "location": "Alginet; consulta l’eixida en la convocatòria",
       "distances": [
-        0.001,
         5
       ],
       "type": "solidaria",
@@ -2601,7 +2624,7 @@
         }
       ],
       "url": "https://inscripciones.cronorunner.com/evento/14-sant-silvestre-solidaria-alginet",
-      "note": "5k: 5 km (18:00) · DONACIÓ: 0.001 km (18:00)",
+      "note": "5k: 5 km (18:00)",
       "verifiedAt": "2026-11-26",
       "verification": "automatic",
       "automation": {
@@ -2735,7 +2758,8 @@
       "lon": -0.376,
       "location": "Passeig de l’Albereda",
       "distances": [
-        5
+        5,
+        10
       ],
       "type": "popular",
       "sourceIds": [
@@ -2767,7 +2791,7 @@
       ],
       "url": "https://10kvalencia.com/",
       "note": "Horaris diferents: 5K a les 08:15 i 10K a les 09:30. El calendari descarregat inclou els dos horaris en la descripció.",
-      "verifiedAt": "2026-11-08",
+      "verifiedAt": "2026-12-20",
       "automation": {
         "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
@@ -2800,7 +2824,10 @@
             "location": "Valencia",
             "checkedAt": "2026-12-20T10:46:50.434Z"
           }
-        }
+        },
+        "lockedFields": [
+          "distances"
+        ]
       },
       "routes": [
         {
@@ -2811,8 +2838,7 @@
           "sourceUrl": "https://10kvalencia.com/wp-content/uploads/2026/01/Datos-2026.pdf",
           "source": "organització"
         }
-      ],
-      "automaticNote": "Canvi detectat el 2026-12-20: time, distances. Consulta la convocatòria actualitzada; les notes de la revisió manual són històriques."
+      ]
     },
     {
       "id": "auto-sportmaniacs-1332d1e59cf4",
@@ -2908,7 +2934,6 @@
       "lon": -0.403,
       "location": "Catarroja; consulta l’eixida en la convocatòria",
       "distances": [
-        0.001,
         5.8
       ],
       "type": "solidaria",
@@ -2922,7 +2947,7 @@
         }
       ],
       "url": "https://inscripciones.cronorunner.com/evento/vii-carrera-solidaria-falla-el-rabal",
-      "note": "6K: 5.8 km (09:00) · DORSAL SOLIDARIO: 0.001 km (09:00)",
+      "note": "6K: 5.8 km (09:00)",
       "verifiedAt": "2026-11-17",
       "verification": "automatic",
       "automation": {
@@ -3058,7 +3083,6 @@
       "lon": -0.62453,
       "location": "Vilamarxant; consulta l’eixida en la convocatòria",
       "distances": [
-        0.001,
         8,
         14,
         28
@@ -3074,7 +3098,7 @@
         }
       ],
       "url": "https://inscripciones.cronorunner.com/evento/xxii-trail-3-pics-les-rodanes",
-      "note": "Prueba Reina (28K): 28 km (08:30) · Rapitrail (14K): 14 km (09:00) · Iniciacio (8k): 8 km (09:30) · Prendas sueltas: 0.001 km (00:00)",
+      "note": "Prueba Reina (28K): 28 km (08:30) · Rapitrail (14K): 14 km (09:00) · Iniciacio (8k): 8 km (09:30)",
       "verifiedAt": "2026-11-13",
       "verification": "automatic",
       "automation": {
@@ -3360,47 +3384,6 @@
             "time": "10:00",
             "distances": [
               10
-            ],
-            "location": null,
-            "checkedAt": "2026-12-20T10:46:50.434Z"
-          }
-        }
-      }
-    },
-    {
-      "id": "auto-cronorunner-c08351671d57",
-      "name": "Gala circuit Caixa Popular l'Horta sud 2026",
-      "date": "2027-02-05",
-      "time": "18:00",
-      "town": "Alaquàs",
-      "lat": 39.45568,
-      "lon": -0.461,
-      "location": "Alaquàs; consulta l’eixida en la convocatòria",
-      "distances": [
-        0.001
-      ],
-      "type": "popular",
-      "sourceIds": [
-        "cronorunner"
-      ],
-      "sources": [
-        {
-          "label": "cronorunner · convocatòria",
-          "url": "https://inscripciones.cronorunner.com/evento/gala-circuit-caixa-popular-l-horta-sud-2026"
-        }
-      ],
-      "url": "https://inscripciones.cronorunner.com/evento/gala-circuit-caixa-popular-l-horta-sud-2026",
-      "note": "Talla obsequio (SOLO PARA FINISHERS)): 0.001 km (18:00)",
-      "verifiedAt": "2026-12-05",
-      "verification": "automatic",
-      "automation": {
-        "checkedAt": "2026-12-20T10:46:50.434Z",
-        "observations": {
-          "cronorunner": {
-            "date": "2027-02-05",
-            "time": "18:00",
-            "distances": [
-              0.001
             ],
             "location": null,
             "checkedAt": "2026-12-20T10:46:50.434Z"
@@ -4440,47 +4423,6 @@
       }
     },
     {
-      "id": "auto-fdm-6582cef1653d",
-      "name": "15K Nocturna València Gana Energía 2027",
-      "date": "2027-09-25",
-      "time": "22:30",
-      "town": "València",
-      "lat": 39.47,
-      "lon": -0.376,
-      "location": "València; consulta l’eixida en la convocatòria",
-      "distances": [
-        21.0975
-      ],
-      "type": "popular",
-      "sourceIds": [
-        "fdm"
-      ],
-      "sources": [
-        {
-          "label": "fdm · convocatòria",
-          "url": "https://www.fdmvalencia.es/eventos/15k-nocturna-valencia-gana-energia-2027/"
-        }
-      ],
-      "url": "https://www.fdmvalencia.es/eventos/15k-nocturna-valencia-gana-energia-2027/",
-      "note": "Convocatòria incorporada automàticament des de la plataforma. Confirma les modalitats, els horaris i els dorsals a la font.",
-      "verifiedAt": "2026-12-07",
-      "verification": "automatic",
-      "automation": {
-        "checkedAt": "2026-12-20T10:46:50.434Z",
-        "observations": {
-          "fdm": {
-            "date": "2027-09-25",
-            "time": "22:30",
-            "distances": [
-              21.0975
-            ],
-            "location": null,
-            "checkedAt": "2026-12-20T10:46:50.434Z"
-          }
-        }
-      }
-    },
-    {
       "id": "auto-vcr-acf720e36f0b",
       "name": "15K Nocturna Valencia",
       "date": "2027-09-25",
@@ -4494,12 +4436,17 @@
       ],
       "type": "popular",
       "sourceIds": [
-        "vcr"
+        "vcr",
+        "fdm"
       ],
       "sources": [
         {
           "label": "vcr · convocatòria",
           "url": "https://www.valenciaciudaddelrunning.com/evento/15k-nocturna-valencia/"
+        },
+        {
+          "label": "FDM · fitxa de 2027",
+          "url": "https://www.fdmvalencia.es/eventos/15k-nocturna-valencia-gana-energia-2027/"
         }
       ],
       "url": "https://www.valenciaciudaddelrunning.com/evento/15k-nocturna-valencia/",
@@ -4577,92 +4524,10 @@
       }
     },
     {
-      "id": "auto-sportmaniacs-1cdc977be226",
-      "name": "22º CIRCUIT DE CARRERES CAIXA POPULAR CIUTAT DE VALÈNCIA",
-      "date": "2027-10-10",
-      "time": null,
-      "town": "València",
-      "lat": 39.47,
-      "lon": -0.376,
-      "location": "Valencia",
-      "distances": [
-        40
-      ],
-      "type": "solidaria",
-      "sourceIds": [
-        "sportmaniacs"
-      ],
-      "sources": [
-        {
-          "label": "sportmaniacs · convocatòria",
-          "url": "https://sportmaniacs.com/es/races/22ordm-circuit-de-carreres-caixa-popular-ciutat-de-valncia"
-        }
-      ],
-      "url": "https://sportmaniacs.com/es/races/22ordm-circuit-de-carreres-caixa-popular-ciutat-de-valncia",
-      "note": "Competitiva · Circuit completo: 40 km · «A tu ritmo» · Circuit completo · Donación 100% solidaria · No competitiva: 40 km",
-      "verifiedAt": "2026-12-16",
-      "verification": "automatic",
-      "automation": {
-        "checkedAt": "2026-12-20T10:46:50.434Z",
-        "observations": {
-          "sportmaniacs": {
-            "date": "2027-10-10",
-            "time": null,
-            "distances": [
-              40
-            ],
-            "location": "Valencia",
-            "checkedAt": "2026-12-20T10:46:50.434Z"
-          }
-        }
-      }
-    },
-    {
-      "id": "auto-vcr-47dbe63adceb",
-      "name": "Medio Maratón Valencia 2027",
-      "date": "2027-10-24",
-      "time": "08:25",
-      "town": "València",
-      "lat": 39.47,
-      "lon": -0.376,
-      "location": "Avinguda dels Tarongers",
-      "distances": [
-        42.195
-      ],
-      "type": "popular",
-      "sourceIds": [
-        "vcr"
-      ],
-      "sources": [
-        {
-          "label": "vcr · convocatòria",
-          "url": "https://www.valenciaciudaddelrunning.com/evento/medio-maraton-valencia/"
-        }
-      ],
-      "url": "https://www.valenciaciudaddelrunning.com/evento/medio-maraton-valencia/",
-      "note": "Convocatòria incorporada automàticament des de la plataforma. Confirma les modalitats, els horaris i els dorsals a la font.",
-      "verifiedAt": "2026-12-19",
-      "verification": "automatic",
-      "automation": {
-        "checkedAt": "2026-12-20T10:46:50.434Z",
-        "observations": {
-          "vcr": {
-            "date": "2027-10-24",
-            "time": "08:25",
-            "distances": [
-              42.195
-            ],
-            "location": "Avinguda dels Tarongers",
-            "checkedAt": "2026-12-20T10:46:50.434Z"
-          }
-        }
-      }
-    },
-    {
       "id": "mitja-valencia-2027",
       "name": "Mitja Marató València Trinidad Alfonso Wizz Air",
       "date": "2027-10-24",
-      "time": null,
+      "time": "08:25",
       "town": "València",
       "lat": 39.47,
       "lon": -0.376,
@@ -4687,11 +4552,15 @@
         {
           "label": "fdm · lectura automàtica",
           "url": "https://www.fdmvalencia.es/eventos/medio-maraton-valencia-trinidad-alfonso-wizz-air-2027/"
+        },
+        {
+          "label": "VCR · fitxa de 2027",
+          "url": "https://www.valenciaciudaddelrunning.com/evento/medio-maraton-valencia/"
         }
       ],
       "url": "https://www.valenciaciudaddelrunning.com/medio/medio-maraton/",
-      "note": "Data publicada per AIMS. Accés a dorsals amb període de fidelitat i sorteig. Hora pendent de verificar.",
-      "verifiedAt": "2026-11-08",
+      "note": "Data publicada per AIMS. La fitxa de VCR publica l’eixida a les 08:25 des de l’avinguda dels Tarongers. Accés a dorsals amb període de fidelitat i sorteig.",
+      "verifiedAt": "2026-12-20",
       "automation": {
         "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {

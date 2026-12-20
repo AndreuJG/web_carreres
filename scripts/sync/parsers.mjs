@@ -15,6 +15,7 @@ export function eventsLd($) {
   $('script[type="application/ld+json"]').each((_,el)=>{try{visit(JSON.parse($(el).text()))}catch{/* malformed metadata does not become a successful reading */}});
   return result;
 }
+const notModality = value => /\b(donacio|donacion|donativo|dorsal solidari\w*|fila 0|talla|camiseta|samarreta|obsequi\w*)\b/.test(norm(value));
 const positiveModalities = rows => rows.filter(r=>!notRunning(r.name) && r.distances?.length);
 function summary(rows){
   const valid=positiveModalities(rows);
@@ -23,7 +24,8 @@ function summary(rows){
 }
 export function cronoEdition(edition) {
   if(!edition?.name || !Array.isArray(edition.races))throw Error('Esquema de Cronorunner no reconegut');
-  const rows=edition.races.filter(r=>r.status==='published' && !notRunning(`${r.name} ${r.raceType}`)).map(r=>({name:clean(r.name),date:parseDay(r.startDate),time:parseTime(r.startDate),distances:Number(r.distanceMeters)>0?[Number(r.distanceMeters)/1000]:[]}));
+  // Donations, solidarity bibs and gifts are sold as «races» of 1 m; they are not running modalities.
+  const rows=edition.races.filter(r=>r.status==='published' && !notRunning(`${r.name} ${r.raceType}`) && !notModality(r.name) && !(Number(r.distanceMeters)>0 && Number(r.distanceMeters)<100)).map(r=>({name:clean(r.name),date:parseDay(r.startDate),time:parseTime(r.startDate),distances:Number(r.distanceMeters)>0?[Number(r.distanceMeters)/1000]:[]}));
   const adults=rows.filter(r=>!/(?:infantil|chupetin|cadete|alevin|benjamin|peque|prebenjamin)/.test(norm(r.name)));
   const selected=adults.length?adults:rows;
   const detail=summary(selected);
@@ -71,8 +73,10 @@ export function fdmDetail(html,url){
   const date=parseDay(header);
   if(!name||!date)throw Error('Fitxa FDM incompleta');
   // Only sentences explicitly describing the race; ignore travel, age, fees and aid stations.
-  const sentences=body.split(/[.;]|(?<=km)\s/i).filter(s=>/carrera|recorri|distancia|prueba|metres|metros|kilometr/i.test(s)&&!notRunning(s));
-  return {url,name,date,time:parseTime(header),town:'València',distances:distancesFrom(sentences.join(' ')),sport:name,type:raceType(name)};
+  const sentences=body.split(/[.;]|(?<=km)\s/i).filter(s=>/carrera|cursa|recorri|recorreg|distanc|prueba|prova|metres|metros|kilometr|quilometr/.test(norm(s))&&!notRunning(s));
+  // Mentions of other events («la Mitja Marató i la Marató») must not become this race's distance.
+  const numeric=distancesFrom(sentences.join(' ').replace(/(?:media|medio|mitja|half)?\s*marat[oó]n?|marathon/gi,' '));
+  return {url,name,date,time:parseTime(header),town:'València',distances:numeric.length?numeric:distancesFrom(name),sport:name,type:raceType(name)};
 }
 export function ldCandidate(event,sourceId){
   const loc=event.location||{},name=clean(event.name),description=clean(load(event.description||'').text());

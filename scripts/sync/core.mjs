@@ -34,12 +34,13 @@ export function parseTime(value) {
 export function distancesFrom(value) {
   const text = clean(value).replace(/(\d)\.(\d{3})\s*(metros|mts|m\b)/gi, '$1$2 $3');
   const result = [...text.matchAll(/\b(\d+(?:[.,]\d+)?)\s*(kil[oó]metros?|quil[oò]metres?|km\b|k\b|metros?\b|mts\b|m\b)/gi)].map(m => Number(m[1].replace(',','.')) / (/^(m|mts|metro)/i.test(m[2]) ? 1000 : 1));
-  if (!result.length && /(?:media|mitja|half)\s*(?:marat[oó]|marathon)/i.test(text)) result.push(21.0975);
+  if (!result.length && /(?:media|medio|mitja|half)\s*(?:marat[oó]n?|marathon)/i.test(text)) result.push(21.0975);
   if (!result.length && !/mini/i.test(text) && /\bmarat[oó]n?\b/i.test(text)) result.push(42.195);
   return [...new Set(result.filter(km => km > 0 && km <= 300))].sort((a,b)=>a-b);
 }
 export const notRunning = value => /\b(caminata|caminada|marcha|marxa|senderis\w*|walk|dorsal (?:cero|zero|0)|nordic\w*|natacion|nado|natacio|travesia|travessia|swim|bany|cicli\w*|btt|mtb|gravel|bike|triat\w*|ironman|duat\w*|ocr|hybrid|hibrid\w*|padel|esqui|sup race)\b/.test(norm(value));
-export const circuitPass = value => /^(?:circuit |circuito |circuit d |abonament|abono)|valencia trail race 20\d{2} 20\d{2}/.test(norm(value));
+// Season passes may carry an edition number in front: «22º Circuit de Carreres…».
+export const circuitPass = value => /^(?:(?:\d+(?: ?[oa])?|[ivxlc]+) )?(?:circuit |circuito |circuit d |abonament|abono)|valencia trail race 20\d{2} 20\d{2}/.test(norm(value));
 export function raceType(value) {
   const n=norm(value);
   return /trail|muntanya|montana/.test(n) ? 'trail' : /mini marato|infantil|junior/.test(n) ? 'infantil' : /solidari|cancer|fibrosi|salut mental/.test(n) ? 'solidaria' : /10kfem|categoria femenina/.test(n) ? 'dones' : 'popular';
@@ -79,7 +80,7 @@ export function candidateDecision(candidate, origin, today) {
 export function sameRace(a,b) {
   if (a.date !== b.date || norm(a.town) !== norm(b.town)) return false;
   const stop=new Set(['i','ii','iii','iv','v','vi','vii','viii','ix','x','xi','xii','xiii','xiv','xv','xvi','xvii','xviii','xix','xx','xxi','xxii','xxiii','xxiv','xxv','de','del','la','el','i','y','a','al','2026','2027']);
-  const words=v=>new Set(norm(v).replace(/\bmaraton\b/g,'marato').replace(/\bmedia\b/g,'mitja').replace(/\bsan\b/g,'sant').split(' ').filter(w=>!stop.has(w)&&!/^\d+$/.test(w)));
+  const words=v=>new Set(norm(v).replace(/\bmaraton\b/g,'marato').replace(/\bmedi[ao]\b/g,'mitja').replace(/\bsan\b/g,'sant').split(' ').filter(w=>!stop.has(w)&&!/^\d+$/.test(w)));
   const aw=words(a.name),bw=words(b.name), common=[...aw].filter(w=>bw.has(w));
   const identical=common.length===aw.size&&common.length===bw.size;
   return common.length>=2 && common.length/Math.min(aw.size,bw.size)>=0.7 && (identical || !a.distances?.length || !b.distances?.length || a.distances.some(x=>b.distances.some(y=>Math.abs(x-y)<0.2)));
@@ -112,6 +113,16 @@ export function mergeRouteLinks(race, candidate) {
   return pending;
 }
 
+export const observationKey = candidate => `${candidate.sourceId} ${canonical(candidate.url)}`;
+const sameKm = (a, b) => Math.abs(a - b) < 0.2;
+// A page only removes the distances it published before and adds the new ones; other pages keep theirs.
+export function applyDistanceChange(current, previous, next) {
+  const removed = previous.filter(km => !next.some(n => sameKm(n, km)));
+  const added = next.filter(km => !previous.some(p => sameKm(p, km)));
+  const kept = (current || []).filter(km => !removed.some(r => sameKm(r, km)));
+  return [...kept, ...added.filter(km => !kept.some(k => sameKm(k, km)))].sort((a, b) => a - b);
+}
+
 export function mergeCandidates(data, candidates, today, checkedAt) {
   const next=structuredClone(data), changes=[], pending=[], routePending=[];
   for (const candidate of candidates) {
@@ -134,13 +145,16 @@ export function mergeCandidates(data, candidates, today, checkedAt) {
     }
     const observation={date:candidate.date,time:candidate.time||null,distances:candidate.distances,location:candidate.location||null,checkedAt};
     if(existing) {
-      const previous=existing.automation?.observations?.[candidate.sourceId];
+      // One source can publish several pages for one race (10K and 5K). Each page keeps its own reading.
+      const key=observationKey(candidate);
+      const previous=existing.automation?.observations?.[key];
       const fields=['date','time','distances',...(existing.verification==='automatic'&&existing.sourceIds[0]===candidate.sourceId?['location']:[])];
       const updated={};
       for(const field of fields) {
         // Baseline the first automated reading; never overwrite a manual regulation correction blindly.
-        const value=candidate[field];
-        if((previous ? JSON.stringify(previous[field])!==JSON.stringify(value) : field==='date' && existing.date!==value) && value!==null && value!==undefined && JSON.stringify(existing[field])!==JSON.stringify(value)) {
+        const value=field==='distances'&&previous?.distances&&Array.isArray(candidate.distances)
+          ? applyDistanceChange(existing.distances,previous.distances,candidate.distances) : candidate[field];
+        if((previous ? JSON.stringify(previous[field])!==JSON.stringify(candidate[field]) : field==='date' && existing.date!==value) && value!==null && value!==undefined && JSON.stringify(existing[field])!==JSON.stringify(value)) {
           updated[field]=value;
         }
       }
@@ -151,13 +165,16 @@ export function mergeCandidates(data, candidates, today, checkedAt) {
         existing.automaticNote=`Canvi detectat el ${today}: ${Object.keys(updated).join(', ')}. Consulta la convocatòria actualitzada; les notes de la revisió manual són històriques.`;
         changes.push({kind:'updated',id:existing.id,fields:Object.keys(updated),source:candidate.sourceId});
       }
-      existing.automation={...existing.automation,checkedAt,observations:{...existing.automation?.observations,[candidate.sourceId]:observation}};
+      const observations={...existing.automation?.observations,[key]:observation};
+      // Legacy readings were stored per source and may belong to another page of that source.
+      if(key!==candidate.sourceId)delete observations[candidate.sourceId];
+      existing.automation={...existing.automation,checkedAt,observations};
       if(!existing.sourceIds.includes(candidate.sourceId))existing.sourceIds.push(candidate.sourceId);
       if(!existing.sources.some(s=>canonical(s.url)===canonical(candidate.url)))existing.sources.push({label:`${candidate.sourceId} · lectura automàtica`,url:candidate.url});
       routePending.push(...mergeRouteLinks(existing, candidate));
     } else {
       const id=`auto-${candidate.sourceId}-${createHash('sha256').update(`${canonical(candidate.url)} ${candidate.date}`).digest('hex').slice(0,12)}`;
-      next.races.push({id,name:candidate.name,date:candidate.date,time:candidate.time||null,town:candidate.town,lat:candidate.lat,lon:candidate.lon,location:candidate.location||`${candidate.town}; consulta l’eixida en la convocatòria`,distances:candidate.distances,type:candidate.type||raceType(candidate.name),sourceIds:[candidate.sourceId],sources:[{label:`${candidate.sourceId} · convocatòria`,url:candidate.url}],url:candidate.url,note:candidate.note||'Convocatòria incorporada automàticament des de la plataforma. Confirma les modalitats, els horaris i els dorsals a la font.',verifiedAt:today,verification:'automatic',automation:{checkedAt,observations:{[candidate.sourceId]:observation}}});
+      next.races.push({id,name:candidate.name,date:candidate.date,time:candidate.time||null,town:candidate.town,lat:candidate.lat,lon:candidate.lon,location:candidate.location||`${candidate.town}; consulta l’eixida en la convocatòria`,distances:candidate.distances,type:candidate.type||raceType(candidate.name),sourceIds:[candidate.sourceId],sources:[{label:`${candidate.sourceId} · convocatòria`,url:candidate.url}],url:candidate.url,note:candidate.note||'Convocatòria incorporada automàticament des de la plataforma. Confirma les modalitats, els horaris i els dorsals a la font.',verifiedAt:today,verification:'automatic',automation:{checkedAt,observations:{[observationKey(candidate)]:observation}}});
       changes.push({kind:'added',id,name:candidate.name,url:candidate.url,source:candidate.sourceId});
       routePending.push(...mergeRouteLinks(next.races.at(-1), candidate));
     }

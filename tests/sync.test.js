@@ -141,3 +141,42 @@ test('el catàleg de producció continua complint l’esquema després de qualse
  assert.equal(validateCatalog(live),live);
  assert.throws(()=>validateCatalog({...live,races:[]}));
 });
+
+test('una font amb dues fitxes de la mateixa cursa (10K i 5K) no esborra les distàncies de l’altra',async()=>{
+ const {applyDistanceChange}=await import('../scripts/sync/core.mjs');
+ const seeded=structuredClone(catalog);const target=seeded.races.find(r=>r.id===race.id);
+ target.distances=[5,10];target.sources.push({label:'10K',url:'https://www.valenciaciudaddelrunning.com/evento/10k-valencia/'},{label:'5K',url:'https://www.valenciaciudaddelrunning.com/evento/5k-vamos/'});
+ const tenK={...race,sourceId:'vcr',url:'https://www.valenciaciudaddelrunning.com/evento/10k-valencia/',distances:[10]};
+ const fiveK={...race,sourceId:'vcr',url:'https://www.valenciaciudaddelrunning.com/evento/5k-vamos/',distances:[5]};
+ let data=seeded;
+ for(let i=0;i<3;i++)data=mergeCandidates(data,[tenK,fiveK],day,stamp).data;
+ assert.deepEqual(data.races.find(r=>r.id===race.id).distances,[5,10]);
+ // A real change on one page replaces only what that page published.
+ data=mergeCandidates(data,[{...fiveK,distances:[6]}],day,stamp).data;
+ assert.deepEqual(data.races.find(r=>r.id===race.id).distances,[6,10]);
+ assert.deepEqual(applyDistanceChange([11.3,20],[11,21],[11,21]),[11.3,20]);
+});
+test('Cronorunner descarta donacions, dorsals solidaris i obsequis d’1 metre',()=>{
+ const edition=races=>({name:'Sant Silvestre',eventDate:'2026-12-31T00:00:00.000Z',location:'Alginet',status:'published',races});
+ const parsed=cronoEdition(edition([
+  {name:'5k',raceType:'running',status:'published',distanceMeters:5000,startDate:'2026-12-31T18:00:00.000Z'},
+  {name:'DONACIÓ',raceType:'other',status:'published',distanceMeters:1,startDate:'2026-12-31T18:00:00.000Z'},
+  {name:'DORSAL SOLIDARIO',raceType:'other',status:'published',distanceMeters:1}
+ ]));
+ assert.deepEqual(parsed.distances,[5]);
+ const gala=cronoEdition(edition([{name:'Talla obsequio (SOLO PARA FINISHERS))',raceType:'other',status:'published',distanceMeters:1}]));
+ assert.equal(gala.excluded,true);
+});
+test('abonaments de circuit amb numeral davant i mitges marató en castellà',()=>{
+ assert.equal(candidateDecision({...observation,name:'22º CIRCUIT DE CARRERES CAIXA POPULAR CIUTAT DE VALÈNCIA',date:'2026-11-20'},catalog.origin,day),'Modalitat exclosa o abonament de circuit');
+ assert.notEqual(candidateDecision({...observation,name:'XVII Volta a Peu de les Falles – Circuit de Carreres Caixa Popular',date:'2026-11-20'},catalog.origin,day),'Modalitat exclosa o abonament de circuit');
+ assert.deepEqual(distancesFrom('Medio Maratón Valencia 2027'),[21.0975]);
+ assert(sameRace({name:'Medio Maratón Valencia 2027',town:'València',date:day,distances:[21.0975]},{name:'Mitja Marató València Trinidad Alfonso',town:'València',date:day,distances:[21.0975]}));
+});
+test('FDM: la distància del recorregut en valencià preval sobre mencions a la Mitja i la Marató',async()=>{
+ const {fdmDetail}=await import('../scripts/sync/parsers.mjs');
+ const html=`<h1>15K Nocturna València Gana Energía 2027</h1><div class="entry-content"><header>dissabte 25 de setembre 2027 · 22:30</header><div class="desc"><p>Distància del recorregut: 15K homologada. És una carrera complementària per a carreres de major distància com la Mitja Marató i la Marató València.</p></div></div>`;
+ assert.deepEqual(fdmDetail(html,'https://www.fdmvalencia.es/eventos/15k-nocturna-valencia-gana-energia-2027/').distances,[15]);
+ const marathon=`<h1>Maratón València 2027</h1><div class="entry-content"><header>5 de desembre 2027 · 08:15</header><div class="desc"><p>La carrera més ràpida.</p></div></div>`;
+ assert.deepEqual(fdmDetail(marathon,'https://www.fdmvalencia.es/eventos/maraton-2027/').distances,[42.195]);
+});
