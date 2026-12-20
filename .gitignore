@@ -8,3 +8,5 @@ dist/
 .env
 .env.*
 !.env.example
+# Seguiment local de correspondència amb les fonts
+/docs/permisos-fonts-correus.txt
