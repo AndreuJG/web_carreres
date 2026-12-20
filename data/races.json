@@ -2682,7 +2682,17 @@
             "checkedAt": "2026-12-20T22:15:39.690Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2020,
+          "modality": "15 km",
+          "url": "https://es.wikiloc.com/rutas-carrera/volta-a-peu-xeraco-2020-45219613",
+          "sourceUrl": "https://crono4sports.com/evento/xxvi-volta-a-peu-xeraco-gran-fons-manolo-pardo",
+          "source": "convocatòria"
+        }
+      ]
     },
     {
       "id": "auto-sportmaniacs-9cbc1c8c8888",
@@ -2695,7 +2705,7 @@
       "location": "Canals; consulta el punt d’eixida en la convocatòria",
       "distances": [
         12,
-        21,
+        20.5,
         44
       ],
       "type": "trail",
@@ -2706,11 +2716,19 @@
         {
           "label": "sportmaniacs · convocatòria",
           "url": "https://sportmaniacs.com/es/races/iv-trail-la-foguera-canals"
+        },
+        {
+          "label": "Trifitness31 · reglament de 2027",
+          "url": "https://trifitness31.eu/wp-content/uploads/2026/10/REGLAMENTO_TRAIL_LA_FOGUERA_2027_BANNER.pdf"
+        },
+        {
+          "label": "Trifitness31 · fitxa de la prova",
+          "url": "https://trifitness31.eu/iv-trail-la-foguera-canals"
         }
       ],
       "url": "https://sportmaniacs.com/es/races/iv-trail-la-foguera-canals",
-      "note": "MARATON: 44 km (08:00) · TRAIL: 21 km (09:00) · SPRINT: 12 km (09:00)",
-      "verifiedAt": "2026-11-23",
+      "note": "Marató de 44 km a les 08:00 i trail de 20,5 km i sprint de 12 km a les 09:00, segons l’organització. S’exclou la caminada de les 09:01. Els tracks són els que enllaça el reglament de 2027.",
+      "verifiedAt": "2026-12-20",
       "verification": "automatic",
       "automation": {
         "checkedAt": "2026-12-20T22:15:39.690Z",
@@ -2726,23 +2744,34 @@
             "location": "Canals; consulta el punt d’eixida en la convocatòria",
             "checkedAt": "2026-12-20T22:15:39.690Z"
           }
-        }
+        },
+        "lockedFields": [
+          "distances"
+        ]
       },
       "routes": [
         {
           "kind": "wikiloc",
-          "year": 2025,
-          "modality": "Sprint Trail 12 km",
-          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/sprint-y-caminata-trail-la-foguera-canals-197272969",
-          "sourceUrl": "https://trifitness31.eu/iv-trail-la-foguera-canals/",
+          "year": 2027,
+          "modality": "44 km (marató)",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/maraton-la-foguera-canals-237935256",
+          "sourceUrl": "https://trifitness31.eu/wp-content/uploads/2026/10/REGLAMENTO_TRAIL_LA_FOGUERA_2027_BANNER.pdf",
           "source": "organització"
         },
         {
           "kind": "wikiloc",
-          "year": 2025,
-          "modality": "Trail",
-          "url": "https://www.wikiloc.com/trail-running-trails/trail-la-foguera-canals-2025-197353816",
-          "sourceUrl": "https://trifitness31.eu/iv-trail-la-foguera-canals/",
+          "year": 2027,
+          "modality": "20,5 km (trail)",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/trail-canals-151284107",
+          "sourceUrl": "https://trifitness31.eu/wp-content/uploads/2026/10/REGLAMENTO_TRAIL_LA_FOGUERA_2027_BANNER.pdf",
+          "source": "organització"
+        },
+        {
+          "kind": "wikiloc",
+          "year": 2027,
+          "modality": "12 km (sprint)",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/sprint-trail-canals-2024-150633403",
+          "sourceUrl": "https://trifitness31.eu/wp-content/uploads/2026/10/REGLAMENTO_TRAIL_LA_FOGUERA_2027_BANNER.pdf",
           "source": "organització"
         }
       ]
@@ -2844,6 +2873,22 @@
           "modality": "10 km",
           "url": "https://10kvalencia.com/wp-content/uploads/2026/01/Datos-2026.pdf",
           "sourceUrl": "https://10kvalencia.com/wp-content/uploads/2026/01/Datos-2026.pdf",
+          "source": "organització"
+        },
+        {
+          "kind": "map",
+          "year": 2027,
+          "modality": "10 km",
+          "url": "https://10kvalencia.com/wp-content/uploads/2026/02/Plano_2027_Baja-1024x606.jpg",
+          "sourceUrl": "https://10kvalencia.com/circuito-10k/",
+          "source": "organització"
+        },
+        {
+          "kind": "map",
+          "year": 2027,
+          "modality": "5 km",
+          "url": "https://10kvalencia.com/wp-content/uploads/2026/12/Plano_2027_5K-1024x616.jpg",
+          "sourceUrl": "https://10kvalencia.com/guia-de-la-carrera-5k/",
           "source": "organització"
         }
       ]
@@ -2998,6 +3043,10 @@
         {
           "label": "vcr · lectura automàtica",
           "url": "https://www.valenciaciudaddelrunning.com/evento/carrera-popular-galapagos-3f/"
+        },
+        {
+          "label": "FDM · fitxa del circuit",
+          "url": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xxviii-carrera-popular-galapagos-3f-circuit-de-carreres-caixa-popular-ciutat-de-valencia/"
         }
       ],
       "url": "https://www.fdmvalencia.es/eventos/xxviii-carrera-popular-galapagos-3f-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
@@ -3026,7 +3075,17 @@
             "checkedAt": "2026-12-20T22:15:39.690Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "map",
+          "year": 2027,
+          "modality": "5 km",
+          "url": "https://carreras.fdmvalencia.es/wp-content/uploads/circuito_galapagos_2027_01.jpg",
+          "sourceUrl": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xxviii-carrera-popular-galapagos-3f-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "picaio-2027",
@@ -3084,7 +3143,7 @@
       "id": "auto-cronorunner-160c285ffa3c",
       "name": "XXII Trail 3 Pics les Rodanes",
       "date": "2027-01-24",
-      "time": "00:00",
+      "time": "08:30",
       "town": "Vilamarxant",
       "lat": 39.56916,
       "lon": -0.62453,
@@ -3146,7 +3205,7 @@
       "location": "Sumacàrcer",
       "distances": [
         12,
-        19
+        20
       ],
       "type": "trail",
       "sourceIds": [
@@ -3156,11 +3215,15 @@
         {
           "label": "sportmaniacs · convocatòria",
           "url": "https://sportmaniacs.com/es/races/sumatrail"
+        },
+        {
+          "label": "Trifitness31 · fitxa de la prova",
+          "url": "https://trifitness31.eu/sumatrail-2027"
         }
       ],
       "url": "https://sportmaniacs.com/es/races/sumatrail",
-      "note": "TRAIL: 19 km (09:00) · SPRINT: 12 km (09:00)",
-      "verifiedAt": "2026-12-02",
+      "note": "Trail de 20 km i sprint de 12 km a les 09:00, segons l’organització. S’exclou la caminada de les 09:01.",
+      "verifiedAt": "2026-12-20",
       "verification": "automatic",
       "automation": {
         "checkedAt": "2026-12-20T22:15:39.690Z",
@@ -3175,7 +3238,10 @@
             "location": "Sumacàrcer",
             "checkedAt": "2026-12-20T22:15:39.690Z"
           }
-        }
+        },
+        "lockedFields": [
+          "distances"
+        ]
       }
     },
     {
@@ -3244,6 +3310,10 @@
         {
           "label": "vcr · lectura automàtica",
           "url": "https://www.valenciaciudaddelrunning.com/evento/carrera-never-stop-running-nunca-te-rindas/"
+        },
+        {
+          "label": "FDM · fitxa del circuit",
+          "url": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xii-carrera-never-stop-running-nunca-te-rindas-circuit-de-carreres-caixa-popular-ciutat-de-valencia/"
         }
       ],
       "url": "https://www.fdmvalencia.es/eventos/xii-carrera-never-stop-running-nunca-te-rindas-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
@@ -3272,7 +3342,17 @@
             "checkedAt": "2026-12-20T22:15:39.690Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "map",
+          "year": 2027,
+          "modality": "5 km",
+          "url": "https://carreras.fdmvalencia.es/wp-content/uploads/circuito_never_stop_2027_02.jpg",
+          "sourceUrl": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xii-carrera-never-stop-running-nunca-te-rindas-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "auto-sportmaniacs-afccd9b61991",
@@ -3361,7 +3441,7 @@
       "id": "bombers-xativa-2027",
       "name": "10K Bombers Xàtiva",
       "date": "2027-01-31",
-      "time": "10:00",
+      "time": "10:05",
       "town": "Xàtiva",
       "lat": 38.99,
       "lon": -0.518,
@@ -3377,11 +3457,15 @@
         {
           "label": "Multiesport · convocatòria",
           "url": "https://multiesport.es/event/2027-ii-10k-bombers-xativa/"
+        },
+        {
+          "label": "Multiesport · reglament de 2027",
+          "url": "https://multiesport.es/wp-content/Json_files/2027/REGLAMENTOS/REGLAMENTO%2010K%20BOMBERS%202027.pdf"
         }
       ],
       "url": "https://multiesport.es/event/2027-ii-10k-bombers-xativa/",
-      "note": "10 km amb eixida publicada a les 10:00.",
-      "verifiedAt": "2026-11-08",
+      "note": "Recorregut urbà de 10 km amb eixida i arribada a l’Albereda Jaume I. A les 10:00 ixen els bombers amb vestit d’intervenció i a les 10:05 la resta de corredors, segons el reglament de 2027.",
+      "verifiedAt": "2026-12-20",
       "automation": {
         "checkedAt": "2026-12-20T22:15:39.690Z",
         "observations": {
@@ -3394,8 +3478,21 @@
             "location": null,
             "checkedAt": "2026-12-20T22:15:39.690Z"
           }
+        },
+        "lockedFields": [
+          "time"
+        ]
+      },
+      "routes": [
+        {
+          "kind": "map",
+          "year": 2027,
+          "modality": "10 km",
+          "url": "https://connect.garmin.com/app/course/523946409",
+          "sourceUrl": "https://multiesport.es/wp-content/Json_files/2027/REGLAMENTOS/REGLAMENTO%2010K%20BOMBERS%202027.pdf",
+          "source": "organització"
         }
-      }
+      ]
     },
     {
       "id": "auto-sportmaniacs-784bb1320181",
