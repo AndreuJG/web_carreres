@@ -2016,7 +2016,7 @@
       "verifiedAt": "2026-11-23",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-19T10:43:44.254Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "multiesport": {
             "date": "2026-12-26",
@@ -2025,7 +2025,7 @@
               3.3
             ],
             "location": null,
-            "checkedAt": "2026-12-19T10:43:44.254Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -2092,7 +2092,7 @@
       "note": "Carrera de 10 km a les 09:00. La marxa de 3 km ix a les 10:00.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "sportmaniacs": {
             "date": "2026-12-27",
@@ -2101,7 +2101,7 @@
               10
             ],
             "location": "Alcàsser",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           },
           "runcancer": {
             "date": "2026-12-27",
@@ -2110,7 +2110,7 @@
               10
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -2142,7 +2142,7 @@
       "note": "Carreres de 10 i 20 km a les 09:00. S’exclou la caminada de 10 km de les 09:02.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "sportmaniacs": {
             "date": "2026-12-27",
@@ -2152,7 +2152,7 @@
               20
             ],
             "location": "Barx; consulta el punt d’eixida en la convocatòria",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       },
@@ -2194,7 +2194,7 @@
       "verifiedAt": "2026-12-09",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "cronorunner": {
             "date": "2026-12-27",
@@ -2203,7 +2203,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       },
@@ -2236,7 +2236,7 @@
       "verifiedAt": "2026-12-02",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "cronorunner": {
             "date": "2026-12-27",
@@ -2245,7 +2245,7 @@
               4.5
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -2277,7 +2277,7 @@
       "verifiedAt": "2026-12-04",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "toprun": {
             "date": "2026-12-27",
@@ -2286,7 +2286,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -2318,7 +2318,7 @@
       "verifiedAt": "2026-11-13",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "sportmaniacs": {
             "date": "2026-12-28",
@@ -2327,7 +2327,7 @@
               5
             ],
             "location": "Albuixech",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -2359,7 +2359,7 @@
       "verifiedAt": "2026-12-02",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "cronorunner": {
             "date": "2026-12-28",
@@ -2368,7 +2368,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -2400,7 +2400,7 @@
       "verifiedAt": "2026-11-19",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "toprun": {
             "date": "2026-12-28",
@@ -2409,7 +2409,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -2441,7 +2441,7 @@
       "verifiedAt": "2026-11-11",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "cronorunner": {
             "date": "2026-12-29",
@@ -2450,7 +2450,7 @@
               3.08
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -2482,7 +2482,7 @@
       "verifiedAt": "2026-12-14",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "mychip": {
             "date": "2026-12-30",
@@ -2491,7 +2491,7 @@
               4
             ],
             "location": "Carrer del Mestre Giner",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -2561,7 +2561,7 @@
       "verifiedAt": "2026-11-13",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "runatica": {
             "date": "2026-12-31",
@@ -2572,7 +2572,7 @@
               6
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -2605,7 +2605,7 @@
       "verifiedAt": "2026-11-26",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "cronorunner": {
             "date": "2026-12-31",
@@ -2615,7 +2615,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -2647,7 +2647,7 @@
       "note": "Modalitats de 7 i 15 km a les 10:00. Xeraco es troba dins dels 50 km en línia recta des de Catarroja.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "crono4sports": {
             "date": "2027-01-06",
@@ -2657,7 +2657,7 @@
               15
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -2691,7 +2691,7 @@
       "verifiedAt": "2026-11-23",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "sportmaniacs": {
             "date": "2027-01-10",
@@ -2702,7 +2702,7 @@
               44
             ],
             "location": "Canals; consulta el punt d’eixida en la convocatòria",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       },
@@ -2769,7 +2769,7 @@
       "note": "Horaris diferents: 5K a les 08:15 i 10K a les 09:30. El calendari descarregat inclou els dos horaris en la descripció.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "vcr": {
             "date": "2027-01-10",
@@ -2778,7 +2778,7 @@
               5
             ],
             "location": "Passeig de l&#039;Albereda",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           },
           "fdm": {
             "date": "2027-01-10",
@@ -2788,7 +2788,7 @@
               10
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           },
           "sportmaniacs": {
             "date": "2027-01-10",
@@ -2798,7 +2798,7 @@
               10
             ],
             "location": "Valencia",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       },
@@ -2842,7 +2842,7 @@
       "verifiedAt": "2026-11-23",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "sportmaniacs": {
             "date": "2027-01-10",
@@ -2852,7 +2852,7 @@
               10.6
             ],
             "location": "Sagunto/Sagunt",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -2884,7 +2884,7 @@
       "verifiedAt": "2026-11-13",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "cronorunner": {
             "date": "2027-01-16",
@@ -2893,7 +2893,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -2926,7 +2926,7 @@
       "verifiedAt": "2026-11-17",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "cronorunner": {
             "date": "2027-01-17",
@@ -2936,7 +2936,7 @@
               5.8
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -2973,7 +2973,7 @@
       "verifiedAt": "2026-12-09",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "fdm": {
             "date": "2027-01-17",
@@ -2982,7 +2982,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           },
           "vcr": {
             "date": "2027-01-17",
@@ -2991,7 +2991,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -3023,7 +3023,7 @@
       "note": "Rodeno Sky de 25 km a les 09:00 i Arrels d’11 km a les 09:30.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "sportmaniacs": {
             "date": "2027-01-17",
@@ -3033,7 +3033,7 @@
               25
             ],
             "location": "Puçol",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       },
@@ -3078,7 +3078,7 @@
       "verifiedAt": "2026-11-13",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "cronorunner": {
             "date": "2027-01-24",
@@ -3090,7 +3090,7 @@
               28
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       },
@@ -3133,7 +3133,7 @@
       "verifiedAt": "2026-12-02",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "sportmaniacs": {
             "date": "2027-01-24",
@@ -3143,7 +3143,7 @@
               19
             ],
             "location": "Sumacàrcer",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -3175,7 +3175,7 @@
       "verifiedAt": "2026-12-16",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "cronorunner": {
             "date": "2027-01-24",
@@ -3184,7 +3184,7 @@
               8
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -3221,7 +3221,7 @@
       "verifiedAt": "2026-12-09",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "fdm": {
             "date": "2027-01-31",
@@ -3230,7 +3230,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           },
           "vcr": {
             "date": "2027-01-31",
@@ -3239,7 +3239,7 @@
               5
             ],
             "location": "Avenida de Francia, 60",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -3272,7 +3272,7 @@
       "verifiedAt": "2026-11-27",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "sportmaniacs": {
             "date": "2027-01-31",
@@ -3282,7 +3282,7 @@
               21
             ],
             "location": "Albalat dels Tarongers",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -3313,7 +3313,7 @@
       "note": "XXVIII edició. La plataforma publica data, modalitat 21K i eixida a les 09:30.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "runatica": {
             "date": "2027-01-31",
@@ -3322,7 +3322,7 @@
               21
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -3353,7 +3353,7 @@
       "note": "10 km amb eixida publicada a les 10:00.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-19T10:43:44.254Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "multiesport": {
             "date": "2027-01-31",
@@ -3362,7 +3362,7 @@
               10
             ],
             "location": null,
-            "checkedAt": "2026-12-19T10:43:44.254Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -3394,7 +3394,7 @@
       "verifiedAt": "2026-12-05",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "cronorunner": {
             "date": "2027-02-05",
@@ -3403,7 +3403,7 @@
               0.001
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -3437,7 +3437,7 @@
       "verifiedAt": "2026-11-24",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "sportmaniacs": {
             "date": "2027-02-07",
@@ -3448,7 +3448,7 @@
               40
             ],
             "location": "Llosa de Ranes (la)",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       },
@@ -3498,7 +3498,7 @@
       "verifiedAt": "2026-11-23",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-19T10:43:44.254Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "multiesport": {
             "date": "2027-02-07",
@@ -3507,7 +3507,7 @@
               13.5
             ],
             "location": null,
-            "checkedAt": "2026-12-19T10:43:44.254Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -3544,7 +3544,7 @@
       "note": "Trail de 21 km a les 09:00, Sprinttrail de 15 km a les 09:15 i iniciació de 10,5 km a les 09:30. S’exclou la marxa de 10,5 km. Consulta l’accés a la base i el reglament de l’edició.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "cronorunner": {
             "date": "2027-02-07",
@@ -3555,7 +3555,7 @@
               21
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -3592,7 +3592,7 @@
       "verifiedAt": "2026-12-09",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "fdm": {
             "date": "2027-02-14",
@@ -3601,7 +3601,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           },
           "vcr": {
             "date": "2027-02-14",
@@ -3610,7 +3610,7 @@
               5
             ],
             "location": "Avinguda d&#039;Aragó 15",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -3651,7 +3651,7 @@
       "note": "Carrera de categoria femenina amb 10 km homologats. L’edició de 2027 es trasllada al mes de febrer.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "sportmaniacs": {
             "date": "2027-02-21",
@@ -3660,7 +3660,7 @@
               10
             ],
             "location": "Valencia",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           },
           "fdm": {
             "date": "2027-02-21",
@@ -3669,7 +3669,7 @@
               10
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           },
           "vcr": {
             "date": "2027-02-21",
@@ -3678,7 +3678,7 @@
               10
             ],
             "location": "Passeig de l&#039;Albereda",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -3714,7 +3714,7 @@
       "note": "Modalitats de 21 i 42 km, amb eixida publicada a les 07:00. Confirma els detalls de cada recorregut en el reglament.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "toprun": {
             "date": "2027-02-28",
@@ -3724,7 +3724,7 @@
               42
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -3757,7 +3757,7 @@
       "verifiedAt": "2026-11-23",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "runatica": {
             "date": "2027-02-28",
@@ -3767,7 +3767,7 @@
               20
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -3804,7 +3804,7 @@
       "verifiedAt": "2026-12-05",
       "verification": "manual",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "crono4sports": {
             "date": "2027-02-28",
@@ -3814,7 +3814,7 @@
               21.097
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       },
@@ -3855,7 +3855,7 @@
       "note": "La fitxa publica 21.097 metres i eixida a les 10:00.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "crono4sports": {
             "date": "2027-02-28",
@@ -3864,7 +3864,7 @@
               21.097
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -3896,7 +3896,7 @@
       "verifiedAt": "2026-11-23",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-19T10:43:44.254Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "multiesport": {
             "date": "2027-03-07",
@@ -3905,7 +3905,7 @@
               20.5
             ],
             "location": null,
-            "checkedAt": "2026-12-19T10:43:44.254Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -3942,7 +3942,7 @@
       "verifiedAt": "2026-12-09",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "fdm": {
             "date": "2027-04-10",
@@ -3951,7 +3951,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           },
           "vcr": {
             "date": "2027-04-10",
@@ -3960,7 +3960,7 @@
               5
             ],
             "location": "Avinguda del Mestre Rodrigo 86",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -3994,7 +3994,7 @@
       "verifiedAt": "2026-12-16",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "sportmaniacs": {
             "date": "2027-04-11",
@@ -4005,7 +4005,7 @@
               30
             ],
             "location": "Chelva",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -4092,7 +4092,7 @@
       "note": "Dos recorreguts publicats: 15 km homologats i 7,5 km.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "vcr": {
             "date": "2027-04-25",
@@ -4102,7 +4102,7 @@
               15
             ],
             "location": "Avinguda de I&#039;Enginyer Manuel Soto 14",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           },
           "fdm": {
             "date": "2027-04-25",
@@ -4112,7 +4112,7 @@
               15
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -4145,7 +4145,7 @@
       "verifiedAt": "2026-11-21",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "sportmaniacs": {
             "date": "2027-05-01",
@@ -4155,7 +4155,7 @@
               10
             ],
             "location": "Museros",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -4191,7 +4191,7 @@
       "note": "Modalitats de 5 i 10 km. Participació per equips d’empresa subjecta a les condicions de l’organització; consulta els requisits i l’eixida de 2027.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "fdm": {
             "date": "2027-05-02",
@@ -4201,7 +4201,7 @@
               10
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -4238,7 +4238,7 @@
       "verifiedAt": "2026-12-09",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "fdm": {
             "date": "2027-05-09",
@@ -4247,7 +4247,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           },
           "vcr": {
             "date": "2027-05-09",
@@ -4256,7 +4256,7 @@
               5
             ],
             "location": "Avinguda del Mestre Rodrigo 86",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -4288,7 +4288,7 @@
       "verifiedAt": "2026-12-09",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "fdm": {
             "date": "2027-05-30",
@@ -4297,7 +4297,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -4329,7 +4329,7 @@
       "verifiedAt": "2026-11-30",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "sportmaniacs": {
             "date": "2027-07-03",
@@ -4338,7 +4338,7 @@
               9
             ],
             "location": "Anna",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -4370,7 +4370,7 @@
       "verifiedAt": "2026-12-18",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "cronorunner": {
             "date": "2027-07-24",
@@ -4379,7 +4379,7 @@
               8
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -4416,7 +4416,7 @@
       "verifiedAt": "2026-12-09",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "fdm": {
             "date": "2027-09-19",
@@ -4425,7 +4425,7 @@
               5
             ],
             "location": "Sant Isidre; consulta el punt d’eixida en la convocatòria",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           },
           "vcr": {
             "date": "2027-09-19",
@@ -4434,7 +4434,7 @@
               5
             ],
             "location": "Sant Isidre; consulta el punt d’eixida en la convocatòria",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -4466,7 +4466,7 @@
       "verifiedAt": "2026-12-07",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "fdm": {
             "date": "2027-09-25",
@@ -4475,7 +4475,7 @@
               21.0975
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -4507,7 +4507,7 @@
       "verifiedAt": "2026-12-18",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "vcr": {
             "date": "2027-09-25",
@@ -4516,7 +4516,7 @@
               15
             ],
             "location": "Avinguda de I&#039;Enginyer Manuel Soto 14",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -4553,7 +4553,7 @@
       "verifiedAt": "2026-12-09",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "fdm": {
             "date": "2027-10-03",
@@ -4562,7 +4562,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           },
           "vcr": {
             "date": "2027-10-03",
@@ -4571,7 +4571,7 @@
               5
             ],
             "location": "Avinguda del Marqués de Sotelo 6",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -4603,7 +4603,7 @@
       "verifiedAt": "2026-12-16",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "sportmaniacs": {
             "date": "2027-10-10",
@@ -4612,7 +4612,7 @@
               40
             ],
             "location": "Valencia",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -4644,7 +4644,7 @@
       "verifiedAt": "2026-12-19",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "vcr": {
             "date": "2027-10-24",
@@ -4653,7 +4653,7 @@
               42.195
             ],
             "location": "Avinguda dels Tarongers",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -4693,7 +4693,7 @@
       "note": "Data publicada per AIMS. Accés a dorsals amb període de fidelitat i sorteig. Hora pendent de verificar.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "fdm": {
             "date": "2027-10-24",
@@ -4702,7 +4702,7 @@
               21.0975
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -4739,7 +4739,7 @@
       "verifiedAt": "2026-12-14",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "fdm": {
             "date": "2027-12-05",
@@ -4748,7 +4748,7 @@
               42
             ],
             "location": null,
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           },
           "vcr": {
             "date": "2027-12-05",
@@ -4757,7 +4757,7 @@
               42.195
             ],
             "location": "Plaça de la Marató",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -4789,7 +4789,7 @@
       "verifiedAt": "2026-12-18",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "observations": {
           "vcr": {
             "date": "2027-12-12",
@@ -4798,7 +4798,7 @@
               10
             ],
             "location": "Carrer del Moll de la Duana",
-            "checkedAt": "2026-12-20T09:27:29.532Z"
+            "checkedAt": "2026-12-20T10:46:50.434Z"
           }
         }
       }
@@ -4832,15 +4832,15 @@
   },
   "manualReviewAt": "2026-11-08",
   "sync": {
-    "checkedAt": "2026-12-20T09:27:29.532Z",
-    "status": "partial",
-    "lastSuccessfulAt": "2026-12-19T10:43:44.254Z",
+    "checkedAt": "2026-12-20T10:46:50.434Z",
+    "status": "ok",
+    "lastSuccessfulAt": "2026-12-20T10:46:50.434Z",
     "sources": [
       {
         "id": "cronorunner",
         "name": "Cronorunner",
         "status": "ok",
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "read": 27,
         "eligible": 12,
         "errors": 0
@@ -4849,7 +4849,7 @@
         "id": "sportmaniacs",
         "name": "Sportmaniacs",
         "status": "ok",
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "read": 25,
         "eligible": 15,
         "errors": 0
@@ -4858,7 +4858,7 @@
         "id": "runatica",
         "name": "Runática",
         "status": "ok",
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "read": 16,
         "eligible": 3,
         "errors": 0
@@ -4866,17 +4866,17 @@
       {
         "id": "multiesport",
         "name": "Multiesport",
-        "status": "error",
-        "checkedAt": "2026-12-20T09:27:29.532Z",
-        "read": 0,
-        "eligible": 0,
-        "errors": 9
+        "status": "ok",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
+        "read": 19,
+        "eligible": 4,
+        "errors": 0
       },
       {
         "id": "crono4sports",
         "name": "Crono4Sports",
         "status": "ok",
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "read": 22,
         "eligible": 3,
         "errors": 0
@@ -4885,7 +4885,7 @@
         "id": "toprun",
         "name": "TopRun",
         "status": "ok",
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "read": 3,
         "eligible": 3,
         "errors": 0
@@ -4894,7 +4894,7 @@
         "id": "vcr",
         "name": "Valencia Ciudad del Running",
         "status": "ok",
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "read": 23,
         "eligible": 15,
         "errors": 0
@@ -4903,7 +4903,7 @@
         "id": "fdm",
         "name": "Fundació Esportiva Municipal",
         "status": "ok",
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "read": 23,
         "eligible": 15,
         "errors": 0
@@ -4912,7 +4912,7 @@
         "id": "runcancer",
         "name": "RunCáncer",
         "status": "ok",
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "read": 3,
         "eligible": 1,
         "errors": 0
@@ -4921,7 +4921,7 @@
         "id": "rockthesport",
         "name": "RockTheSport",
         "status": "ok",
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "read": 2,
         "eligible": 0,
         "errors": 0
@@ -4930,14 +4930,14 @@
         "id": "mychip",
         "name": "Mychip",
         "status": "ok",
-        "checkedAt": "2026-12-20T09:27:29.532Z",
+        "checkedAt": "2026-12-20T10:46:50.434Z",
         "read": 9,
         "eligible": 1,
         "errors": 0
       }
     ],
     "changes": 2,
-    "pending": 22
+    "pending": 26
   },
   "automaticPending": [
     {
@@ -4987,6 +4987,46 @@
         {
           "label": "runatica",
           "url": "https://www.runatica.com/event/mongolia-trail-run-2027"
+        }
+      ]
+    },
+    {
+      "name": "2027 1ª CURSA D´EMPRESES DE LA VALL D´ALBAIDA",
+      "reason": "Població sense coordenades inequívoces",
+      "sources": [
+        {
+          "label": "multiesport",
+          "url": "https://multiesport.es/event/2027-1a-cursa-dempreses-de-la-vall-dalbaida/"
+        }
+      ]
+    },
+    {
+      "name": "BACKYARD BORJA´S EXTREME XATIVA 2027",
+      "reason": "Distància de carrera sense confirmar",
+      "sources": [
+        {
+          "label": "multiesport",
+          "url": "https://multiesport.es/event/backyard-borjas-extreme-xativa-2027/"
+        }
+      ]
+    },
+    {
+      "name": "2027 XIX ALE-HOP PUJADA A LA PENYA DEL FRARE",
+      "reason": "Població sense coordenades inequívoces",
+      "sources": [
+        {
+          "label": "multiesport",
+          "url": "https://multiesport.es/event/2027-xix-pujada-a-la-penya-del-frare/"
+        }
+      ]
+    },
+    {
+      "name": "2027 CABEÇÓ TRAIL DE AIGÜES",
+      "reason": "Població sense coordenades inequívoces",
+      "sources": [
+        {
+          "label": "multiesport",
+          "url": "https://multiesport.es/event/2027-cabeco-trail-de-aigues/"
         }
       ]
     },
