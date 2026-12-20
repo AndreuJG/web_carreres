@@ -38,7 +38,7 @@ export function distancesFrom(value) {
   if (!result.length && !/mini/i.test(text) && /\bmarat[oó]n?\b/i.test(text)) result.push(42.195);
   return [...new Set(result.filter(km => km > 0 && km <= 300))].sort((a,b)=>a-b);
 }
-export const notRunning = value => /\b(caminata|caminada|marcha|marxa|senderis\w*|walk|dorsal (?:cero|zero|0)|nordic\w*|natacion|nado|natacio|travesia|travessia|swim|bany|cicli\w*|btt|mtb|gravel|bike|triat\w*|ironman|duat\w*|ocr|hybrid|hibrid\w*|padel|esqui|sup race)\b/.test(norm(value));
+export const notRunning = value => /\b(caminata|caminada|marcha|marxa|senderis\w*|walk|dorsal (?:cero|zero|0)|nordic\w*|natacion|nado|natacio|travesia|travessia|swim|bany|cicli\w*|btt|mtb|gravel|bike|triat\w*|ironman|duat\w*|ocr|hybrid|hibrid\w*|padel|esqui|sup race|meeting)\b/.test(norm(value));
 // Season passes may carry an edition number in front: «22º Circuit de Carreres…».
 export const circuitPass = value => /^(?:(?:\d+(?: ?[oa])?|[ivxlc]+) )?(?:circuit |circuito |circuit d |abonament|abono)|valencia trail race 20\d{2} 20\d{2}/.test(norm(value));
 export function raceType(value) {

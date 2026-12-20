@@ -180,3 +180,7 @@ test('FDM: la distància del recorregut en valencià preval sobre mencions a la 
  const marathon=`<h1>Maratón València 2027</h1><div class="entry-content"><header>5 de desembre 2027 · 08:15</header><div class="desc"><p>La carrera més ràpida.</p></div></div>`;
  assert.deepEqual(fdmDetail(marathon,'https://www.fdmvalencia.es/eventos/maraton-2027/').distances,[42.195]);
 });
+test('un míting d’atletisme en pista no és una carrera popular encara que porte «Maratón» en el nom',()=>{
+ assert(notRunning('Meeting Maratón València 2027'));
+ assert.equal(candidateDecision({...observation,name:'Meeting Maratón València 2027',sport:'Meeting Maratón València 2027',date:'2026-11-20'},catalog.origin,day),'Modalitat exclosa o abonament de circuit');
+});

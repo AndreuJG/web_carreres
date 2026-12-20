@@ -3220,47 +3220,6 @@
       }
     },
     {
-      "id": "auto-fdm-d997f512759d",
-      "name": "Meeting Maratón València 2027",
-      "date": "2027-01-28",
-      "time": "17:00",
-      "town": "València",
-      "lat": 39.47,
-      "lon": -0.376,
-      "location": "València; consulta l’eixida en la convocatòria",
-      "distances": [
-        42.195
-      ],
-      "type": "popular",
-      "sourceIds": [
-        "fdm"
-      ],
-      "sources": [
-        {
-          "label": "fdm · convocatòria",
-          "url": "https://www.fdmvalencia.es/eventos/gran-premio-internacional-de-atletismo-ciudad-de-valencia-2027/"
-        }
-      ],
-      "url": "https://www.fdmvalencia.es/eventos/gran-premio-internacional-de-atletismo-ciudad-de-valencia-2027/",
-      "note": "Convocatòria incorporada automàticament des de la plataforma. Confirma les modalitats, els horaris i els dorsals a la font.",
-      "verifiedAt": "2026-12-20",
-      "verification": "automatic",
-      "automation": {
-        "checkedAt": "2026-12-20T22:06:25.685Z",
-        "observations": {
-          "fdm https://fdmvalencia.es/eventos/gran-premio-internacional-de-atletismo-ciudad-de-valencia-2027": {
-            "date": "2027-01-28",
-            "time": "17:00",
-            "distances": [
-              42.195
-            ],
-            "location": null,
-            "checkedAt": "2026-12-20T22:06:25.685Z"
-          }
-        }
-      }
-    },
-    {
       "id": "auto-fdm-4603b3ea9309",
       "name": "XII Carrera Never Stop Running ‘Nunca te rindas’ – Circuit de Carreres Caixa Popular Ciutat de València 2027",
       "date": "2027-01-31",
