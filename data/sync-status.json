@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T10:46:50.434Z",
+  "checkedAt": "2026-12-20T22:06:25.685Z",
   "today": "2026-12-20",
   "status": "ok",
   "window": {
@@ -11,22 +11,11 @@
   },
   "changes": [
     {
-      "kind": "updated",
-      "id": "ibercaja-2027",
-      "fields": [
-        "time",
-        "distances"
-      ],
-      "source": "vcr"
-    },
-    {
-      "kind": "updated",
-      "id": "ibercaja-2027",
-      "fields": [
-        "time",
-        "distances"
-      ],
-      "source": "vcr"
+      "kind": "added",
+      "id": "auto-fdm-d997f512759d",
+      "name": "Meeting Maratón València 2027",
+      "url": "https://www.fdmvalencia.es/eventos/gran-premio-internacional-de-atletismo-ciudad-de-valencia-2027/",
+      "source": "fdm"
     }
   ],
   "pending": [
@@ -251,16 +240,6 @@
       ]
     },
     {
-      "name": "Meeting Maratón València 2027",
-      "reason": "Distància de carrera sense confirmar",
-      "sources": [
-        {
-          "label": "fdm",
-          "url": "https://www.fdmvalencia.es/eventos/gran-premio-internacional-de-atletismo-ciudad-de-valencia-2027/"
-        }
-      ]
-    },
-    {
       "name": "Volta a Peu València 2027",
       "reason": "Distància de carrera sense confirmar",
       "sources": [
@@ -360,11 +339,11 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-20T10:46:50.434Z",
+      "checkedAt": "2026-12-20T22:06:25.685Z",
       "status": "ok",
       "catalogEntries": 18,
       "read": 27,
-      "eligible": 12,
+      "eligible": 11,
       "errors": [],
       "decisions": [
         {
@@ -461,7 +440,6 @@
           "date": "2026-12-12",
           "town": "La Pobla de Farnals",
           "distances": [
-            0.001,
             5
           ],
           "time": "18:30",
@@ -526,8 +504,6 @@
           "date": "2026-12-20",
           "town": "Foios",
           "distances": [
-            0.001,
-            0.05,
             10
           ],
           "time": "10:00",
@@ -598,7 +574,6 @@
           "date": "2026-12-31",
           "town": "Alginet",
           "distances": [
-            0.001,
             5
           ],
           "time": "18:00",
@@ -621,7 +596,6 @@
           "date": "2027-01-17",
           "town": "Catarroja",
           "distances": [
-            0.001,
             5.8
           ],
           "time": "09:00",
@@ -633,12 +607,11 @@
           "date": "2027-01-24",
           "town": "Vilamarxant",
           "distances": [
-            0.001,
             8,
             14,
             28
           ],
-          "time": "00:00",
+          "time": "08:30",
           "status": "eligible"
         },
         {
@@ -650,17 +623,6 @@
             8
           ],
           "time": "10:00",
-          "status": "eligible"
-        },
-        {
-          "url": "https://inscripciones.cronorunner.com/evento/gala-circuit-caixa-popular-l-horta-sud-2026",
-          "name": "Gala circuit Caixa Popular l'Horta sud 2026",
-          "date": "2027-02-05",
-          "town": "Alaquàs",
-          "distances": [
-            0.001
-          ],
-          "time": "18:00",
           "status": "eligible"
         },
         {
@@ -701,6 +663,16 @@
           "reason": "Població sense coordenades inequívoces"
         },
         {
+          "url": "https://inscripciones.cronorunner.com/evento/gala-circuit-caixa-popular-l-horta-sud-2026",
+          "name": "Gala circuit Caixa Popular l'Horta sud 2026",
+          "date": "2027-02-05",
+          "town": "Alaquàs",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
           "url": "https://inscripciones.cronorunner.com/evento/carrera-vertical-gran-hotel-bali-2027",
           "name": "Subida Vertical Gran Hotel Bali 2027",
           "status": "excluded",
@@ -711,11 +683,11 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-20T10:46:50.434Z",
+      "checkedAt": "2026-12-20T22:06:25.685Z",
       "status": "ok",
       "catalogEntries": 28,
-      "read": 25,
-      "eligible": 15,
+      "read": 24,
+      "eligible": 14,
       "errors": [],
       "decisions": [
         {
@@ -975,13 +947,8 @@
         {
           "url": "https://sportmaniacs.com/es/races/22ordm-circuit-de-carreres-caixa-popular-ciutat-de-valncia",
           "name": "22º CIRCUIT DE CARRERES CAIXA POPULAR CIUTAT DE VALÈNCIA",
-          "date": "2027-10-10",
-          "town": "València",
-          "distances": [
-            40
-          ],
-          "time": null,
-          "status": "eligible"
+          "status": "excluded",
+          "reason": "Modalitat o abonament exclòs"
         },
         {
           "url": "https://sportmaniacs.com/es/races/tarahumara-trail---btt-2027",
@@ -1082,7 +1049,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-20T10:46:50.434Z",
+      "checkedAt": "2026-12-20T22:06:25.685Z",
       "status": "ok",
       "catalogEntries": 17,
       "read": 16,
@@ -1323,10 +1290,10 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-20T10:46:50.434Z",
+      "checkedAt": "2026-12-20T22:06:25.685Z",
       "status": "ok",
-      "catalogEntries": 15,
-      "read": 19,
+      "catalogEntries": 16,
+      "read": 20,
       "eligible": 4,
       "errors": [],
       "decisions": [
@@ -1542,6 +1509,20 @@
           "reason": "Fora de la província"
         },
         {
+          "url": "https://multiesport.es/event/2027-x-trail-puerta-del-infierno/",
+          "name": "2027 – X TRAIL PUERTA DEL INFIERNO",
+          "date": "2027-10-11",
+          "town": "Fuertescusa",
+          "distances": [
+            9,
+            15,
+            28
+          ],
+          "time": "09:00",
+          "status": "excluded",
+          "reason": "Fora de la província"
+        },
+        {
           "url": "https://multiesport.es/event/2027-cross-el-calvari/",
           "name": "2027 CROSS EL CALVARI",
           "date": "2027-03-14",
@@ -1558,7 +1539,7 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-20T10:46:50.434Z",
+      "checkedAt": "2026-12-20T22:06:25.685Z",
       "status": "ok",
       "catalogEntries": 25,
       "read": 22,
@@ -1813,7 +1794,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-20T10:46:50.434Z",
+      "checkedAt": "2026-12-20T22:06:25.685Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -1859,7 +1840,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-20T10:46:50.434Z",
+      "checkedAt": "2026-12-20T22:06:25.685Z",
       "status": "ok",
       "catalogEntries": 26,
       "read": 23,
@@ -2005,7 +1986,7 @@
           "date": "2027-10-24",
           "town": "València",
           "distances": [
-            42.195
+            21.0975
           ],
           "time": "08:25",
           "status": "eligible"
@@ -2135,11 +2116,11 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-20T10:46:50.434Z",
+      "checkedAt": "2026-12-20T22:06:25.685Z",
       "status": "ok",
       "catalogEntries": 22,
       "read": 23,
-      "eligible": 15,
+      "eligible": 16,
       "errors": [],
       "decisions": [
         {
@@ -2148,7 +2129,7 @@
           "date": "2026-12-05",
           "town": "València",
           "distances": [
-            42.195
+            5
           ],
           "time": "09:00",
           "status": "excluded",
@@ -2334,7 +2315,7 @@
           "date": "2027-09-25",
           "town": "València",
           "distances": [
-            21.0975
+            15
           ],
           "time": "22:30",
           "status": "eligible"
@@ -2377,10 +2358,11 @@
           "name": "Meeting Maratón València 2027",
           "date": "2027-01-28",
           "town": "València",
-          "distances": [],
+          "distances": [
+            42.195
+          ],
           "time": "17:00",
-          "status": "excluded",
-          "reason": "Distància de carrera sense confirmar"
+          "status": "eligible"
         },
         {
           "url": "https://www.fdmvalencia.es/eventos/volta-a-peu-valencia-2027/",
@@ -2407,7 +2389,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-20T10:46:50.434Z",
+      "checkedAt": "2026-12-20T22:06:25.685Z",
       "status": "ok",
       "catalogEntries": 1,
       "read": 3,
@@ -2454,7 +2436,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-20T10:46:50.434Z",
+      "checkedAt": "2026-12-20T22:06:25.685Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -2490,9 +2472,9 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-20T10:46:50.434Z",
+      "checkedAt": "2026-12-20T22:06:25.685Z",
       "status": "ok",
-      "catalogEntries": 6,
+      "catalogEntries": 5,
       "read": 9,
       "eligible": 1,
       "errors": [],
@@ -2596,12 +2578,6 @@
           ],
           "time": "19:30",
           "status": "eligible"
-        },
-        {
-          "url": "https://www.mychip.es/e/42-carrera-popular-caixabank-villa-de-aranjuez",
-          "name": "42 CARRERA POPULAR CAIXABANK VILLA DE ARANJUEZ",
-          "status": "excluded",
-          "reason": "Fora de la província"
         },
         {
           "url": "https://www.mychip.es/e/xxxvi-san-silvestre-monovera",
