@@ -1,13 +1,4 @@
 {
-  "catalog": "867da5bfc0de5bd82c64a9fff575b4a3aa583398",
-  "lastSentDay": "2026-12-19",
-  "pending": {
-    "catalog": "c379bc1635fb99ed107df047853b4e090ebc96f3",
-    "parts": [
-      {
-        "text": "<b>Resum diari de Córrer a prop · 20/12/2026</b>\n\nHui no hi ha novetats detectades en l’agenda.\n\nConsulta parcial\n20/12/26 10:27 · hora de València\nFonts amb incidències · Multiesport (9 incidències; 0 fitxes llegides)\n\n<a href=\"https://carreresprop.vercel.app/\">Consulta l’agenda</a>",
-        "messageId": 37
-      }
-    ]
-  }
+  "catalog": "c379bc1635fb99ed107df047853b4e090ebc96f3",
+  "lastSentDay": "2026-12-20"
 }
