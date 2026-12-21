@@ -5,6 +5,8 @@ const html = value => String(value).replaceAll('&', '&amp;').replaceAll('<', '&l
 const dayLabel = day => day.split('-').reverse().join('/');
 const distanceLabel = distances => distances.map(formatDistance).join(' / ') + ' km';
 const distanceKey = distances => [...distances].sort((a, b) => a - b).join(',');
+const sourceNames = (race, catalogs) => [...new Set((race.sourceIds || []).map(id =>
+  catalogs.flatMap(catalog => catalog.sources || []).find(source => source.id === id)?.name || id))];
 
 export function dailyDeliveryDecision(state, now = new Date(), scheduled = true) {
   const today = madridToday(now);
@@ -22,11 +24,12 @@ export function raceNews(before, after, cancelledIds, today) {
   const end = oneYearAfter(today);
   const upcoming = race => race.date > today && race.date <= end;
   const news = [];
+  const add = item => news.push({...item, sources: sourceNames(item.race, [after, before])});
   for (const race of current.values()) {
     if (!upcoming(race)) continue;
     const old = previous.get(race.id);
     if (!old) {
-      news.push({race, label: 'Nova carrera', details: [dayLabel(race.date), distanceLabel(race.distances)]});
+      add({race, label: 'Nova carrera', details: [dayLabel(race.date), distanceLabel(race.distances)]});
       continue;
     }
     const details = [];
@@ -35,12 +38,12 @@ export function raceNews(before, after, cancelledIds, today) {
     if (distanceKey(old.distances) !== distanceKey(race.distances)) {
       details.push(`Distància: ${distanceLabel(old.distances)} → ${distanceLabel(race.distances)}`);
     }
-    if (details.length) news.push({race, label: 'Canvi', details});
+    if (details.length) add({race, label: 'Canvi', details});
   }
   for (const id of cancelledIds) {
     const race = previous.get(id);
     if (race && race.date >= today && race.date <= end && !current.has(id)) {
-      news.push({race, label: 'Cancel·lada', details: [dayLabel(race.date)]});
+      add({race, label: 'Cancel·lada', details: [dayLabel(race.date)]});
     }
   }
   return news.sort((a, b) => a.race.date.localeCompare(b.race.date) || a.race.name.localeCompare(b.race.name, 'ca'));
@@ -50,11 +53,12 @@ export function digestMessages(news, today) {
   const heading = `<b>Novetats de Córrer a prop · ${dayLabel(today)}</b>`;
   const messages = [];
   let message = heading;
-  for (const {race, label, details} of news) {
+  for (const {race, label, details, sources = []} of news) {
     const url = new URL(race.url);
     if (url.protocol !== 'https:') throw Error('Enllaç de convocatòria invàlid');
     const name = html(race.name.slice(0, 280));
-    const entry = `\n\n<b>${label}</b> · <a href="${html(url.href)}">${name}</a>\n${html([race.town, ...details].join(' · '))}`;
+    const entry = `\n\n<b>${label}</b> · <a href="${html(url.href)}">${name}</a>\n${html([race.town, ...details].join(' · '))}`
+      + (sources.length ? `\n${html(`${sources.length > 1 ? 'Fonts' : 'Font'}: ${sources.join(', ')}`)}` : '');
     if (message.length + entry.length > 4000 && message !== heading) {
       messages.push(message);
       message = heading;

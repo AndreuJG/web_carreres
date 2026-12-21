@@ -125,6 +125,8 @@ export function applyDistanceChange(current, previous, next) {
 
 export function mergeCandidates(data, candidates, today, checkedAt) {
   const next=structuredClone(data), changes=[], pending=[], routePending=[];
+  // Labels shown to readers must name the source, not its internal identifier.
+  const sourceName=id=>next.sources?.find(s=>s.id===id)?.name||id;
   for (const candidate of candidates) {
     const urls=[candidate.url,...(candidate.aliasUrls||[])].map(canonical);
     const linked=next.races.filter(r=>[r.url,...r.sources.map(s=>s.url)].some(u=>urls.includes(canonical(u))));
@@ -170,11 +172,11 @@ export function mergeCandidates(data, candidates, today, checkedAt) {
       if(key!==candidate.sourceId)delete observations[candidate.sourceId];
       existing.automation={...existing.automation,checkedAt,observations};
       if(!existing.sourceIds.includes(candidate.sourceId))existing.sourceIds.push(candidate.sourceId);
-      if(!existing.sources.some(s=>canonical(s.url)===canonical(candidate.url)))existing.sources.push({label:`${candidate.sourceId} · lectura automàtica`,url:candidate.url});
+      if(!existing.sources.some(s=>canonical(s.url)===canonical(candidate.url)))existing.sources.push({label:`${sourceName(candidate.sourceId)} · lectura automàtica`,url:candidate.url});
       routePending.push(...mergeRouteLinks(existing, candidate));
     } else {
       const id=`auto-${candidate.sourceId}-${createHash('sha256').update(`${canonical(candidate.url)} ${candidate.date}`).digest('hex').slice(0,12)}`;
-      next.races.push({id,name:candidate.name,date:candidate.date,time:candidate.time||null,town:candidate.town,lat:candidate.lat,lon:candidate.lon,location:candidate.location||`${candidate.town}; consulta l’eixida en la convocatòria`,distances:candidate.distances,type:candidate.type||raceType(candidate.name),sourceIds:[candidate.sourceId],sources:[{label:`${candidate.sourceId} · convocatòria`,url:candidate.url}],url:candidate.url,note:candidate.note||'Convocatòria incorporada automàticament des de la plataforma. Confirma les modalitats, els horaris i els dorsals a la font.',verifiedAt:today,verification:'automatic',automation:{checkedAt,observations:{[observationKey(candidate)]:observation}}});
+      next.races.push({id,name:candidate.name,date:candidate.date,time:candidate.time||null,town:candidate.town,lat:candidate.lat,lon:candidate.lon,location:candidate.location||`${candidate.town}; consulta l’eixida en la convocatòria`,distances:candidate.distances,type:candidate.type||raceType(candidate.name),sourceIds:[candidate.sourceId],sources:[{label:`${sourceName(candidate.sourceId)} · convocatòria`,url:candidate.url}],url:candidate.url,note:candidate.note||'Convocatòria incorporada automàticament des de la plataforma. Confirma les modalitats, els horaris i els dorsals a la font.',verifiedAt:today,verification:'automatic',automation:{checkedAt,observations:{[observationKey(candidate)]:observation}}});
       changes.push({kind:'added',id,name:candidate.name,url:candidate.url,source:candidate.sourceId});
       routePending.push(...mergeRouteLinks(next.races.at(-1), candidate));
     }

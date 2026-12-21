@@ -62,6 +62,10 @@ test('Telegram envia canvis de carrera i cancel·lacions explícites i ignora ac
   assert.deepEqual(news.at(-1).details, ['Data: 01/12/2026 → 02/12/2026']);
   assert.match(digestMessages(news, date)[0], /Cursa A &amp; B/);
   assert.match(digestMessages(news, date)[0], /\?a=1&amp;b=2/);
+  const named = raceNews({races: []}, {sources: [{id: 'fdm', name: 'Fundació Esportiva Municipal'}, {id: 'vcr', name: 'Valencia Ciudad del Running'}],
+    races: [{...race, sourceIds: ['vcr', 'fdm']}]}, new Set(), date);
+  assert.match(digestMessages(named, date)[0], /\nFonts: Valencia Ciudad del Running, Fundació Esportiva Municipal/);
+  assert.match(digestMessages(raceNews({races: []}, {races: [{...race, sourceIds: ['fdm']}]}, new Set(), date), date)[0], /\nFont: fdm/);
   assert.deepEqual(digestMessages(raceNews(before, before, new Set(), date), date), []);
 });
 

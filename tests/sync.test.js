@@ -112,6 +112,8 @@ test('una URL reutilitzada l’any següent crea una nova edició sense moure la
  const merged=mergeCandidates(catalog,[next],'2026-11-15',stamp);
  assert.equal(merged.data.races.find(r=>r.id===race.id).date,'2026-11-14');
  assert.equal(merged.data.races.length,catalog.races.length+1);
+ assert.equal(merged.data.races.at(-1).sources[0].label,'Cronorunner · convocatòria');
+ assert.equal(mergeCandidates(catalog,[{...observation,url:'https://inscripciones.cronorunner.com/nova-fitxa'}],day,stamp).data.races.find(r=>r.id===race.id).sources.at(-1).label,'Cronorunner · lectura automàtica');
  assert.equal(mergeCandidates(merged.data,[next],'2026-11-15',stamp).data.races.length,merged.data.races.length);
 });
 test('una convocatòria cancel·lada explícitament es retira, una dada incompleta no',()=>{
