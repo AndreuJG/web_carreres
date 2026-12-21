@@ -1152,10 +1152,10 @@
       },
       "routes": [
         {
-          "kind": "pdf",
+          "kind": "map",
           "year": 2026,
           "modality": "42,195 km",
-          "url": "https://cdn1.valenciaciudaddelrunning.com/wp-content/uploads/2019/04/recorrido-42k-valencia-2026.pdf",
+          "url": "https://www.valenciaciudaddelrunning.com/va/marato/recorrido-maraton/",
           "sourceUrl": "https://www.valenciaciudaddelrunning.com/va/marato/recorrido-maraton/",
           "source": "organització"
         }
@@ -2574,10 +2574,10 @@
       "verifiedAt": "2026-11-08",
       "routes": [
         {
-          "kind": "pdf",
+          "kind": "map",
           "year": 2026,
           "modality": "5 km",
-          "url": "https://www.valencia.es/documents/d/guest/reglamento_san_silvestre_2026#page=1",
+          "url": "https://www.fdmvalencia.es/es/eventos/san-silvestre-valencia-2026/",
           "sourceUrl": "https://www.fdmvalencia.es/es/eventos/san-silvestre-valencia-2026/",
           "source": "organització"
         }
@@ -3118,7 +3118,7 @@
           "kind": "map",
           "year": 2027,
           "modality": "5 km",
-          "url": "https://carreras.fdmvalencia.es/wp-content/uploads/circuito_galapagos_2027_01.jpg",
+          "url": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xxviii-carrera-popular-galapagos-3f-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
           "sourceUrl": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xxviii-carrera-popular-galapagos-3f-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
           "source": "organització"
         }
@@ -3403,7 +3403,7 @@
           "kind": "map",
           "year": 2027,
           "modality": "5 km",
-          "url": "https://carreras.fdmvalencia.es/wp-content/uploads/circuito_never_stop_2027_02.jpg",
+          "url": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xii-carrera-never-stop-running-nunca-te-rindas-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
           "sourceUrl": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xii-carrera-never-stop-running-nunca-te-rindas-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
           "source": "organització"
         }
@@ -3768,7 +3768,7 @@
           "kind": "map",
           "year": 2027,
           "modality": "5 km",
-          "url": "https://carreras.fdmvalencia.es/wp-content/uploads/circuito_runners_ciutat_valencia_2027_03.jpg",
+          "url": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/viii-volta-a-peu-runners-ciutat-de-valencia-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
           "sourceUrl": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/viii-volta-a-peu-runners-ciutat-de-valencia-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
           "source": "organització"
         }
@@ -4146,7 +4146,7 @@
           "kind": "map",
           "year": 2027,
           "modality": "5 km",
-          "url": "https://carreras.fdmvalencia.es/wp-content/uploads/circuito_discapacitat_2027_04.jpg",
+          "url": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/viii-volta-a-peu-per-la-discapacitat-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
           "sourceUrl": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/viii-volta-a-peu-per-la-discapacitat-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
           "source": "organització"
         }
@@ -4480,7 +4480,7 @@
           "kind": "map",
           "year": 2027,
           "modality": "5 km",
-          "url": "https://carreras.fdmvalencia.es/wp-content/uploads/circuito_redolat_2027_05.jpg",
+          "url": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xii-carrera-jose-antonio-redolat-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
           "sourceUrl": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xii-carrera-jose-antonio-redolat-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
           "source": "organització"
         }
@@ -4531,7 +4531,7 @@
           "kind": "map",
           "year": 2027,
           "modality": "5 km",
-          "url": "https://carreras.fdmvalencia.es/wp-content/uploads/circuito_marta_fernandez_de_castro_2027_06.jpg",
+          "url": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/ix-carrera-marta-fernandez-de-castro-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
           "sourceUrl": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/ix-carrera-marta-fernandez-de-castro-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
           "source": "organització"
         }
@@ -4688,7 +4688,7 @@
           "kind": "map",
           "year": 2027,
           "modality": "5 km",
-          "url": "https://carreras.fdmvalencia.es/wp-content/uploads/circuito_marceli_isidre_violencia_2027_07.jpg",
+          "url": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xlix-volta-a-peu-als-barris-de-sant-marcel%c2%b7li-i-sant-isidre-contra-la-violencia-de-genere-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
           "sourceUrl": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xlix-volta-a-peu-als-barris-de-sant-marcel%c2%b7li-i-sant-isidre-contra-la-violencia-de-genere-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
           "source": "organització"
         }
@@ -4808,7 +4808,7 @@
           "kind": "map",
           "year": 2027,
           "modality": "5 km",
-          "url": "https://carreras.fdmvalencia.es/wp-content/uploads/circuito_fallesa_2027_08.jpg",
+          "url": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xvii-volta-a-peu-de-les-falles-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
           "sourceUrl": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xvii-volta-a-peu-de-les-falles-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
           "source": "organització"
         }
@@ -4877,10 +4877,10 @@
       },
       "routes": [
         {
-          "kind": "pdf",
+          "kind": "map",
           "year": 2026,
           "modality": "21,0975 km",
-          "url": "https://cdn1.valenciaciudaddelrunning.com/wp-content/uploads/2026/10/plano-recorrido-21k-2026.pdf",
+          "url": "https://www.valenciaciudaddelrunning.com/medio/recorrido-medio-maraton/",
           "sourceUrl": "https://www.valenciaciudaddelrunning.com/medio/recorrido-medio-maraton/",
           "source": "organització"
         }
@@ -4942,10 +4942,10 @@
       },
       "routes": [
         {
-          "kind": "pdf",
+          "kind": "map",
           "year": 2026,
           "modality": "42,195 km",
-          "url": "https://cdn1.valenciaciudaddelrunning.com/wp-content/uploads/2026/11/plano-recorrido-42k-2026.pdf",
+          "url": "https://www.valenciaciudaddelrunning.com/maraton/recorrido-maraton/",
           "sourceUrl": "https://www.valenciaciudaddelrunning.com/maraton/recorrido-maraton/",
           "source": "organització"
         }
