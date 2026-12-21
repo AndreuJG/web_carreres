@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "origin": {
     "name": "Catarroja",
     "lat": 39.402,
@@ -2176,7 +2176,7 @@
     },
     {
       "id": "auto-cronorunner-ce4230f579fd",
-      "name": "II Sant Silvestre Bressol de la taronja - Carcaixent",
+      "name": "IV Sant Silvestre Bressol de la taronja - Carcaixent",
       "date": "2026-12-27",
       "time": "11:00",
       "town": "Carcaixent",
@@ -2259,10 +2259,10 @@
       "routes": [
         {
           "kind": "pdf",
-          "year": 2025,
+          "year": 2026,
           "modality": "4,5 km",
-          "url": "https://cronorunner.com/competiciones/422/ediciones/1988/ficheros/Reglamento.pdf",
-          "sourceUrl": "https://cronorunner.com/competiciones/422/ediciones/1988/ficheros/Reglamento.pdf",
+          "url": "https://inscripciones.cronorunner.com/api/events/editions/134/regulation",
+          "sourceUrl": "https://inscripciones.cronorunner.com/evento/x-sant-silvestre-de-montserrat-2026",
           "source": "organització"
         }
       ]
@@ -2407,7 +2407,7 @@
       "lon": -0.4,
       "location": "Rocafort; consulta l’eixida en la convocatòria",
       "distances": [
-        5
+        4.75
       ],
       "type": "popular",
       "sourceIds": [
@@ -2417,11 +2417,15 @@
         {
           "label": "TopRun · convocatòria",
           "url": "https://www.toprun.es/eventos/san-silvestre-rocafort-2026"
+        },
+        {
+          "label": "TopRun · reglament de 2026",
+          "url": "https://www.toprun.es/events/docs/Reglamento261228001.pdf"
         }
       ],
       "url": "https://www.toprun.es/eventos/san-silvestre-rocafort-2026",
-      "note": "Convocatòria incorporada automàticament des de la plataforma. Confirma les modalitats, els horaris i els dorsals a la font.",
-      "verifiedAt": "2026-11-19",
+      "note": "Carrera absoluta i marxa d’uns 4.750 m a les 20:00 des de la plaça Major, segons el reglament de 2026. Les carreres infantils de les 18:00 no s’inclouen.",
+      "verifiedAt": "2026-12-21",
       "verification": "automatic",
       "automation": {
         "checkedAt": "2026-12-21T13:24:32.577Z",
@@ -2435,8 +2439,21 @@
             "location": null,
             "checkedAt": "2026-12-21T13:24:32.577Z"
           }
+        },
+        "lockedFields": [
+          "distances"
+        ]
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2015,
+          "modality": "4,99 km",
+          "url": "https://es.wikiloc.com/rutas-carrera/san-silvestre-rocafort-2015-11231198",
+          "sourceUrl": "https://www.toprun.es/eventos/san-silvestre-rocafort-2026",
+          "source": "convocatòria"
         }
-      }
+      ]
     },
     {
       "id": "auto-cronorunner-08c1bdbba341",
@@ -2477,7 +2494,17 @@
             "checkedAt": "2026-12-21T13:24:32.577Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "pdf",
+          "year": 2026,
+          "modality": "3,08 km",
+          "url": "https://inscripciones.cronorunner.com/api/events/editions/114/regulation",
+          "sourceUrl": "https://inscripciones.cronorunner.com/evento/xvii-san-silvetre-solidaria-ciutat-de-torrent",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "auto-mychip-2587f56c155e",
@@ -2975,7 +3002,17 @@
             "checkedAt": "2026-12-21T13:24:32.577Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "pdf",
+          "year": 2027,
+          "modality": "5 km (2 voltes)",
+          "url": "https://inscripciones.cronorunner.com/api/events/editions/113/regulation",
+          "sourceUrl": "https://inscripciones.cronorunner.com/evento/sant-roquense-2027",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "auto-cronorunner-a4d1a5c3d2ed",
@@ -3242,7 +3279,25 @@
         "lockedFields": [
           "distances"
         ]
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2027,
+          "modality": "Trail 20 km",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/trail-sumacarcer-2027-298913350",
+          "sourceUrl": "https://trifitness31.eu/wp-content/uploads/2026/12/REGLAMENTO_sumatrail.pdf",
+          "source": "organització"
+        },
+        {
+          "kind": "wikiloc",
+          "year": 2027,
+          "modality": "Sprint 12 km",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/sprint-sumacarcer-2026-298914882",
+          "sourceUrl": "https://trifitness31.eu/wp-content/uploads/2026/12/REGLAMENTO_sumatrail.pdf",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "auto-cronorunner-3e53628801d5",
@@ -3541,18 +3596,26 @@
       "routes": [
         {
           "kind": "wikiloc",
-          "year": 2024,
-          "modality": "Sprint Trail 13 km",
-          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/santa-ana-trail-llosa-de-ranes-161106759",
-          "sourceUrl": "https://www.runatica.com/event/doc/24042101reglamento.pdf",
+          "year": 2027,
+          "modality": "Marató 40 km",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/maraton-sana-ana-llosa-de-ranes-248314348",
+          "sourceUrl": "https://trifitness31.eu/wp-content/uploads/2026/11/REGLAMENTO_TRAI-llosa-2027.pdf",
           "source": "organització"
         },
         {
           "kind": "wikiloc",
-          "year": 2024,
+          "year": 2027,
+          "modality": "Sprint Trail 13 km",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/santa-ana-trail-llosa-de-ranes-161106759",
+          "sourceUrl": "https://trifitness31.eu/wp-content/uploads/2026/11/REGLAMENTO_TRAI-llosa-2027.pdf",
+          "source": "organització"
+        },
+        {
+          "kind": "wikiloc",
+          "year": 2027,
           "modality": "Trail 20 km",
           "url": "https://es.wikiloc.com/rutas-carrera-por-montana/santa-ana-trail-llosa-de-ranes-161148952",
-          "sourceUrl": "https://www.runatica.com/event/doc/24042101reglamento.pdf",
+          "sourceUrl": "https://trifitness31.eu/wp-content/uploads/2026/11/REGLAMENTO_TRAI-llosa-2027.pdf",
           "source": "organització"
         }
       ]
@@ -3699,7 +3762,17 @@
             "checkedAt": "2026-12-21T13:24:32.577Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "map",
+          "year": 2027,
+          "modality": "5 km",
+          "url": "https://carreras.fdmvalencia.es/wp-content/uploads/circuito_runners_ciutat_valencia_2027_03.jpg",
+          "sourceUrl": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/viii-volta-a-peu-runners-ciutat-de-valencia-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "10kfem-2027",
@@ -3953,7 +4026,17 @@
             "checkedAt": "2026-12-21T13:24:32.577Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2020,
+          "modality": "21,097 km (una de les dues voltes)",
+          "url": "https://es.wikiloc.com/rutas-carrera/1-2-media-maraton-xativa-2020-45551371",
+          "sourceUrl": "https://mmxativa.com/recorrido-mitja-marato-xativa",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "auto-multiesport-cefc922235c0",
@@ -3965,6 +4048,7 @@
       "lon": -0.88333,
       "location": "La Font de la Figuera; consulta l’eixida en la convocatòria",
       "distances": [
+        11.5,
         20.5
       ],
       "type": "trail",
@@ -3975,11 +4059,15 @@
         {
           "label": "Multiesport · convocatòria",
           "url": "https://multiesport.es/event/xi-trail-gegants-i-cabuts-de-la-font-de-la-figuera-trail/"
+        },
+        {
+          "label": "Multiesport · reglament de 2027",
+          "url": "https://multiesport.es/wp-content/Json_files/2027/REGLAMENTOS/REGLAMENTO%20XI%20TRAIL%20DE%20LA%20FONT%20DE%20LA%20FIGUERA.pdf"
         }
       ],
       "url": "https://multiesport.es/event/xi-trail-gegants-i-cabuts-de-la-font-de-la-figuera-trail/",
-      "note": "Convocatòria incorporada automàticament des de la plataforma. Confirma les modalitats, els horaris i els dorsals a la font.",
-      "verifiedAt": "2026-11-23",
+      "note": "Trail de 20,5 km a les 08:30 i Sprintrail d’11,5 km a les 09:00, segons el reglament de 2027.",
+      "verifiedAt": "2026-12-21",
       "verification": "automatic",
       "automation": {
         "checkedAt": "2026-12-21T13:24:32.577Z",
@@ -3993,7 +4081,10 @@
             "location": null,
             "checkedAt": "2026-12-21T13:24:32.577Z"
           }
-        }
+        },
+        "lockedFields": [
+          "distances"
+        ]
       }
     },
     {
@@ -4049,7 +4140,17 @@
             "checkedAt": "2026-12-21T13:24:32.577Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "map",
+          "year": 2027,
+          "modality": "5 km",
+          "url": "https://carreras.fdmvalencia.es/wp-content/uploads/circuito_discapacitat_2027_04.jpg",
+          "sourceUrl": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/viii-volta-a-peu-per-la-discapacitat-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "auto-sportmaniacs-5d434dca7d0f",
@@ -4201,7 +4302,25 @@
             "checkedAt": "2026-12-21T13:24:32.577Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "pdf",
+          "year": 2026,
+          "modality": "15 km",
+          "url": "https://www.15kvalencia.es/wp-content/uploads/sites/70/2026/03/Recorrido_15KValencia_2026.pdf",
+          "sourceUrl": "https://www.15kvalencia.es/",
+          "source": "organització"
+        },
+        {
+          "kind": "pdf",
+          "year": 2026,
+          "modality": "7,5 km",
+          "url": "https://www.15kvalencia.es/wp-content/uploads/sites/70/2026/03/Recorrido_75KValencia_2026.pdf",
+          "sourceUrl": "https://www.15kvalencia.es/",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "auto-sportmaniacs-056766e4f719",
@@ -4290,7 +4409,17 @@
             "checkedAt": "2026-12-21T13:24:32.577Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "pdf",
+          "year": 2026,
+          "modality": "5 km i 10 km",
+          "url": "https://carreradeempresasvalencia.com/descargas/recorridos_2026.pdf",
+          "sourceUrl": "https://carreradeempresasvalencia.com/reglamento/",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "auto-fdm-494b0f1d49c9",
@@ -4345,7 +4474,17 @@
             "checkedAt": "2026-12-21T13:24:32.577Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "map",
+          "year": 2027,
+          "modality": "5 km",
+          "url": "https://carreras.fdmvalencia.es/wp-content/uploads/circuito_redolat_2027_05.jpg",
+          "sourceUrl": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xii-carrera-jose-antonio-redolat-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "auto-fdm-a3916bf9b35e",
@@ -4386,7 +4525,17 @@
             "checkedAt": "2026-12-21T13:24:32.577Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "map",
+          "year": 2027,
+          "modality": "5 km",
+          "url": "https://carreras.fdmvalencia.es/wp-content/uploads/circuito_marta_fernandez_de_castro_2027_06.jpg",
+          "sourceUrl": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/ix-carrera-marta-fernandez-de-castro-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "auto-sportmaniacs-790a907f15db",
@@ -4427,7 +4576,17 @@
             "checkedAt": "2026-12-21T13:24:32.577Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2027,
+          "modality": "9 km",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/iv-anfibios-trail-anna-2021-77090343",
+          "sourceUrl": "https://trifitness31.eu/wp-content/uploads/2026/12/IX-ANFIBIOS-TRAIL-ANNA.pdf",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "auto-cronorunner-490e79040205",
@@ -4475,10 +4634,10 @@
       "name": "XLIX Volta a Peu als Barris de Sant Marcel·lí i Sant Isidre contra la Violència de Gènere – Circuit de Carreres Caixa Popular Ciutat de València 2027",
       "date": "2027-09-19",
       "time": "09:00",
-      "town": "Sant Isidre",
+      "town": "València",
       "lat": 39.45319,
       "lon": -0.40392,
-      "location": "Sant Isidre; consulta el punt d’eixida en la convocatòria",
+      "location": "Avinguda Tres Creus (barris de Sant Marcel·lí i Sant Isidre), València",
       "distances": [
         5
       ],
@@ -4523,7 +4682,17 @@
             "checkedAt": "2026-12-21T13:24:32.577Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "map",
+          "year": 2027,
+          "modality": "5 km",
+          "url": "https://carreras.fdmvalencia.es/wp-content/uploads/circuito_marceli_isidre_violencia_2027_07.jpg",
+          "sourceUrl": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xlix-volta-a-peu-als-barris-de-sant-marcel%c2%b7li-i-sant-isidre-contra-la-violencia-de-genere-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "auto-vcr-acf720e36f0b",
@@ -4633,7 +4802,17 @@
             "checkedAt": "2026-12-21T13:24:32.577Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "map",
+          "year": 2027,
+          "modality": "5 km",
+          "url": "https://carreras.fdmvalencia.es/wp-content/uploads/circuito_fallesa_2027_08.jpg",
+          "sourceUrl": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xvii-volta-a-peu-de-les-falles-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "mitja-valencia-2027",
@@ -4695,7 +4874,17 @@
             "checkedAt": "2026-12-21T13:24:32.577Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "pdf",
+          "year": 2026,
+          "modality": "21,0975 km",
+          "url": "https://cdn1.valenciaciudaddelrunning.com/wp-content/uploads/2026/10/plano-recorrido-21k-2026.pdf",
+          "sourceUrl": "https://www.valenciaciudaddelrunning.com/medio/recorrido-medio-maraton/",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "auto-fdm-70a47c2b5c21",
@@ -4750,7 +4939,17 @@
             "checkedAt": "2026-12-21T13:24:32.577Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "pdf",
+          "year": 2026,
+          "modality": "42,195 km",
+          "url": "https://cdn1.valenciaciudaddelrunning.com/wp-content/uploads/2026/11/plano-recorrido-42k-2026.pdf",
+          "sourceUrl": "https://www.valenciaciudaddelrunning.com/maraton/recorrido-maraton/",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "auto-vcr-958a3b84260f",
