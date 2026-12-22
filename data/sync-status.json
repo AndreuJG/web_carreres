@@ -1,15 +1,37 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T13:24:32.577Z",
-  "today": "2026-12-21",
-  "status": "ok",
+  "checkedAt": "2026-12-22T09:27:24.903Z",
+  "today": "2026-12-22",
+  "status": "partial",
   "window": {
-    "after": "2026-12-21",
-    "through": "2027-12-21",
+    "after": "2026-12-22",
+    "through": "2027-12-22",
     "province": "46",
     "radiusKm": null
   },
-  "changes": [],
+  "changes": [
+    {
+      "kind": "added",
+      "id": "auto-multiesport-de30ca5534b2",
+      "name": "2027 – XXXIII VOLTA POPULAR A BOLBAITE",
+      "url": "https://multiesport.es/event/2027-xxxiii-volta-popular-a-bolbaite/",
+      "source": "multiesport"
+    },
+    {
+      "kind": "added",
+      "id": "auto-multiesport-dbe7832100b0",
+      "name": "2027 – IX CARRERA POPULAR A COFRENTES",
+      "url": "https://multiesport.es/event/2027-ix-carrera-popular-a-cofrentes/",
+      "source": "multiesport"
+    },
+    {
+      "kind": "added",
+      "id": "auto-multiesport-ab6048fd4f88",
+      "name": "2027 – XVIII VOLTA POPULAR A LA GRANJA DE LA COSTERA",
+      "url": "https://multiesport.es/event/2027-xviii-volta-popular-a-la-granja-de-la-costera/",
+      "source": "multiesport"
+    }
+  ],
   "pending": [
     {
       "name": "VIII Trail Kids 3 Pics Vilamarxant",
@@ -78,16 +100,6 @@
         {
           "label": "multiesport",
           "url": "https://multiesport.es/event/backyard-borjas-extreme-xativa-2027/"
-        }
-      ]
-    },
-    {
-      "name": "2027 XIX ALE-HOP PUJADA A LA PENYA DEL FRARE",
-      "reason": "Població sense coordenades inequívoces",
-      "sources": [
-        {
-          "label": "multiesport",
-          "url": "https://multiesport.es/event/2027-xix-pujada-a-la-penya-del-frare/"
         }
       ]
     },
@@ -322,12 +334,17 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-21T13:24:32.577Z",
-      "status": "ok",
-      "catalogEntries": 14,
-      "read": 27,
-      "eligible": 11,
-      "errors": [],
+      "checkedAt": "2026-12-22T09:27:24.903Z",
+      "status": "partial",
+      "catalogEntries": 13,
+      "read": 26,
+      "eligible": 10,
+      "errors": [
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xxv-volta-a-peu-pel-xuquer-riola",
+          "message": "HTTP 404 en inscripciones.cronorunner.com/api/public/editions/xxv-volta-a-peu-pel-xuquer-riola"
+        }
+      ],
       "decisions": [
         {
           "url": "https://inscripciones.cronorunner.com/evento/xli-10k-volta-a-peu-port-de-catarroja",
@@ -622,17 +639,6 @@
           "status": "eligible"
         },
         {
-          "url": "https://inscripciones.cronorunner.com/evento/xxv-volta-a-peu-pel-xuquer-riola",
-          "name": "XXV Volta a peu pel xúquer - Riola",
-          "date": "2027-07-24",
-          "town": "Riola",
-          "distances": [
-            8
-          ],
-          "time": "09:00",
-          "status": "eligible"
-        },
-        {
           "url": "https://inscripciones.cronorunner.com/evento/trailkids",
           "name": "VIII Trail Kids 3 Pics Vilamarxant",
           "date": "2027-01-23",
@@ -666,7 +672,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-21T13:24:32.577Z",
+      "checkedAt": "2026-12-22T09:27:24.903Z",
       "status": "ok",
       "catalogEntries": 28,
       "read": 24,
@@ -1032,7 +1038,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-21T13:24:32.577Z",
+      "checkedAt": "2026-12-22T09:27:24.903Z",
       "status": "ok",
       "catalogEntries": 18,
       "read": 17,
@@ -1287,11 +1293,11 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-21T13:24:32.577Z",
+      "checkedAt": "2026-12-22T09:27:24.903Z",
       "status": "ok",
-      "catalogEntries": 16,
-      "read": 20,
-      "eligible": 4,
+      "catalogEntries": 19,
+      "read": 23,
+      "eligible": 7,
       "errors": [],
       "decisions": [
         {
@@ -1432,6 +1438,39 @@
           "reason": "Distància de carrera sense confirmar"
         },
         {
+          "url": "https://multiesport.es/event/2027-xxxiii-volta-popular-a-bolbaite/",
+          "name": "2027 – XXXIII VOLTA POPULAR A BOLBAITE",
+          "date": "2027-07-10",
+          "town": "Bolbaite",
+          "distances": [
+            8.4
+          ],
+          "time": null,
+          "status": "eligible"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-ix-carrera-popular-a-cofrentes/",
+          "name": "2027 – IX CARRERA POPULAR A COFRENTES",
+          "date": "2027-08-21",
+          "town": "Cofrentes",
+          "distances": [
+            6.5
+          ],
+          "time": null,
+          "status": "eligible"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-xviii-volta-popular-a-la-granja-de-la-costera/",
+          "name": "2027 – XVIII VOLTA POPULAR A LA GRANJA DE LA COSTERA",
+          "date": "2027-09-18",
+          "town": "La Granja de la Costera",
+          "distances": [
+            7.5
+          ],
+          "time": null,
+          "status": "eligible"
+        },
+        {
           "url": "https://multiesport.es/event/2027-invernal-confrides-aitana/",
           "name": "2027 – INVERNAL CONFRIDES – AITANA",
           "date": "2027-02-14",
@@ -1448,14 +1487,13 @@
           "url": "https://multiesport.es/event/2027-xix-pujada-a-la-penya-del-frare/",
           "name": "2027 XIX ALE-HOP PUJADA A LA PENYA DEL FRARE",
           "date": "2027-02-27",
-          "town": "Muro d¨Alcoi",
+          "town": "Muro del Alcoy",
           "distances": [
-            13,
             26
           ],
-          "time": "08:30",
+          "time": "08:00",
           "status": "excluded",
-          "reason": "Població sense coordenades inequívoces"
+          "reason": "Fora de la província"
         },
         {
           "url": "https://multiesport.es/event/2027-cabeco-trail-de-aigues/",
@@ -1463,7 +1501,7 @@
           "date": "2027-03-07",
           "town": "Aigües de Bussot",
           "distances": [
-            10.22
+            22
           ],
           "time": "08:45",
           "status": "excluded",
@@ -1536,10 +1574,10 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-21T13:24:32.577Z",
+      "checkedAt": "2026-12-22T09:27:24.903Z",
       "status": "ok",
-      "catalogEntries": 24,
-      "read": 22,
+      "catalogEntries": 25,
+      "read": 23,
       "eligible": 3,
       "errors": [],
       "decisions": [
@@ -1679,6 +1717,16 @@
           "reason": "Modalitat exclosa o abonament de circuit"
         },
         {
+          "url": "https://crono4sports.com/evento/desafio-medieval-2027",
+          "name": "Desafio Medieval 2027",
+          "date": "2027-02-21",
+          "town": "Poplop-Peñiscola, Com. Valenciana",
+          "distances": [],
+          "time": "10:00",
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
           "url": "https://crono4sports.com/evento/talents-hybrid-games-26",
           "name": "Talents Hybrid Games",
           "date": "2027-03-13",
@@ -1785,7 +1833,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-21T13:24:32.577Z",
+      "checkedAt": "2026-12-22T09:27:24.903Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -1831,7 +1879,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-21T13:24:32.577Z",
+      "checkedAt": "2026-12-22T09:27:24.903Z",
       "status": "ok",
       "catalogEntries": 26,
       "read": 23,
@@ -1942,7 +1990,7 @@
           "url": "https://www.valenciaciudaddelrunning.com/evento/volta-a-peu-als-barris-de-sant-marcelli-i-sant-isidre/",
           "name": "Volta a Peu als Barris de Sant Marcel·lí i Sant Isidre contra la violencia de gènere",
           "date": "2027-09-19",
-          "town": "Sant Isidre",
+          "town": "València",
           "distances": [
             5
           ],
@@ -2107,7 +2155,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-21T13:24:32.577Z",
+      "checkedAt": "2026-12-22T09:27:24.903Z",
       "status": "ok",
       "catalogEntries": 22,
       "read": 22,
@@ -2293,7 +2341,7 @@
           "url": "https://www.fdmvalencia.es/eventos/xlix-volta-a-peu-als-barris-de-sant-marcelli-i-sant-isidre-contra-la-violencia-de-genere-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
           "name": "XLIX Volta a Peu als Barris de Sant Marcel·lí i Sant Isidre contra la Violència de Gènere – Circuit de Carreres Caixa Popular Ciutat de València 2027",
           "date": "2027-09-19",
-          "town": "Sant Isidre",
+          "town": "València",
           "distances": [
             5
           ],
@@ -2375,7 +2423,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-21T13:24:32.577Z",
+      "checkedAt": "2026-12-22T09:27:24.903Z",
       "status": "ok",
       "catalogEntries": 1,
       "read": 3,
@@ -2422,7 +2470,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-21T13:24:32.577Z",
+      "checkedAt": "2026-12-22T09:27:24.903Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -2458,7 +2506,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-21T13:24:32.577Z",
+      "checkedAt": "2026-12-22T09:27:24.903Z",
       "status": "ok",
       "catalogEntries": 6,
       "read": 9,
