@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-22T09:27:24.903Z",
+  "checkedAt": "2026-12-22T12:38:34.623Z",
   "today": "2026-12-22",
   "status": "partial",
   "window": {
@@ -9,29 +9,7 @@
     "province": "46",
     "radiusKm": null
   },
-  "changes": [
-    {
-      "kind": "added",
-      "id": "auto-multiesport-de30ca5534b2",
-      "name": "2027 – XXXIII VOLTA POPULAR A BOLBAITE",
-      "url": "https://multiesport.es/event/2027-xxxiii-volta-popular-a-bolbaite/",
-      "source": "multiesport"
-    },
-    {
-      "kind": "added",
-      "id": "auto-multiesport-dbe7832100b0",
-      "name": "2027 – IX CARRERA POPULAR A COFRENTES",
-      "url": "https://multiesport.es/event/2027-ix-carrera-popular-a-cofrentes/",
-      "source": "multiesport"
-    },
-    {
-      "kind": "added",
-      "id": "auto-multiesport-ab6048fd4f88",
-      "name": "2027 – XVIII VOLTA POPULAR A LA GRANJA DE LA COSTERA",
-      "url": "https://multiesport.es/event/2027-xviii-volta-popular-a-la-granja-de-la-costera/",
-      "source": "multiesport"
-    }
-  ],
+  "changes": [],
   "pending": [
     {
       "name": "VIII Trail Kids 3 Pics Vilamarxant",
@@ -334,7 +312,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-22T09:27:24.903Z",
+      "checkedAt": "2026-12-22T12:38:34.623Z",
       "status": "partial",
       "catalogEntries": 13,
       "read": 26,
@@ -672,7 +650,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-22T09:27:24.903Z",
+      "checkedAt": "2026-12-22T12:38:34.623Z",
       "status": "ok",
       "catalogEntries": 28,
       "read": 24,
@@ -1038,7 +1016,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-22T09:27:24.903Z",
+      "checkedAt": "2026-12-22T12:38:34.623Z",
       "status": "ok",
       "catalogEntries": 18,
       "read": 17,
@@ -1293,7 +1271,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-22T09:27:24.903Z",
+      "checkedAt": "2026-12-22T12:38:34.623Z",
       "status": "ok",
       "catalogEntries": 19,
       "read": 23,
@@ -1394,6 +1372,39 @@
           "status": "eligible"
         },
         {
+          "url": "https://multiesport.es/event/2027-xxxiii-volta-popular-a-bolbaite/",
+          "name": "2027 – XXXIII VOLTA POPULAR A BOLBAITE",
+          "date": "2027-07-10",
+          "town": "Bolbaite",
+          "distances": [
+            8.4
+          ],
+          "time": null,
+          "status": "eligible"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-ix-carrera-popular-a-cofrentes/",
+          "name": "2027 – IX CARRERA POPULAR A COFRENTES",
+          "date": "2027-08-21",
+          "town": "Cofrentes",
+          "distances": [
+            6.5
+          ],
+          "time": null,
+          "status": "eligible"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-xviii-volta-popular-a-la-granja-de-la-costera/",
+          "name": "2027 – XVIII VOLTA POPULAR A LA GRANJA DE LA COSTERA",
+          "date": "2027-09-18",
+          "town": "La Granja de la Costera",
+          "distances": [
+            7.5
+          ],
+          "time": null,
+          "status": "eligible"
+        },
+        {
           "url": "https://multiesport.es/event/2026-xx-san-silvestre-villenera-2026/",
           "name": "2026- XX SAN SILVESTRE VILLENERA",
           "date": "2026-12-26",
@@ -1436,39 +1447,6 @@
           "time": "08:00",
           "status": "excluded",
           "reason": "Distància de carrera sense confirmar"
-        },
-        {
-          "url": "https://multiesport.es/event/2027-xxxiii-volta-popular-a-bolbaite/",
-          "name": "2027 – XXXIII VOLTA POPULAR A BOLBAITE",
-          "date": "2027-07-10",
-          "town": "Bolbaite",
-          "distances": [
-            8.4
-          ],
-          "time": null,
-          "status": "eligible"
-        },
-        {
-          "url": "https://multiesport.es/event/2027-ix-carrera-popular-a-cofrentes/",
-          "name": "2027 – IX CARRERA POPULAR A COFRENTES",
-          "date": "2027-08-21",
-          "town": "Cofrentes",
-          "distances": [
-            6.5
-          ],
-          "time": null,
-          "status": "eligible"
-        },
-        {
-          "url": "https://multiesport.es/event/2027-xviii-volta-popular-a-la-granja-de-la-costera/",
-          "name": "2027 – XVIII VOLTA POPULAR A LA GRANJA DE LA COSTERA",
-          "date": "2027-09-18",
-          "town": "La Granja de la Costera",
-          "distances": [
-            7.5
-          ],
-          "time": null,
-          "status": "eligible"
         },
         {
           "url": "https://multiesport.es/event/2027-invernal-confrides-aitana/",
@@ -1574,7 +1552,7 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-22T09:27:24.903Z",
+      "checkedAt": "2026-12-22T12:38:34.623Z",
       "status": "ok",
       "catalogEntries": 25,
       "read": 23,
@@ -1833,7 +1811,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-22T09:27:24.903Z",
+      "checkedAt": "2026-12-22T12:38:34.623Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -1879,7 +1857,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-22T09:27:24.903Z",
+      "checkedAt": "2026-12-22T12:38:34.623Z",
       "status": "ok",
       "catalogEntries": 26,
       "read": 23,
@@ -2155,7 +2133,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-22T09:27:24.903Z",
+      "checkedAt": "2026-12-22T12:38:34.623Z",
       "status": "ok",
       "catalogEntries": 22,
       "read": 22,
@@ -2423,7 +2401,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-22T09:27:24.903Z",
+      "checkedAt": "2026-12-22T12:38:34.623Z",
       "status": "ok",
       "catalogEntries": 1,
       "read": 3,
@@ -2470,7 +2448,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-22T09:27:24.903Z",
+      "checkedAt": "2026-12-22T12:38:34.623Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -2506,7 +2484,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-22T09:27:24.903Z",
+      "checkedAt": "2026-12-22T12:38:34.623Z",
       "status": "ok",
       "catalogEntries": 6,
       "read": 9,
