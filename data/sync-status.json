@@ -1,15 +1,87 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-22T12:38:34.623Z",
-  "today": "2026-12-22",
+  "checkedAt": "2026-12-23T09:27:23.116Z",
+  "today": "2026-12-23",
   "status": "partial",
   "window": {
-    "after": "2026-12-22",
-    "through": "2027-12-22",
+    "after": "2026-12-23",
+    "through": "2027-12-23",
     "province": "46",
     "radiusKm": null
   },
-  "changes": [],
+  "changes": [
+    {
+      "kind": "updated",
+      "id": "auto-cronorunner-3e53628801d5",
+      "fields": [
+        "date"
+      ],
+      "source": "cronorunner"
+    },
+    {
+      "kind": "added",
+      "id": "auto-cronorunner-1d7a10318f31",
+      "name": "XXI Gran Fons Raimon Soria - Turís",
+      "url": "https://inscripciones.cronorunner.com/evento/xxi-gran-fons-raimon-soria-turis",
+      "source": "cronorunner"
+    },
+    {
+      "kind": "added",
+      "id": "auto-cronorunner-082268ba51f1",
+      "name": "XVI 10k Albal \"Por esa sonrisa\"",
+      "url": "https://inscripciones.cronorunner.com/evento/xvi-10k-albal-por-esa-sonrisa",
+      "source": "cronorunner"
+    },
+    {
+      "kind": "added",
+      "id": "auto-cronorunner-1085b037983a",
+      "name": "VIII 10k Ciutat de Picassent",
+      "url": "https://inscripciones.cronorunner.com/evento/viii-10k-ciutat-de-picassent",
+      "source": "cronorunner"
+    },
+    {
+      "kind": "added",
+      "id": "auto-cronorunner-8c15c84de9fa",
+      "name": "VII 10K \"Via Materal\" Ciutat de Sueca",
+      "url": "https://inscripciones.cronorunner.com/evento/vii-10k-via-materal-ciutat-de-sueca",
+      "source": "cronorunner"
+    },
+    {
+      "kind": "added",
+      "id": "auto-cronorunner-4b6a01e6694e",
+      "name": "III 10K Ciutat de Silla",
+      "url": "https://inscripciones.cronorunner.com/evento/iii-10k-ciutat-de-silla",
+      "source": "cronorunner"
+    },
+    {
+      "kind": "added",
+      "id": "auto-cronorunner-b5b516f4b969",
+      "name": "XXXVIII Volta a peu Almussafes",
+      "url": "https://inscripciones.cronorunner.com/evento/xxxviii-volta-a-peu-almussafes",
+      "source": "cronorunner"
+    },
+    {
+      "kind": "added",
+      "id": "auto-cronorunner-dde30a436252",
+      "name": "XIV Gran fons Alfafar",
+      "url": "https://inscripciones.cronorunner.com/evento/xiv-gran-fons-alfafar",
+      "source": "cronorunner"
+    },
+    {
+      "kind": "added",
+      "id": "auto-cronorunner-ff1f493e774a",
+      "name": "XLII 10K Volta a peu Port de Catarroja",
+      "url": "https://inscripciones.cronorunner.com/evento/xlii-10k-volta-a-peu-port-de-catarroja",
+      "source": "cronorunner"
+    },
+    {
+      "kind": "added",
+      "id": "auto-multiesport-02f8ceec2c35",
+      "name": "2027 – IV VOLTA A PEU A PINET",
+      "url": "https://multiesport.es/event/2027-iv-volta-a-peu-a-pinet/",
+      "source": "multiesport"
+    }
+  ],
   "pending": [
     {
       "name": "VIII Trail Kids 3 Pics Vilamarxant",
@@ -18,6 +90,16 @@
         {
           "label": "cronorunner",
           "url": "https://inscripciones.cronorunner.com/evento/trailkids"
+        }
+      ]
+    },
+    {
+      "name": "III Volta a Peu El Perelló",
+      "reason": "Població sense coordenades inequívoces",
+      "sources": [
+        {
+          "label": "cronorunner",
+          "url": "https://inscripciones.cronorunner.com/evento/iii-volta-a-peu-el-perello"
         }
       ]
     },
@@ -38,16 +120,6 @@
         {
           "label": "sportmaniacs",
           "url": "https://sportmaniacs.com/es/races/san-silvestre-chestena-2026"
-        }
-      ]
-    },
-    {
-      "name": "SANT SILVESTRE LA POBLA DE VALLBONA 2026",
-      "reason": "Població sense coordenades inequívoces",
-      "sources": [
-        {
-          "label": "sportmaniacs",
-          "url": "https://sportmaniacs.com/es/races/sant-silvestre-la-pobla-de-vallbona-2026"
         }
       ]
     },
@@ -312,17 +384,12 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-22T12:38:34.623Z",
-      "status": "partial",
-      "catalogEntries": 13,
-      "read": 26,
-      "eligible": 10,
-      "errors": [
-        {
-          "url": "https://inscripciones.cronorunner.com/evento/xxv-volta-a-peu-pel-xuquer-riola",
-          "message": "HTTP 404 en inscripciones.cronorunner.com/api/public/editions/xxv-volta-a-peu-pel-xuquer-riola"
-        }
-      ],
+      "checkedAt": "2026-12-23T09:27:23.116Z",
+      "status": "ok",
+      "catalogEntries": 74,
+      "read": 85,
+      "eligible": 19,
+      "errors": [],
       "decisions": [
         {
           "url": "https://inscripciones.cronorunner.com/evento/xli-10k-volta-a-peu-port-de-catarroja",
@@ -595,7 +662,7 @@
         {
           "url": "https://inscripciones.cronorunner.com/evento/ii-8k-sant-antoni-de-fortaleny",
           "name": "II 8K Sant Antoni de Fortaleny",
-          "date": "2027-01-24",
+          "date": "2027-01-31",
           "town": "Fortaleny",
           "distances": [
             8
@@ -617,6 +684,27 @@
           "status": "eligible"
         },
         {
+          "url": "https://inscripciones.cronorunner.com/evento/xxv-volta-a-peu-pel-xuquer-riola",
+          "name": "XXV Volta a peu pel xúquer - Riola",
+          "date": "2027-07-24",
+          "town": "Riola",
+          "distances": [
+            8
+          ],
+          "time": "09:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/mislata-san-silvestre-2026",
+          "name": "Mislata San Silvestre 2026",
+          "date": "2026-12-29",
+          "town": "Mislata",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
           "url": "https://inscripciones.cronorunner.com/evento/trailkids",
           "name": "VIII Trail Kids 3 Pics Vilamarxant",
           "date": "2027-01-23",
@@ -630,6 +718,21 @@
           "reason": "Població sense coordenades inequívoces"
         },
         {
+          "url": "https://inscripciones.cronorunner.com/evento/xxi-gran-fons-raimon-soria-turis",
+          "name": "XXI Gran Fons Raimon Soria - Turís",
+          "date": "2027-01-24",
+          "town": "Turís",
+          "distances": [
+            0.6,
+            1,
+            2,
+            8.6,
+            15.9
+          ],
+          "time": "09:30",
+          "status": "eligible"
+        },
+        {
           "url": "https://inscripciones.cronorunner.com/evento/gala-circuit-caixa-popular-l-horta-sud-2026",
           "name": "Gala circuit Caixa Popular l'Horta sud 2026",
           "date": "2027-02-05",
@@ -640,20 +743,601 @@
           "reason": "Modalitat exclosa o abonament de circuit"
         },
         {
+          "url": "https://inscripciones.cronorunner.com/evento/xxxviii-volta-a-peu-a-l-alcudia",
+          "name": "XXXVIII Volta a peu a l´Alcúdia",
+          "date": "2027-02-07",
+          "town": "L'Alcúdia",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xxi-mitja-marato-ciutat-de-torrent",
+          "name": "XXI Mitja Marató ciutat de Torrent",
+          "date": "2027-02-07",
+          "town": "Torrent",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xvi-10k-albal-por-esa-sonrisa",
+          "name": "XVI 10k Albal \"Por esa sonrisa\"",
+          "date": "2027-02-14",
+          "town": "Albal",
+          "distances": [
+            10
+          ],
+          "time": "09:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/volta-a-peu-a-l-enova-2027",
+          "name": "Volta a peu a l´Énova 2027",
+          "date": "2027-02-27",
+          "town": "L'Ènova",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xvii-carrera-popular-parque-natural-del-turia",
+          "name": "XVII Carrera Popular Parque Natural del Túria",
+          "date": "2027-02-28",
+          "town": "Pedralba",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/carrera-solidaria-1km1vida-valencia-2027",
+          "name": "Carrera Solidaria 1km1vida València 2027",
+          "date": "2027-03-07",
+          "town": "Albal",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xiii-10k-alcantera-del-xuquer",
+          "name": "XIII 10K Alcántera del xúquer",
+          "date": "2027-03-14",
+          "town": "Alcàntera de Xúquer",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
           "url": "https://inscripciones.cronorunner.com/evento/carrera-vertical-gran-hotel-bali-2027",
           "name": "Subida Vertical Gran Hotel Bali 2027",
           "status": "excluded",
           "reason": "Fora de la província"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xxvii-gran-fons-de-pucol",
+          "name": "XXVII Gran fons de Puçol",
+          "date": "2027-04-03",
+          "town": "Puçol",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xxv-volta-a-peu-gavarda",
+          "name": "XXV Volta a peu Gavarda",
+          "date": "2027-04-03",
+          "town": "Gavarda",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/viii-10k-ciutat-de-picassent",
+          "name": "VIII 10k Ciutat de Picassent",
+          "date": "2027-04-10",
+          "town": "Picassent",
+          "distances": [
+            1
+          ],
+          "time": "09:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xiii-aledua-trail-memorial-mj",
+          "name": "XIII Alèdua Trail memorial MJ",
+          "date": "2027-04-11",
+          "town": "Llombai",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xlv-volta-a-peu-xirivella",
+          "name": "XLV Volta a peu Xirivella",
+          "date": "2027-04-11",
+          "town": "Xirivella",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xxviii-volta-a-peu-alginet",
+          "name": "XXVIII Volta a peu Alginet",
+          "date": "2027-04-17",
+          "town": "Alginet",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/v-5k-pobla-de-farnals",
+          "name": "V 5k Pobla de Farnals",
+          "date": "2027-04-18",
+          "town": "Pobla de Farnals",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/10k-benimodo",
+          "name": "10K Benimodo",
+          "date": "2027-04-24",
+          "town": "Benimodo",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/vii-10k-via-materal-ciutat-de-sueca",
+          "name": "VII 10K \"Via Materal\" Ciutat de Sueca",
+          "date": "2027-04-24",
+          "town": "Sueca",
+          "distances": [
+            10
+          ],
+          "time": "09:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/ediciones-de-carrera-solidaria-ruta-091-valencia-2027",
+          "name": "Carrera Solidaria Ruta 091 Valencia 2027",
+          "date": "2027-04-24",
+          "town": "València",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/x-10k-manises",
+          "name": "X 10k Manises",
+          "date": "2027-05-02",
+          "town": "Manises",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xxxiv-volta-a-peu-ciutat-de-carlet",
+          "name": "XXXIV Volta a peu ciutat de Carlet",
+          "date": "2027-05-08",
+          "town": "Carlet",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/45-mitja-marato-alcasser",
+          "name": "45 Mitja Marató Alcàsser",
+          "date": "2027-05-08",
+          "town": "Alcàsser",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/iii-10k-ciutat-de-silla",
+          "name": "III 10K Ciutat de Silla",
+          "date": "2027-05-09",
+          "town": "Silla",
+          "distances": [
+            10
+          ],
+          "time": "09:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/vii-6k-solidaria-massalfassar",
+          "name": "VII 6k solidaria Massalfassar",
+          "date": "2027-05-16",
+          "town": "Massalfassar",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xxxi-volta-a-peu-alberic-la-carrera-de-la-mona",
+          "name": "XXXI Volta a peu Alberic (la carrera de la mona)",
+          "date": "2027-05-22",
+          "town": "Alberic",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xxxiv-volta-a-peu-benetusser",
+          "name": "XXXIV Volta a peu Benetússer",
+          "date": "2027-05-30",
+          "town": "Benetússer",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xxxviii-volta-a-peu-fibra-valencia-vila-d-alaquas",
+          "name": "XXXVIII Volta a peu Fibra Valencia vila d'Alaquàs",
+          "date": "2027-06-12",
+          "town": "Alaquàs",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xv-trail-chulilla",
+          "name": "XV Trail Chulilla",
+          "date": "2027-06-12",
+          "town": "Chulilla",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xiii-volta-a-peu-sant-joanet",
+          "name": "XIII Volta a Peu Sant Joanet",
+          "date": "2027-06-12",
+          "town": "Sant Joanet",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/iii-volta-a-peu-el-perello",
+          "name": "III Volta a Peu El Perelló",
+          "date": "2027-06-13",
+          "town": "El Perelló",
+          "distances": [
+            8
+          ],
+          "time": "09:00",
+          "status": "excluded",
+          "reason": "Població sense coordenades inequívoces"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xxxviii-volta-a-peu-almussafes",
+          "name": "XXXVIII Volta a peu Almussafes",
+          "date": "2027-06-19",
+          "town": "Almussafes",
+          "distances": [
+            8
+          ],
+          "time": "09:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xiii-5k-albalat-dels-sorells",
+          "name": "XIII 5K Albalat dels Sorells",
+          "date": "2027-07-03",
+          "town": "Albalat dels Sorells",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xxxv-volta-a-peu-albal",
+          "name": "XXXV Volta a peu Albal",
+          "date": "2027-07-10",
+          "town": "Albal",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xv-10k-sense-limits-aldaia",
+          "name": "XV 10K Sense límits Aldaia",
+          "date": "2027-07-17",
+          "town": "Aldaia",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/l-volta-a-peu-sollana",
+          "name": "L Volta a Peu Sollana",
+          "date": "2027-07-17",
+          "town": "Sollana",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xxiix-volta-a-peu-llauri",
+          "name": "XXIIX Volta a peu Llaurí",
+          "date": "2027-07-23",
+          "town": "Llaurí",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xii-10k-montserrat",
+          "name": "XII 10K Montserrat",
+          "date": "2027-07-25",
+          "town": "Monserrat",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/x-8k-albalat-de-la-ribera",
+          "name": "X 8K Albalat de la Ribera",
+          "date": "2027-08-06",
+          "town": "Albalat de la Ribera",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xxviii-volta-a-peu-a-favara",
+          "name": "XXVIII Volta a peu a Favara",
+          "date": "2027-08-07",
+          "town": "Favara",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xix-subida-a-los-molinos-de-alcublas",
+          "name": "XIX Subida a los molinos de Alcublas",
+          "date": "2027-08-13",
+          "town": "Alcublas",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xvii-volta-a-peu-albuixech",
+          "name": "XVII Volta a peu Albuixech",
+          "date": "2027-08-20",
+          "town": "Albuixech",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xxxv-volta-a-peu-nocturna-a-manuel",
+          "name": "XXXV Volta a peu Nocturna a Manuel",
+          "date": "2027-08-27",
+          "town": "Manuel",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xxx-volta-a-peu-la-canyada",
+          "name": "XXX Volta a peu la canyada",
+          "status": "excluded",
+          "reason": "Fora de la província"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xxxv-volta-a-peu-el-puig",
+          "name": "XXXV Volta a peu El Puig",
+          "date": "2027-09-11",
+          "town": "El Puig",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xxv-volta-a-peu-catadau",
+          "name": "XXV Volta a peu Catadau",
+          "date": "2027-09-11",
+          "town": "Catadau",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xxix-gran-fons-vila-de-paterna",
+          "name": "XXIX Gran Fons vila de paterna",
+          "date": "2027-09-12",
+          "town": "Paterna",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xiv-gran-fons-alfafar",
+          "name": "XIV Gran fons Alfafar",
+          "date": "2027-09-12",
+          "town": "Alfafar",
+          "distances": [
+            15
+          ],
+          "time": "09:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/vi-7k-museros",
+          "name": "VI 7K MUSEROS",
+          "date": "2027-09-18",
+          "town": "Museros",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xxviii-10k-ciutat-de-beniparell",
+          "name": "XXVIII 10K Ciutat de Beniparell",
+          "date": "2027-09-19",
+          "town": "Beniparrell",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xxxviii-volta-a-peu-sueca",
+          "name": "XXXVIII Volta a Peu Sueca",
+          "date": "2027-09-26",
+          "town": "Sueca",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/x-picatrail",
+          "name": "X Picatrail",
+          "date": "2027-09-26",
+          "town": "Picassent",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xlii-10k-volta-a-peu-port-de-catarroja",
+          "name": "XLII 10K Volta a peu Port de Catarroja",
+          "date": "2027-10-02",
+          "town": "Catarroja",
+          "distances": [
+            10
+          ],
+          "time": "09:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xlvii-volta-a-peu-carcaixent",
+          "name": "XLVII Volta a peu Carcaixent",
+          "date": "2027-10-02",
+          "town": "Carcaixent",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/ii-10k-ciutat-de-xirivella",
+          "name": "II 10k ciutat de Xirivella",
+          "date": "2027-10-17",
+          "town": "Xirivella",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xiii-10k-y-la-viii-caminata-de-la-miel",
+          "name": "XIII 10k y la VIII Caminata de la Miel",
+          "status": "excluded",
+          "reason": "Modalitat o abonament exclòs"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/iii-8k-burjassot",
+          "name": "III 8k Burjassot",
+          "date": "2027-11-07",
+          "town": "Burjassot",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/46-edicion-10k-y-5k-mislata",
+          "name": "46 Edición 10k y 5k Mislata",
+          "date": "2027-11-14",
+          "town": "Mislata",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/ix-gran-fons-i-carrera-trencant-barreres-per-la-salut-mental-de-sueca",
+          "name": "IX Gran Fons i Carrera Trencant Barreres Per La Salut Mental De SUECA",
+          "date": "2027-11-28",
+          "town": "Sueca",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/xii-10k-y-5k-dinosauris-moncada",
+          "name": "XII 10K y 5K Dinosauris Moncada",
+          "date": "2027-11-28",
+          "town": "Moncada",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
+          "url": "https://inscripciones.cronorunner.com/evento/vii-sant-silvestre-ciutat-de-xirivella",
+          "name": "VII Sant Silvestre Ciutat de Xirivella",
+          "date": "2027-12-19",
+          "town": "Xirivella",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
         }
       ]
     },
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-22T12:38:34.623Z",
+      "checkedAt": "2026-12-23T09:27:23.116Z",
       "status": "ok",
-      "catalogEntries": 28,
-      "read": 24,
+      "catalogEntries": 27,
+      "read": 23,
       "eligible": 14,
       "errors": [],
       "decisions": [
@@ -952,18 +1636,6 @@
           "reason": "Població sense coordenades inequívoces"
         },
         {
-          "url": "https://sportmaniacs.com/es/races/sant-silvestre-la-pobla-de-vallbona-2026",
-          "name": "SANT SILVESTRE LA POBLA DE VALLBONA 2026",
-          "date": "2026-12-23",
-          "town": "Pobla de Vallbona (la)",
-          "distances": [
-            3
-          ],
-          "time": "19:00",
-          "status": "excluded",
-          "reason": "Població sense coordenades inequívoces"
-        },
-        {
           "url": "https://sportmaniacs.com/es/races/x-trail-les-useres",
           "name": "X TRAIL LES USERES",
           "status": "excluded",
@@ -1016,7 +1688,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-22T12:38:34.623Z",
+      "checkedAt": "2026-12-23T09:27:23.116Z",
       "status": "ok",
       "catalogEntries": 18,
       "read": 17,
@@ -1271,12 +1943,25 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-22T12:38:34.623Z",
-      "status": "ok",
-      "catalogEntries": 19,
-      "read": 23,
-      "eligible": 7,
-      "errors": [],
+      "checkedAt": "2026-12-23T09:27:23.116Z",
+      "status": "partial",
+      "catalogEntries": 17,
+      "read": 21,
+      "eligible": 5,
+      "errors": [
+        {
+          "url": "https://multiesport.es/event/2027-xxxiii-volta-popular-a-bolbaite/",
+          "message": "HTTP 404 en multiesport.es/event/2027-xxxiii-volta-popular-a-bolbaite/"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-ix-carrera-popular-a-cofrentes/",
+          "message": "HTTP 404 en multiesport.es/event/2027-ix-carrera-popular-a-cofrentes/"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-xviii-volta-popular-a-la-granja-de-la-costera/",
+          "message": "HTTP 404 en multiesport.es/event/2027-xviii-volta-popular-a-la-granja-de-la-costera/"
+        }
+      ],
       "decisions": [
         {
           "url": "https://multiesport.es/event/2026-ii-5k-miguel-rubio/",
@@ -1372,39 +2057,6 @@
           "status": "eligible"
         },
         {
-          "url": "https://multiesport.es/event/2027-xxxiii-volta-popular-a-bolbaite/",
-          "name": "2027 – XXXIII VOLTA POPULAR A BOLBAITE",
-          "date": "2027-07-10",
-          "town": "Bolbaite",
-          "distances": [
-            8.4
-          ],
-          "time": null,
-          "status": "eligible"
-        },
-        {
-          "url": "https://multiesport.es/event/2027-ix-carrera-popular-a-cofrentes/",
-          "name": "2027 – IX CARRERA POPULAR A COFRENTES",
-          "date": "2027-08-21",
-          "town": "Cofrentes",
-          "distances": [
-            6.5
-          ],
-          "time": null,
-          "status": "eligible"
-        },
-        {
-          "url": "https://multiesport.es/event/2027-xviii-volta-popular-a-la-granja-de-la-costera/",
-          "name": "2027 – XVIII VOLTA POPULAR A LA GRANJA DE LA COSTERA",
-          "date": "2027-09-18",
-          "town": "La Granja de la Costera",
-          "distances": [
-            7.5
-          ],
-          "time": null,
-          "status": "eligible"
-        },
-        {
           "url": "https://multiesport.es/event/2026-xx-san-silvestre-villenera-2026/",
           "name": "2026- XX SAN SILVESTRE VILLENERA",
           "date": "2026-12-26",
@@ -1447,6 +2099,17 @@
           "time": "08:00",
           "status": "excluded",
           "reason": "Distància de carrera sense confirmar"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-iv-volta-a-peu-a-pinet/",
+          "name": "2027 – IV VOLTA A PEU A PINET",
+          "date": "2027-07-17",
+          "town": "Pinet",
+          "distances": [
+            7
+          ],
+          "time": "18:30",
+          "status": "eligible"
         },
         {
           "url": "https://multiesport.es/event/2027-invernal-confrides-aitana/",
@@ -1552,7 +2215,7 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-22T12:38:34.623Z",
+      "checkedAt": "2026-12-23T09:27:23.116Z",
       "status": "ok",
       "catalogEntries": 25,
       "read": 23,
@@ -1698,7 +2361,7 @@
           "url": "https://crono4sports.com/evento/desafio-medieval-2027",
           "name": "Desafio Medieval 2027",
           "date": "2027-02-21",
-          "town": "Poplop-Peñiscola, Com. Valenciana",
+          "town": "Polop-Peñiscola, Com. Valenciana",
           "distances": [],
           "time": "10:00",
           "status": "excluded",
@@ -1811,7 +2474,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-22T12:38:34.623Z",
+      "checkedAt": "2026-12-23T09:27:23.116Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -1857,7 +2520,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-22T12:38:34.623Z",
+      "checkedAt": "2026-12-23T09:27:23.116Z",
       "status": "ok",
       "catalogEntries": 26,
       "read": 23,
@@ -2133,7 +2796,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-22T12:38:34.623Z",
+      "checkedAt": "2026-12-23T09:27:23.116Z",
       "status": "ok",
       "catalogEntries": 22,
       "read": 22,
@@ -2401,7 +3064,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-22T12:38:34.623Z",
+      "checkedAt": "2026-12-23T09:27:23.116Z",
       "status": "ok",
       "catalogEntries": 1,
       "read": 3,
@@ -2448,7 +3111,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-22T12:38:34.623Z",
+      "checkedAt": "2026-12-23T09:27:23.116Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -2484,7 +3147,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-22T12:38:34.623Z",
+      "checkedAt": "2026-12-23T09:27:23.116Z",
       "status": "ok",
       "catalogEntries": 6,
       "read": 9,
