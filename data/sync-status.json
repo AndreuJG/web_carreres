@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-24T09:27:21.956Z",
+  "checkedAt": "2026-12-24T12:23:46.375Z",
   "today": "2026-12-24",
   "status": "partial",
   "window": {
@@ -9,113 +9,7 @@
     "province": "46",
     "radiusKm": null
   },
-  "changes": [
-    {
-      "kind": "added",
-      "id": "auto-multiesport-a3b24e78b8c0",
-      "name": "2027 – XII VOLTA A PEU ALFARRASÍ",
-      "url": "https://multiesport.es/event/2027-xii-volta-a-peu-alfarrasi/",
-      "source": "multiesport"
-    },
-    {
-      "kind": "added",
-      "id": "auto-multiesport-21419015a7f0",
-      "name": "2027 – XXVII VOLTA A PEU CIUTAT D´ALBAIDA",
-      "url": "https://multiesport.es/event/2027-xxvii-volta-a-peu-ciutat-dalbaida/",
-      "source": "multiesport"
-    },
-    {
-      "kind": "added",
-      "id": "auto-multiesport-1edfd22d52c5",
-      "name": "2027 – XIII VOLTA A PEU BÈLGIDA",
-      "url": "https://multiesport.es/event/2027-xiii-volta-a-peu-belgida/",
-      "source": "multiesport"
-    },
-    {
-      "kind": "added",
-      "id": "auto-multiesport-d62233acf2dc",
-      "name": "2027 – VIII VOLTA A PEU BENIGÀNIM",
-      "url": "https://multiesport.es/event/2026-vii-volta-a-peu-beniganim/",
-      "source": "multiesport"
-    },
-    {
-      "kind": "added",
-      "id": "auto-multiesport-855f017139e7",
-      "name": "2027 – XIII 10 K DE L´OLLERIA",
-      "url": "https://multiesport.es/event/2027-xiii-10-k-de-lolleria-2/",
-      "source": "multiesport"
-    },
-    {
-      "kind": "added",
-      "id": "auto-multiesport-a2efce2bcf11",
-      "name": "2027 – V PUJADA RÀFOL DE SALEM – CASA ELS GUARDES",
-      "url": "https://multiesport.es/event/2027-v-pujada-rafol-de-salem-casa-els-guardes/",
-      "source": "multiesport"
-    },
-    {
-      "kind": "added",
-      "id": "auto-multiesport-894fc3543760",
-      "name": "2027 – IV VOLTA A PEU DE BENICOLET",
-      "url": "https://multiesport.es/event/2027-iv-volta-a-peu-de-benicolet/",
-      "source": "multiesport"
-    },
-    {
-      "kind": "added",
-      "id": "auto-multiesport-54af1376f88c",
-      "name": "2027 – XVII VOLTA A PEU VILA D´AGULLENT",
-      "url": "https://multiesport.es/event/2027-xvii-volta-a-peu-vila-dagullent/",
-      "source": "multiesport"
-    },
-    {
-      "kind": "added",
-      "id": "auto-multiesport-9306126278ff",
-      "name": "2027 – XIII VOLTA A PEU AIELO DE MALFERIT – MEMORIAL ESTANIS CASTELLÓ",
-      "url": "https://multiesport.es/event/2027-xiii-volta-a-peu-aielo-de-malferit-memorial-estanis-castello/",
-      "source": "multiesport"
-    },
-    {
-      "kind": "added",
-      "id": "auto-multiesport-bfce97a90c2c",
-      "name": "2027 – XXVI VOLTA A PEU DE BOCAIRENT",
-      "url": "https://multiesport.es/event/2027-xxvi-volta-a-peu-de-bocairent/",
-      "source": "multiesport"
-    },
-    {
-      "kind": "added",
-      "id": "auto-multiesport-f9d6a2682644",
-      "name": "2027 – XXX VOLTA A PEU A CASTELLÓ DE RUGAT",
-      "url": "https://multiesport.es/event/2027-xxx-volta-a-peu-a-castello-de-rugat/",
-      "source": "multiesport"
-    },
-    {
-      "kind": "added",
-      "id": "auto-multiesport-49662b032418",
-      "name": "2027 – XXXIII VOLTA A PEU A QUATRETONDA MEMORIAL ANDRÉS BELLA SAN LEÓN",
-      "url": "https://multiesport.es/event/2027-xxxiii-volta-a-peu-a-quatretonda-memorial-andres-bella-san-leon/",
-      "source": "multiesport"
-    },
-    {
-      "kind": "added",
-      "id": "auto-multiesport-c3abd04a4c63",
-      "name": "2027 – 48º EDICIÓ CROSS DE SANT RAFAEL",
-      "url": "https://multiesport.es/event/2027-48o-edicio-de-festa-sant-rafel/",
-      "source": "multiesport"
-    },
-    {
-      "kind": "added",
-      "id": "auto-multiesport-8cea4343e5b3",
-      "name": "2027 – XXI VOLTA PEL BENICADELL",
-      "url": "https://multiesport.es/event/2027-xxi-volta-pel-benicadell/",
-      "source": "multiesport"
-    },
-    {
-      "kind": "added",
-      "id": "auto-multiesport-e0c8cf9283ef",
-      "name": "2027 – XI ESTRET TRAIL BELLÚS",
-      "url": "https://multiesport.es/event/2027-xi-estret-trail-bellus/",
-      "source": "multiesport"
-    }
-  ],
+  "changes": [],
   "pending": [
     {
       "name": "VIII Trail Kids 3 Pics Vilamarxant",
@@ -478,7 +372,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-24T09:27:21.956Z",
+      "checkedAt": "2026-12-24T12:23:46.375Z",
       "status": "ok",
       "catalogEntries": 75,
       "read": 86,
@@ -1439,7 +1333,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-24T09:27:21.956Z",
+      "checkedAt": "2026-12-24T12:23:46.375Z",
       "status": "ok",
       "catalogEntries": 27,
       "read": 23,
@@ -1793,7 +1687,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-24T09:27:21.956Z",
+      "checkedAt": "2026-12-24T12:23:46.375Z",
       "status": "ok",
       "catalogEntries": 18,
       "read": 17,
@@ -2048,7 +1942,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-24T09:27:21.956Z",
+      "checkedAt": "2026-12-24T12:23:46.375Z",
       "status": "partial",
       "catalogEntries": 39,
       "read": 43,
@@ -2162,6 +2056,116 @@
           "status": "eligible"
         },
         {
+          "url": "https://multiesport.es/event/2027-xii-volta-a-peu-alfarrasi/",
+          "name": "2027 – XII VOLTA A PEU ALFARRASÍ",
+          "date": "2027-03-13",
+          "town": "Alfarrasí",
+          "distances": [
+            8.4
+          ],
+          "time": "16:30",
+          "status": "eligible"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-xxvii-volta-a-peu-ciutat-dalbaida/",
+          "name": "2027 – XXVII VOLTA A PEU CIUTAT D´ALBAIDA",
+          "date": "2027-04-03",
+          "town": "Albaida",
+          "distances": [
+            7.5
+          ],
+          "time": "17:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-xiii-volta-a-peu-belgida/",
+          "name": "2027 – XIII VOLTA A PEU BÈLGIDA",
+          "date": "2027-04-17",
+          "town": "Bèlgida",
+          "distances": [
+            7
+          ],
+          "time": "18:30",
+          "status": "eligible"
+        },
+        {
+          "url": "https://multiesport.es/event/2026-vii-volta-a-peu-beniganim/",
+          "name": "2027 – VIII VOLTA A PEU BENIGÀNIM",
+          "date": "2027-04-24",
+          "town": "Benigànim",
+          "distances": [
+            7.5
+          ],
+          "time": "16:30",
+          "status": "eligible"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-xiii-10-k-de-lolleria-2/",
+          "name": "2027 – XIII 10 K DE L´OLLERIA",
+          "date": "2027-05-08",
+          "town": "L'Olleria",
+          "distances": [
+            10
+          ],
+          "time": "17:30",
+          "status": "eligible"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-v-pujada-rafol-de-salem-casa-els-guardes/",
+          "name": "2027 – V PUJADA RÀFOL DE SALEM – CASA ELS GUARDES",
+          "date": "2027-05-15",
+          "town": "Ráfol de Salem",
+          "distances": [
+            11.8
+          ],
+          "time": "18:30",
+          "status": "eligible"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-iv-volta-a-peu-de-benicolet/",
+          "name": "2027 – IV VOLTA A PEU DE BENICOLET",
+          "date": "2027-05-29",
+          "town": "Benicolet",
+          "distances": [
+            7.5
+          ],
+          "time": "18:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-xvii-volta-a-peu-vila-dagullent/",
+          "name": "2027 – XVII VOLTA A PEU VILA D´AGULLENT",
+          "date": "2027-06-12",
+          "town": "Agullent",
+          "distances": [
+            7
+          ],
+          "time": "19:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-xiii-volta-a-peu-aielo-de-malferit-memorial-estanis-castello/",
+          "name": "2027 – XIII VOLTA A PEU AIELO DE MALFERIT – MEMORIAL ESTANIS CASTELLÓ",
+          "date": "2027-06-19",
+          "town": "Aielo de Malferit",
+          "distances": [
+            8.2
+          ],
+          "time": "19:30",
+          "status": "eligible"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-xxvi-volta-a-peu-de-bocairent/",
+          "name": "2027 – XXVI VOLTA A PEU DE BOCAIRENT",
+          "date": "2027-07-03",
+          "town": "Bocairent",
+          "distances": [
+            7.2
+          ],
+          "time": "18:30",
+          "status": "eligible"
+        },
+        {
           "url": "https://multiesport.es/event/2027-iv-volta-a-peu-a-pinet/",
           "name": "2027 – IV VOLTA A PEU A PINET",
           "date": "2027-07-17",
@@ -2170,6 +2174,61 @@
             7
           ],
           "time": "18:30",
+          "status": "eligible"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-xxx-volta-a-peu-a-castello-de-rugat/",
+          "name": "2027 – XXX VOLTA A PEU A CASTELLÓ DE RUGAT",
+          "date": "2027-08-06",
+          "town": "Castelló de Rugat",
+          "distances": [
+            7.7
+          ],
+          "time": "19:30",
+          "status": "eligible"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-xxxiii-volta-a-peu-a-quatretonda-memorial-andres-bella-san-leon/",
+          "name": "2027 – XXXIII VOLTA A PEU A QUATRETONDA MEMORIAL ANDRÉS BELLA SAN LEÓN",
+          "date": "2027-08-22",
+          "town": "Quatretonda",
+          "distances": [
+            7.4
+          ],
+          "time": "09:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-48o-edicio-de-festa-sant-rafel/",
+          "name": "2027 – 48º EDICIÓ CROSS DE SANT RAFAEL",
+          "date": "2027-09-25",
+          "town": "Ontinyent",
+          "distances": [
+            7.5
+          ],
+          "time": "16:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-xi-estret-trail-bellus/",
+          "name": "2027 – XI ESTRET TRAIL BELLÚS",
+          "date": "2027-10-03",
+          "town": "Bellús",
+          "distances": [
+            12.3
+          ],
+          "time": "09:30",
+          "status": "eligible"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-xxi-volta-pel-benicadell/",
+          "name": "2027 – XXI VOLTA PEL BENICADELL",
+          "date": "2027-10-17",
+          "town": "Salem",
+          "distances": [
+            15.3
+          ],
+          "time": "09:30",
           "status": "eligible"
         },
         {
@@ -2217,28 +2276,6 @@
           "reason": "Població sense coordenades inequívoces"
         },
         {
-          "url": "https://multiesport.es/event/2027-xii-volta-a-peu-alfarrasi/",
-          "name": "2027 – XII VOLTA A PEU ALFARRASÍ",
-          "date": "2027-03-13",
-          "town": "Alfarrasí",
-          "distances": [
-            8.4
-          ],
-          "time": "16:30",
-          "status": "eligible"
-        },
-        {
-          "url": "https://multiesport.es/event/2027-xxvii-volta-a-peu-ciutat-dalbaida/",
-          "name": "2027 – XXVII VOLTA A PEU CIUTAT D´ALBAIDA",
-          "date": "2027-04-03",
-          "town": "Albaida",
-          "distances": [
-            7.5
-          ],
-          "time": "17:00",
-          "status": "eligible"
-        },
-        {
           "url": "https://multiesport.es/event/2027-v-edicio-corre-en-familia-beniarres/",
           "name": "2027 V EDICIÓ CORRE EN FAMÍLIA BENIARRÉS",
           "date": "2027-04-10",
@@ -2251,28 +2288,6 @@
           "reason": "Fora de la província"
         },
         {
-          "url": "https://multiesport.es/event/2027-xiii-volta-a-peu-belgida/",
-          "name": "2027 – XIII VOLTA A PEU BÈLGIDA",
-          "date": "2027-04-17",
-          "town": "Bèlgida",
-          "distances": [
-            7
-          ],
-          "time": "18:30",
-          "status": "eligible"
-        },
-        {
-          "url": "https://multiesport.es/event/2026-vii-volta-a-peu-beniganim/",
-          "name": "2027 – VIII VOLTA A PEU BENIGÀNIM",
-          "date": "2027-04-24",
-          "town": "Benigànim",
-          "distances": [
-            7.5
-          ],
-          "time": "16:30",
-          "status": "eligible"
-        },
-        {
           "url": "https://multiesport.es/event/backyard-borjas-extreme-xativa-2027/",
           "name": "BACKYARD BORJA´S EXTREME XATIVA 2027",
           "date": "2027-05-01",
@@ -2281,28 +2296,6 @@
           "time": "08:00",
           "status": "excluded",
           "reason": "Distància de carrera sense confirmar"
-        },
-        {
-          "url": "https://multiesport.es/event/2027-xiii-10-k-de-lolleria-2/",
-          "name": "2027 – XIII 10 K DE L´OLLERIA",
-          "date": "2027-05-08",
-          "town": "L'Olleria",
-          "distances": [
-            10
-          ],
-          "time": "17:30",
-          "status": "eligible"
-        },
-        {
-          "url": "https://multiesport.es/event/2027-v-pujada-rafol-de-salem-casa-els-guardes/",
-          "name": "2027 – V PUJADA RÀFOL DE SALEM – CASA ELS GUARDES",
-          "date": "2027-05-15",
-          "town": "Ráfol de Salem",
-          "distances": [
-            11.8
-          ],
-          "time": "18:30",
-          "status": "eligible"
         },
         {
           "url": "https://multiesport.es/event/2027-xxii-pujada-a-la-font-freda-datzeneta/",
@@ -2317,17 +2310,6 @@
           "reason": "Població sense coordenades inequívoces"
         },
         {
-          "url": "https://multiesport.es/event/2027-iv-volta-a-peu-de-benicolet/",
-          "name": "2027 – IV VOLTA A PEU DE BENICOLET",
-          "date": "2027-05-29",
-          "town": "Benicolet",
-          "distances": [
-            7.5
-          ],
-          "time": "18:00",
-          "status": "eligible"
-        },
-        {
           "url": "https://multiesport.es/event/2027-v-volta-a-peu-als-poblets-del-riu-desde/",
           "name": "2027 – V VOLTA A PEU ALS POBLETS DEL RIU (DESDE )",
           "date": "2027-06-06",
@@ -2338,61 +2320,6 @@
           "time": "09:30",
           "status": "excluded",
           "reason": "Població sense coordenades inequívoces"
-        },
-        {
-          "url": "https://multiesport.es/event/2027-xvii-volta-a-peu-vila-dagullent/",
-          "name": "2027 – XVII VOLTA A PEU VILA D´AGULLENT",
-          "date": "2027-06-12",
-          "town": "Agullent",
-          "distances": [
-            7
-          ],
-          "time": "19:00",
-          "status": "eligible"
-        },
-        {
-          "url": "https://multiesport.es/event/2027-xiii-volta-a-peu-aielo-de-malferit-memorial-estanis-castello/",
-          "name": "2027 – XIII VOLTA A PEU AIELO DE MALFERIT – MEMORIAL ESTANIS CASTELLÓ",
-          "date": "2027-06-19",
-          "town": "Aielo de Malferit",
-          "distances": [
-            8.2
-          ],
-          "time": "19:30",
-          "status": "eligible"
-        },
-        {
-          "url": "https://multiesport.es/event/2027-xxvi-volta-a-peu-de-bocairent/",
-          "name": "2027 – XXVI VOLTA A PEU DE BOCAIRENT",
-          "date": "2027-07-03",
-          "town": "Bocairent",
-          "distances": [
-            7.2
-          ],
-          "time": "18:30",
-          "status": "eligible"
-        },
-        {
-          "url": "https://multiesport.es/event/2027-xxx-volta-a-peu-a-castello-de-rugat/",
-          "name": "2027 – XXX VOLTA A PEU A CASTELLÓ DE RUGAT",
-          "date": "2027-08-06",
-          "town": "Castelló de Rugat",
-          "distances": [
-            7.7
-          ],
-          "time": "19:30",
-          "status": "eligible"
-        },
-        {
-          "url": "https://multiesport.es/event/2027-xxxiii-volta-a-peu-a-quatretonda-memorial-andres-bella-san-leon/",
-          "name": "2027 – XXXIII VOLTA A PEU A QUATRETONDA MEMORIAL ANDRÉS BELLA SAN LEÓN",
-          "date": "2027-08-22",
-          "town": "Quatretonda",
-          "distances": [
-            7.4
-          ],
-          "time": "09:00",
-          "status": "eligible"
         },
         {
           "url": "https://multiesport.es/event/2027-xxii-volta-peu-a-la-pobla-del-duc/",
@@ -2417,28 +2344,6 @@
           "time": "18:30",
           "status": "excluded",
           "reason": "Població sense coordenades inequívoces"
-        },
-        {
-          "url": "https://multiesport.es/event/2027-48o-edicio-de-festa-sant-rafel/",
-          "name": "2027 – 48º EDICIÓ CROSS DE SANT RAFAEL",
-          "date": "2027-09-25",
-          "town": "Ontinyent",
-          "distances": [
-            7.5
-          ],
-          "time": "16:00",
-          "status": "eligible"
-        },
-        {
-          "url": "https://multiesport.es/event/2027-xxi-volta-pel-benicadell/",
-          "name": "2027 – XXI VOLTA PEL BENICADELL",
-          "date": "2027-10-17",
-          "town": "Salem",
-          "distances": [
-            15.3
-          ],
-          "time": "09:30",
-          "status": "eligible"
         },
         {
           "url": "https://multiesport.es/event/2027-invernal-confrides-aitana/",
@@ -2514,17 +2419,6 @@
           "reason": "Fora de la província"
         },
         {
-          "url": "https://multiesport.es/event/2027-xi-estret-trail-bellus/",
-          "name": "2027 – XI ESTRET TRAIL BELLÚS",
-          "date": "2027-10-03",
-          "town": "Bellús",
-          "distances": [
-            12.3
-          ],
-          "time": "09:30",
-          "status": "eligible"
-        },
-        {
           "url": "https://multiesport.es/event/2027-x-trail-puerta-del-infierno/",
           "name": "2027 – X TRAIL PUERTA DEL INFIERNO",
           "date": "2027-10-10",
@@ -2567,7 +2461,7 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-24T09:27:21.956Z",
+      "checkedAt": "2026-12-24T12:23:46.375Z",
       "status": "ok",
       "catalogEntries": 26,
       "read": 24,
@@ -2836,7 +2730,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-24T09:27:21.956Z",
+      "checkedAt": "2026-12-24T12:23:46.375Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -2882,7 +2776,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-24T09:27:21.956Z",
+      "checkedAt": "2026-12-24T12:23:46.375Z",
       "status": "ok",
       "catalogEntries": 26,
       "read": 23,
@@ -3158,7 +3052,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-24T09:27:21.956Z",
+      "checkedAt": "2026-12-24T12:23:46.375Z",
       "status": "ok",
       "catalogEntries": 22,
       "read": 22,
@@ -3426,7 +3320,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-24T09:27:21.956Z",
+      "checkedAt": "2026-12-24T12:23:46.375Z",
       "status": "ok",
       "catalogEntries": 1,
       "read": 3,
@@ -3473,7 +3367,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-24T09:27:21.956Z",
+      "checkedAt": "2026-12-24T12:23:46.375Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -3509,7 +3403,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-24T09:27:21.956Z",
+      "checkedAt": "2026-12-24T12:23:46.375Z",
       "status": "ok",
       "catalogEntries": 6,
       "read": 9,
