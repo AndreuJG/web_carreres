@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "origin": {
     "name": "Catarroja",
     "lat": 39.402,
@@ -2016,7 +2016,7 @@
       "verifiedAt": "2026-11-23",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "multiesport https://multiesport.es/event/2026-iv-sant-silvestre-canals": {
             "date": "2026-12-26",
@@ -2025,7 +2025,7 @@
               3.3
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -2092,7 +2092,7 @@
       "note": "Carrera de 10 km a les 09:00. La marxa de 3 km ix a les 10:00.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "sportmaniacs https://sportmaniacs.com/es/races/runcancer-alcasser-2026": {
             "date": "2026-12-27",
@@ -2101,7 +2101,7 @@
               10
             ],
             "location": "Alcàsser",
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           },
           "runcancer https://runcancer.com/events/alcasser-2026": {
             "date": "2026-12-27",
@@ -2110,7 +2110,7 @@
               10
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -2146,7 +2146,7 @@
       "note": "Carreres d’11 i 21 km a les 09:00 segons el reglament de 2026. El track oficial és el mateix per a les dues: el 21K fa dues voltes. S’exclou la caminada d’11 km de les 09:02.",
       "verifiedAt": "2026-12-20",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "sportmaniacs https://sportmaniacs.com/es/races/v-san-silvestre-trail-barx": {
             "date": "2026-12-27",
@@ -2156,7 +2156,7 @@
               20
             ],
             "location": "Barx; consulta el punt d’eixida en la convocatòria",
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         },
         "lockedFields": [
@@ -2201,7 +2201,7 @@
       "verifiedAt": "2026-12-09",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "cronorunner https://inscripciones.cronorunner.com/evento/ii-sant-silvestre-bressol-de-la-taronja-carcaixent": {
             "date": "2026-12-27",
@@ -2210,7 +2210,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       },
@@ -2243,7 +2243,7 @@
       "verifiedAt": "2026-12-02",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "cronorunner https://inscripciones.cronorunner.com/evento/x-sant-silvestre-de-montserrat-2026": {
             "date": "2026-12-27",
@@ -2252,7 +2252,7 @@
               4.5
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       },
@@ -2298,7 +2298,7 @@
       "verifiedAt": "2026-12-20",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "toprun https://toprun.es/eventos/san-silvestre-moncada-2026": {
             "date": "2026-12-27",
@@ -2307,7 +2307,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         },
         "lockedFields": [
@@ -2342,7 +2342,7 @@
       "verifiedAt": "2026-11-13",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "sportmaniacs https://sportmaniacs.com/es/races/ix-san-silvestre-solidaria-de-albuixech": {
             "date": "2026-12-28",
@@ -2351,7 +2351,7 @@
               5
             ],
             "location": "Albuixech",
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -2383,7 +2383,7 @@
       "verifiedAt": "2026-12-02",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "cronorunner https://inscripciones.cronorunner.com/evento/x-sant-silvestre-ciutat-de-carlet": {
             "date": "2026-12-28",
@@ -2392,7 +2392,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -2428,7 +2428,7 @@
       "verifiedAt": "2026-12-21",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "toprun https://toprun.es/eventos/san-silvestre-rocafort-2026": {
             "date": "2026-12-28",
@@ -2437,7 +2437,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         },
         "lockedFields": [
@@ -2482,7 +2482,7 @@
       "verifiedAt": "2026-11-11",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "cronorunner https://inscripciones.cronorunner.com/evento/xvii-san-silvetre-solidaria-ciutat-de-torrent": {
             "date": "2026-12-29",
@@ -2491,7 +2491,7 @@
               3.08
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       },
@@ -2533,7 +2533,7 @@
       "verifiedAt": "2026-12-14",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "mychip https://mychip.es/e/xvii-sant-silvestre-algemesi-2026": {
             "date": "2026-12-30",
@@ -2542,7 +2542,7 @@
               4
             ],
             "location": "Carrer del Mestre Giner",
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -2612,7 +2612,7 @@
       "verifiedAt": "2026-11-13",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "runatica https://runatica.com/event/40-san-silvestre-albalat-de-la-ribera-2026": {
             "date": "2026-12-31",
@@ -2623,7 +2623,7 @@
               6
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -2655,7 +2655,7 @@
       "verifiedAt": "2026-11-26",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "cronorunner https://inscripciones.cronorunner.com/evento/14-sant-silvestre-solidaria-alginet": {
             "date": "2026-12-31",
@@ -2664,7 +2664,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -2696,7 +2696,7 @@
       "note": "Modalitats de 7 i 15 km a les 10:00. Xeraco es troba dins dels 50 km en línia recta des de Catarroja.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "crono4sports https://crono4sports.com/evento/xxvi-volta-a-peu-xeraco-gran-fons-manolo-pardo": {
             "date": "2027-01-06",
@@ -2706,7 +2706,7 @@
               15
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       },
@@ -2758,7 +2758,7 @@
       "verifiedAt": "2026-12-20",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "sportmaniacs https://sportmaniacs.com/es/races/iv-trail-la-foguera-canals": {
             "date": "2027-01-10",
@@ -2769,7 +2769,7 @@
               44
             ],
             "location": "Canals; consulta el punt d’eixida en la convocatòria",
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         },
         "lockedFields": [
@@ -2848,7 +2848,7 @@
       "note": "Horaris diferents: 5K a les 08:15 i 10K a les 09:30. El calendari descarregat inclou els dos horaris en la descripció.",
       "verifiedAt": "2026-12-20",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "sportmaniacs https://sportmaniacs.com/es/races/10k-valencia-ibercaja-by-kiprun-2027": {
             "date": "2027-01-10",
@@ -2858,7 +2858,7 @@
               10
             ],
             "location": "Valencia",
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           },
           "vcr https://valenciaciudaddelrunning.com/evento/10k-valencia": {
             "date": "2027-01-10",
@@ -2867,7 +2867,7 @@
               10
             ],
             "location": "Passeig de l&#039;Albereda",
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           },
           "vcr https://valenciaciudaddelrunning.com/evento/5k-vamos": {
             "date": "2027-01-10",
@@ -2876,7 +2876,7 @@
               5
             ],
             "location": "Passeig de l&#039;Albereda",
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           },
           "fdm https://fdmvalencia.es/eventos/10k-valencia-ibercaja-by-kiprun-2027-5k-valencia-ibercaja-2027": {
             "date": "2027-01-10",
@@ -2886,7 +2886,7 @@
               10
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         },
         "lockedFields": [
@@ -2948,7 +2948,7 @@
       "verifiedAt": "2026-11-23",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "sportmaniacs https://sportmaniacs.com/es/races/vix-volta-a-peu-castell-2027": {
             "date": "2027-01-10",
@@ -2958,7 +2958,7 @@
               10.6
             ],
             "location": "Sagunto/Sagunt",
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -2990,7 +2990,7 @@
       "verifiedAt": "2026-11-13",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "cronorunner https://inscripciones.cronorunner.com/evento/sant-roquense-2027": {
             "date": "2027-01-16",
@@ -2999,7 +2999,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       },
@@ -3041,7 +3041,7 @@
       "verifiedAt": "2026-11-17",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "cronorunner https://inscripciones.cronorunner.com/evento/vii-carrera-solidaria-falla-el-rabal": {
             "date": "2027-01-17",
@@ -3050,7 +3050,7 @@
               5.8
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -3091,7 +3091,7 @@
       "verifiedAt": "2026-12-09",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "vcr https://valenciaciudaddelrunning.com/evento/carrera-popular-galapagos-3f": {
             "date": "2027-01-17",
@@ -3100,7 +3100,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           },
           "fdm https://fdmvalencia.es/eventos/xxviii-carrera-popular-galapagos-3f-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027": {
             "date": "2027-01-17",
@@ -3109,7 +3109,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       },
@@ -3151,7 +3151,7 @@
       "note": "Rodeno Sky de 25 km a les 09:00 i Arrels d’11 km a les 09:30.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "sportmaniacs https://sportmaniacs.com/es/races/vii-picaio-cim-trail-2027": {
             "date": "2027-01-17",
@@ -3161,7 +3161,7 @@
               25
             ],
             "location": "Puçol",
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       },
@@ -3205,7 +3205,7 @@
       "verifiedAt": "2026-11-13",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "cronorunner https://inscripciones.cronorunner.com/evento/xxii-trail-3-pics-les-rodanes": {
             "date": "2027-01-24",
@@ -3216,7 +3216,7 @@
               28
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       },
@@ -3263,7 +3263,7 @@
       "verifiedAt": "2026-12-20",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "sportmaniacs https://sportmaniacs.com/es/races/sumatrail": {
             "date": "2027-01-24",
@@ -3273,7 +3273,7 @@
               19
             ],
             "location": "Sumacàrcer",
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         },
         "lockedFields": [
@@ -3330,7 +3330,7 @@
       "verifiedAt": "2026-12-23",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "cronorunner https://inscripciones.cronorunner.com/evento/xxi-gran-fons-raimon-soria-turis": {
             "date": "2027-01-24",
@@ -3343,7 +3343,7 @@
               15.9
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -3384,7 +3384,7 @@
       "verifiedAt": "2026-12-09",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "vcr https://valenciaciudaddelrunning.com/evento/carrera-never-stop-running-nunca-te-rindas": {
             "date": "2027-01-31",
@@ -3393,7 +3393,7 @@
               5
             ],
             "location": "Avenida de Francia, 60",
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           },
           "fdm https://fdmvalencia.es/eventos/xii-carrera-never-stop-running-nunca-te-rindas-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027": {
             "date": "2027-01-31",
@@ -3402,7 +3402,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       },
@@ -3445,7 +3445,7 @@
       "verifiedAt": "2026-11-27",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "sportmaniacs https://sportmaniacs.com/es/races/adt-trail-albalat-dels-tarongers-2027": {
             "date": "2027-01-31",
@@ -3455,7 +3455,7 @@
               21
             ],
             "location": "Albalat dels Tarongers",
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -3486,7 +3486,7 @@
       "note": "XXVIII edició. La plataforma publica data, modalitat 21K i eixida a les 09:30.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "runatica https://runatica.com/event/xxviii-mitja-marato-ciutat-alzira-2027": {
             "date": "2027-01-31",
@@ -3495,7 +3495,7 @@
               21
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -3527,7 +3527,7 @@
       "verifiedAt": "2026-12-16",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "cronorunner https://inscripciones.cronorunner.com/evento/ii-8k-sant-antoni-de-fortaleny": {
             "date": "2027-01-31",
@@ -3536,7 +3536,7 @@
               8
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       },
@@ -3572,7 +3572,7 @@
       "note": "Recorregut urbà de 10 km amb eixida i arribada a l’Albereda Jaume I. A les 10:00 ixen els bombers amb vestit d’intervenció i a les 10:05 la resta de corredors, segons el reglament de 2027.",
       "verifiedAt": "2026-12-20",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "multiesport https://multiesport.es/event/2027-ii-10k-bombers-xativa": {
             "date": "2027-01-31",
@@ -3581,7 +3581,7 @@
               10
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         },
         "lockedFields": [
@@ -3628,7 +3628,7 @@
       "verifiedAt": "2026-11-24",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "sportmaniacs https://sportmaniacs.com/es/races/santa-ana-trail-llosa-de-ranes-2027": {
             "date": "2027-02-07",
@@ -3639,7 +3639,7 @@
               40
             ],
             "location": "Llosa de Ranes (la)",
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       },
@@ -3697,7 +3697,7 @@
       "verifiedAt": "2026-11-23",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "multiesport https://multiesport.es/event/trail-benissoda-2027": {
             "date": "2027-02-07",
@@ -3706,7 +3706,7 @@
               13.5
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -3743,7 +3743,7 @@
       "note": "Trail de 21 km a les 09:00, Sprinttrail de 15 km a les 09:15 i iniciació de 10,5 km a les 09:30. S’exclou la marxa de 10,5 km. Consulta l’accés a la base i el reglament de l’edició.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "cronorunner https://inscripciones.cronorunner.com/evento/carrera-lusitania": {
             "date": "2027-02-07",
@@ -3754,7 +3754,7 @@
               21
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -3786,7 +3786,7 @@
       "verifiedAt": "2026-12-23",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "cronorunner https://inscripciones.cronorunner.com/evento/xvi-10k-albal-por-esa-sonrisa": {
             "date": "2027-02-14",
@@ -3795,7 +3795,7 @@
               10
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -3832,7 +3832,7 @@
       "verifiedAt": "2026-12-09",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "vcr https://valenciaciudaddelrunning.com/evento/volta-runners-ciutat-de-valencia": {
             "date": "2027-02-14",
@@ -3841,7 +3841,7 @@
               5
             ],
             "location": "Avinguda d&#039;Aragó 15",
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           },
           "fdm https://fdmvalencia.es/eventos/viii-volta-a-peu-runners-ciutat-de-valencia-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027": {
             "date": "2027-02-14",
@@ -3850,7 +3850,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       },
@@ -3901,7 +3901,7 @@
       "note": "Carrera de categoria femenina amb 10 km homologats. L’edició de 2027 es trasllada al mes de febrer.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "sportmaniacs https://sportmaniacs.com/es/races/carrera-10kfem-2027---dia-de-la-mujeriexcldeportista": {
             "date": "2027-02-21",
@@ -3910,7 +3910,7 @@
               10
             ],
             "location": "Valencia",
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           },
           "vcr https://valenciaciudaddelrunning.com/evento/carrera-10kfem": {
             "date": "2027-02-21",
@@ -3919,7 +3919,7 @@
               10
             ],
             "location": "Passeig de l&#039;Albereda",
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           },
           "fdm https://fdmvalencia.es/eventos/carrera-10kfem-2027": {
             "date": "2027-02-21",
@@ -3928,7 +3928,7 @@
               10
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -3964,7 +3964,7 @@
       "note": "Modalitats de 21 i 42 km, amb eixida publicada a les 07:00. Confirma els detalls de cada recorregut en el reglament.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "toprun https://toprun.es/eventos/marato-de-la-calderona-2027": {
             "date": "2027-02-28",
@@ -3974,7 +3974,7 @@
               42
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -4007,7 +4007,7 @@
       "verifiedAt": "2026-11-23",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "runatica https://runatica.com/event/i-4-cimas-trail-utiel-2027": {
             "date": "2027-02-28",
@@ -4017,7 +4017,7 @@
               20
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -4054,7 +4054,7 @@
       "verifiedAt": "2026-12-05",
       "verification": "manual",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "crono4sports https://crono4sports.com/evento/i-mitja-marato-i-5k-de-les-platges-del-sud": {
             "date": "2027-02-28",
@@ -4064,7 +4064,7 @@
               21.097
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       },
@@ -4105,7 +4105,7 @@
       "note": "La fitxa publica 21.097 metres i eixida a les 10:00.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "crono4sports https://crono4sports.com/evento/xxii-media-maraton-de-xativa": {
             "date": "2027-02-28",
@@ -4114,7 +4114,7 @@
               21.097
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       },
@@ -4161,7 +4161,7 @@
       "verifiedAt": "2026-12-21",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "multiesport https://multiesport.es/event/xi-trail-gegants-i-cabuts-de-la-font-de-la-figuera-trail": {
             "date": "2027-03-07",
@@ -4170,12 +4170,94 @@
               20.5
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         },
         "lockedFields": [
           "distances"
         ]
+      }
+    },
+    {
+      "id": "auto-multiesport-a3b24e78b8c0",
+      "name": "2027 – XII VOLTA A PEU ALFARRASÍ",
+      "date": "2027-03-13",
+      "time": "16:30",
+      "town": "Alfarrasí",
+      "lat": 38.9,
+      "lon": -0.5,
+      "location": "Alfarrasí; consulta l’eixida en la convocatòria",
+      "distances": [
+        8.4
+      ],
+      "type": "popular",
+      "sourceIds": [
+        "multiesport"
+      ],
+      "sources": [
+        {
+          "label": "Multiesport · convocatòria",
+          "url": "https://multiesport.es/event/2027-xii-volta-a-peu-alfarrasi/"
+        }
+      ],
+      "url": "https://multiesport.es/event/2027-xii-volta-a-peu-alfarrasi/",
+      "note": "Convocatòria incorporada automàticament des de la plataforma. Confirma les modalitats, els horaris i els dorsals a la font.",
+      "verifiedAt": "2026-12-24",
+      "verification": "automatic",
+      "automation": {
+        "checkedAt": "2026-12-24T09:27:21.956Z",
+        "observations": {
+          "multiesport https://multiesport.es/event/2027-xii-volta-a-peu-alfarrasi": {
+            "date": "2027-03-13",
+            "time": "16:30",
+            "distances": [
+              8.4
+            ],
+            "location": null,
+            "checkedAt": "2026-12-24T09:27:21.956Z"
+          }
+        }
+      }
+    },
+    {
+      "id": "auto-multiesport-21419015a7f0",
+      "name": "2027 – XXVII VOLTA A PEU CIUTAT D´ALBAIDA",
+      "date": "2027-04-03",
+      "time": "17:00",
+      "town": "Albaida",
+      "lat": 38.83798,
+      "lon": -0.51721,
+      "location": "Albaida; consulta l’eixida en la convocatòria",
+      "distances": [
+        7.5
+      ],
+      "type": "popular",
+      "sourceIds": [
+        "multiesport"
+      ],
+      "sources": [
+        {
+          "label": "Multiesport · convocatòria",
+          "url": "https://multiesport.es/event/2027-xxvii-volta-a-peu-ciutat-dalbaida/"
+        }
+      ],
+      "url": "https://multiesport.es/event/2027-xxvii-volta-a-peu-ciutat-dalbaida/",
+      "note": "Convocatòria incorporada automàticament des de la plataforma. Confirma les modalitats, els horaris i els dorsals a la font.",
+      "verifiedAt": "2026-12-24",
+      "verification": "automatic",
+      "automation": {
+        "checkedAt": "2026-12-24T09:27:21.956Z",
+        "observations": {
+          "multiesport https://multiesport.es/event/2027-xxvii-volta-a-peu-ciutat-dalbaida": {
+            "date": "2027-04-03",
+            "time": "17:00",
+            "distances": [
+              7.5
+            ],
+            "location": null,
+            "checkedAt": "2026-12-24T09:27:21.956Z"
+          }
+        }
       }
     },
     {
@@ -4205,7 +4287,7 @@
       "verifiedAt": "2026-12-23",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "cronorunner https://inscripciones.cronorunner.com/evento/viii-10k-ciutat-de-picassent": {
             "date": "2027-04-10",
@@ -4214,7 +4296,7 @@
               1
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -4251,7 +4333,7 @@
       "verifiedAt": "2026-12-09",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "vcr https://valenciaciudaddelrunning.com/evento/volta-a-peu-per-la-discapacitat": {
             "date": "2027-04-10",
@@ -4260,7 +4342,7 @@
               5
             ],
             "location": "Avinguda del Mestre Rodrigo 86",
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           },
           "fdm https://fdmvalencia.es/eventos/viii-volta-a-peu-per-la-discapacitat-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027": {
             "date": "2027-04-10",
@@ -4269,7 +4351,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       },
@@ -4313,7 +4395,7 @@
       "verifiedAt": "2026-12-16",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "sportmaniacs https://sportmaniacs.com/es/races/xviii-edicion-de-la-subida-al-pico-de-chelva-2027": {
             "date": "2027-04-11",
@@ -4324,7 +4406,48 @@
               30
             ],
             "location": "Chelva",
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
+          }
+        }
+      }
+    },
+    {
+      "id": "auto-multiesport-1edfd22d52c5",
+      "name": "2027 – XIII VOLTA A PEU BÈLGIDA",
+      "date": "2027-04-17",
+      "time": "18:30",
+      "town": "Bèlgida",
+      "lat": 38.85,
+      "lon": -0.46667,
+      "location": "Bèlgida; consulta l’eixida en la convocatòria",
+      "distances": [
+        7
+      ],
+      "type": "popular",
+      "sourceIds": [
+        "multiesport"
+      ],
+      "sources": [
+        {
+          "label": "Multiesport · convocatòria",
+          "url": "https://multiesport.es/event/2027-xiii-volta-a-peu-belgida/"
+        }
+      ],
+      "url": "https://multiesport.es/event/2027-xiii-volta-a-peu-belgida/",
+      "note": "Convocatòria incorporada automàticament des de la plataforma. Confirma les modalitats, els horaris i els dorsals a la font.",
+      "verifiedAt": "2026-12-24",
+      "verification": "automatic",
+      "automation": {
+        "checkedAt": "2026-12-24T09:27:21.956Z",
+        "observations": {
+          "multiesport https://multiesport.es/event/2027-xiii-volta-a-peu-belgida": {
+            "date": "2027-04-17",
+            "time": "18:30",
+            "distances": [
+              7
+            ],
+            "location": null,
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -4406,7 +4529,7 @@
       "verifiedAt": "2026-12-23",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "cronorunner https://inscripciones.cronorunner.com/evento/vii-10k-via-materal-ciutat-de-sueca": {
             "date": "2027-04-24",
@@ -4415,7 +4538,48 @@
               10
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
+          }
+        }
+      }
+    },
+    {
+      "id": "auto-multiesport-d62233acf2dc",
+      "name": "2027 – VIII VOLTA A PEU BENIGÀNIM",
+      "date": "2027-04-24",
+      "time": "16:30",
+      "town": "Benigànim",
+      "lat": 38.95,
+      "lon": -0.43333,
+      "location": "Benigànim; consulta l’eixida en la convocatòria",
+      "distances": [
+        7.5
+      ],
+      "type": "popular",
+      "sourceIds": [
+        "multiesport"
+      ],
+      "sources": [
+        {
+          "label": "Multiesport · convocatòria",
+          "url": "https://multiesport.es/event/2026-vii-volta-a-peu-beniganim/"
+        }
+      ],
+      "url": "https://multiesport.es/event/2026-vii-volta-a-peu-beniganim/",
+      "note": "Convocatòria incorporada automàticament des de la plataforma. Confirma les modalitats, els horaris i els dorsals a la font.",
+      "verifiedAt": "2026-12-24",
+      "verification": "automatic",
+      "automation": {
+        "checkedAt": "2026-12-24T09:27:21.956Z",
+        "observations": {
+          "multiesport https://multiesport.es/event/2026-vii-volta-a-peu-beniganim": {
+            "date": "2027-04-24",
+            "time": "16:30",
+            "distances": [
+              7.5
+            ],
+            "location": null,
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -4452,7 +4616,7 @@
       "note": "Dos recorreguts publicats: 15 km homologats i 7,5 km.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "vcr https://valenciaciudaddelrunning.com/evento/15k-abierta-al-mar-y-7-5k": {
             "date": "2027-04-25",
@@ -4462,7 +4626,7 @@
               15
             ],
             "location": "Avinguda de I&#039;Enginyer Manuel Soto 14",
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           },
           "fdm https://fdmvalencia.es/eventos/15k-y-7-5k-abierta-al-mar-2027": {
             "date": "2027-04-25",
@@ -4472,7 +4636,7 @@
               15
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       },
@@ -4523,7 +4687,7 @@
       "verifiedAt": "2026-11-21",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "sportmaniacs https://sportmaniacs.com/es/races/3ordm-memorandum-alina-sanfelix": {
             "date": "2027-05-01",
@@ -4533,7 +4697,7 @@
               10
             ],
             "location": "Museros",
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -4569,7 +4733,7 @@
       "note": "Modalitats de 5 i 10 km. Participació per equips d’empresa subjecta a les condicions de l’organització; consulta els requisits i l’eixida de 2027.",
       "verifiedAt": "2026-11-08",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "fdm https://fdmvalencia.es/eventos/carrera-de-empresas-valencia-2027": {
             "date": "2027-05-02",
@@ -4579,7 +4743,7 @@
               10
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       },
@@ -4593,6 +4757,47 @@
           "source": "organització"
         }
       ]
+    },
+    {
+      "id": "auto-multiesport-855f017139e7",
+      "name": "2027 – XIII 10 K DE L´OLLERIA",
+      "date": "2027-05-08",
+      "time": "17:30",
+      "town": "L'Olleria",
+      "lat": 38.91667,
+      "lon": -0.55,
+      "location": "L'Olleria; consulta l’eixida en la convocatòria",
+      "distances": [
+        10
+      ],
+      "type": "popular",
+      "sourceIds": [
+        "multiesport"
+      ],
+      "sources": [
+        {
+          "label": "Multiesport · convocatòria",
+          "url": "https://multiesport.es/event/2027-xiii-10-k-de-lolleria-2/"
+        }
+      ],
+      "url": "https://multiesport.es/event/2027-xiii-10-k-de-lolleria-2/",
+      "note": "Convocatòria incorporada automàticament des de la plataforma. Confirma les modalitats, els horaris i els dorsals a la font.",
+      "verifiedAt": "2026-12-24",
+      "verification": "automatic",
+      "automation": {
+        "checkedAt": "2026-12-24T09:27:21.956Z",
+        "observations": {
+          "multiesport https://multiesport.es/event/2027-xiii-10-k-de-lolleria-2": {
+            "date": "2027-05-08",
+            "time": "17:30",
+            "distances": [
+              10
+            ],
+            "location": null,
+            "checkedAt": "2026-12-24T09:27:21.956Z"
+          }
+        }
+      }
     },
     {
       "id": "auto-cronorunner-e498a01af55d",
@@ -4621,7 +4826,7 @@
       "verifiedAt": "2026-12-23",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "cronorunner https://inscripciones.cronorunner.com/evento/45-mitja-marato-alcasser": {
             "date": "2027-05-08",
@@ -4630,7 +4835,7 @@
               21
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -4662,7 +4867,7 @@
       "verifiedAt": "2026-12-23",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "cronorunner https://inscripciones.cronorunner.com/evento/iii-10k-ciutat-de-silla": {
             "date": "2027-05-09",
@@ -4671,7 +4876,7 @@
               10
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -4708,7 +4913,7 @@
       "verifiedAt": "2026-12-09",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "vcr https://valenciaciudaddelrunning.com/evento/carrera-jose-antonio-redolat": {
             "date": "2027-05-09",
@@ -4717,7 +4922,7 @@
               5
             ],
             "location": "Avinguda del Mestre Rodrigo 86",
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           },
           "fdm https://fdmvalencia.es/eventos/xii-carrera-jose-antonio-redolat-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027": {
             "date": "2027-05-09",
@@ -4726,7 +4931,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       },
@@ -4740,6 +4945,88 @@
           "source": "organització"
         }
       ]
+    },
+    {
+      "id": "auto-multiesport-a2efce2bcf11",
+      "name": "2027 – V PUJADA RÀFOL DE SALEM – CASA ELS GUARDES",
+      "date": "2027-05-15",
+      "time": "18:30",
+      "town": "Ráfol de Salem",
+      "lat": 38.86651,
+      "lon": -0.39991,
+      "location": "Ráfol de Salem; consulta l’eixida en la convocatòria",
+      "distances": [
+        11.8
+      ],
+      "type": "popular",
+      "sourceIds": [
+        "multiesport"
+      ],
+      "sources": [
+        {
+          "label": "Multiesport · convocatòria",
+          "url": "https://multiesport.es/event/2027-v-pujada-rafol-de-salem-casa-els-guardes/"
+        }
+      ],
+      "url": "https://multiesport.es/event/2027-v-pujada-rafol-de-salem-casa-els-guardes/",
+      "note": "Convocatòria incorporada automàticament des de la plataforma. Confirma les modalitats, els horaris i els dorsals a la font.",
+      "verifiedAt": "2026-12-24",
+      "verification": "automatic",
+      "automation": {
+        "checkedAt": "2026-12-24T09:27:21.956Z",
+        "observations": {
+          "multiesport https://multiesport.es/event/2027-v-pujada-rafol-de-salem-casa-els-guardes": {
+            "date": "2027-05-15",
+            "time": "18:30",
+            "distances": [
+              11.8
+            ],
+            "location": null,
+            "checkedAt": "2026-12-24T09:27:21.956Z"
+          }
+        }
+      }
+    },
+    {
+      "id": "auto-multiesport-894fc3543760",
+      "name": "2027 – IV VOLTA A PEU DE BENICOLET",
+      "date": "2027-05-29",
+      "time": "18:00",
+      "town": "Benicolet",
+      "lat": 38.91987,
+      "lon": -0.34694,
+      "location": "Benicolet; consulta l’eixida en la convocatòria",
+      "distances": [
+        7.5
+      ],
+      "type": "popular",
+      "sourceIds": [
+        "multiesport"
+      ],
+      "sources": [
+        {
+          "label": "Multiesport · convocatòria",
+          "url": "https://multiesport.es/event/2027-iv-volta-a-peu-de-benicolet/"
+        }
+      ],
+      "url": "https://multiesport.es/event/2027-iv-volta-a-peu-de-benicolet/",
+      "note": "Convocatòria incorporada automàticament des de la plataforma. Confirma les modalitats, els horaris i els dorsals a la font.",
+      "verifiedAt": "2026-12-24",
+      "verification": "automatic",
+      "automation": {
+        "checkedAt": "2026-12-24T09:27:21.956Z",
+        "observations": {
+          "multiesport https://multiesport.es/event/2027-iv-volta-a-peu-de-benicolet": {
+            "date": "2027-05-29",
+            "time": "18:00",
+            "distances": [
+              7.5
+            ],
+            "location": null,
+            "checkedAt": "2026-12-24T09:27:21.956Z"
+          }
+        }
+      }
     },
     {
       "id": "auto-fdm-a3916bf9b35e",
@@ -4768,7 +5055,7 @@
       "verifiedAt": "2026-12-09",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "fdm https://fdmvalencia.es/eventos/ix-carrera-marta-fernandez-de-castro-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027": {
             "date": "2027-05-30",
@@ -4777,7 +5064,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       },
@@ -4791,6 +5078,47 @@
           "source": "organització"
         }
       ]
+    },
+    {
+      "id": "auto-multiesport-54af1376f88c",
+      "name": "2027 – XVII VOLTA A PEU VILA D´AGULLENT",
+      "date": "2027-06-12",
+      "time": "19:00",
+      "town": "Agullent",
+      "lat": 38.82273,
+      "lon": -0.54833,
+      "location": "Agullent; consulta l’eixida en la convocatòria",
+      "distances": [
+        7
+      ],
+      "type": "popular",
+      "sourceIds": [
+        "multiesport"
+      ],
+      "sources": [
+        {
+          "label": "Multiesport · convocatòria",
+          "url": "https://multiesport.es/event/2027-xvii-volta-a-peu-vila-dagullent/"
+        }
+      ],
+      "url": "https://multiesport.es/event/2027-xvii-volta-a-peu-vila-dagullent/",
+      "note": "Convocatòria incorporada automàticament des de la plataforma. Confirma les modalitats, els horaris i els dorsals a la font.",
+      "verifiedAt": "2026-12-24",
+      "verification": "automatic",
+      "automation": {
+        "checkedAt": "2026-12-24T09:27:21.956Z",
+        "observations": {
+          "multiesport https://multiesport.es/event/2027-xvii-volta-a-peu-vila-dagullent": {
+            "date": "2027-06-12",
+            "time": "19:00",
+            "distances": [
+              7
+            ],
+            "location": null,
+            "checkedAt": "2026-12-24T09:27:21.956Z"
+          }
+        }
+      }
     },
     {
       "id": "auto-cronorunner-b5b516f4b969",
@@ -4819,7 +5147,7 @@
       "verifiedAt": "2026-12-23",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "cronorunner https://inscripciones.cronorunner.com/evento/xxxviii-volta-a-peu-almussafes": {
             "date": "2027-06-19",
@@ -4828,7 +5156,48 @@
               8
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
+          }
+        }
+      }
+    },
+    {
+      "id": "auto-multiesport-9306126278ff",
+      "name": "2027 – XIII VOLTA A PEU AIELO DE MALFERIT – MEMORIAL ESTANIS CASTELLÓ",
+      "date": "2027-06-19",
+      "time": "19:30",
+      "town": "Aielo de Malferit",
+      "lat": 38.88333,
+      "lon": -0.58333,
+      "location": "Aielo de Malferit; consulta l’eixida en la convocatòria",
+      "distances": [
+        8.2
+      ],
+      "type": "popular",
+      "sourceIds": [
+        "multiesport"
+      ],
+      "sources": [
+        {
+          "label": "Multiesport · convocatòria",
+          "url": "https://multiesport.es/event/2027-xiii-volta-a-peu-aielo-de-malferit-memorial-estanis-castello/"
+        }
+      ],
+      "url": "https://multiesport.es/event/2027-xiii-volta-a-peu-aielo-de-malferit-memorial-estanis-castello/",
+      "note": "Convocatòria incorporada automàticament des de la plataforma. Confirma les modalitats, els horaris i els dorsals a la font.",
+      "verifiedAt": "2026-12-24",
+      "verification": "automatic",
+      "automation": {
+        "checkedAt": "2026-12-24T09:27:21.956Z",
+        "observations": {
+          "multiesport https://multiesport.es/event/2027-xiii-volta-a-peu-aielo-de-malferit-memorial-estanis-castello": {
+            "date": "2027-06-19",
+            "time": "19:30",
+            "distances": [
+              8.2
+            ],
+            "location": null,
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -4860,7 +5229,7 @@
       "verifiedAt": "2026-11-30",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "sportmaniacs https://sportmaniacs.com/es/races/ix-anfibios-trail-anna": {
             "date": "2027-07-03",
@@ -4869,7 +5238,7 @@
               9
             ],
             "location": "Anna",
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       },
@@ -4883,6 +5252,47 @@
           "source": "organització"
         }
       ]
+    },
+    {
+      "id": "auto-multiesport-bfce97a90c2c",
+      "name": "2027 – XXVI VOLTA A PEU DE BOCAIRENT",
+      "date": "2027-07-03",
+      "time": "18:30",
+      "town": "Bocairent",
+      "lat": 38.76667,
+      "lon": -0.61667,
+      "location": "Bocairent; consulta l’eixida en la convocatòria",
+      "distances": [
+        7.2
+      ],
+      "type": "popular",
+      "sourceIds": [
+        "multiesport"
+      ],
+      "sources": [
+        {
+          "label": "Multiesport · convocatòria",
+          "url": "https://multiesport.es/event/2027-xxvi-volta-a-peu-de-bocairent/"
+        }
+      ],
+      "url": "https://multiesport.es/event/2027-xxvi-volta-a-peu-de-bocairent/",
+      "note": "Convocatòria incorporada automàticament des de la plataforma. Confirma les modalitats, els horaris i els dorsals a la font.",
+      "verifiedAt": "2026-12-24",
+      "verification": "automatic",
+      "automation": {
+        "checkedAt": "2026-12-24T09:27:21.956Z",
+        "observations": {
+          "multiesport https://multiesport.es/event/2027-xxvi-volta-a-peu-de-bocairent": {
+            "date": "2027-07-03",
+            "time": "18:30",
+            "distances": [
+              7.2
+            ],
+            "location": null,
+            "checkedAt": "2026-12-24T09:27:21.956Z"
+          }
+        }
+      }
     },
     {
       "id": "auto-multiesport-de30ca5534b2",
@@ -4952,7 +5362,7 @@
       "verifiedAt": "2026-12-23",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T09:27:23.116Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "multiesport https://multiesport.es/event/2027-iv-volta-a-peu-a-pinet": {
             "date": "2027-07-17",
@@ -4961,7 +5371,7 @@
               7
             ],
             "location": null,
-            "checkedAt": "2026-12-23T09:27:23.116Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -4993,7 +5403,7 @@
       "verifiedAt": "2026-12-18",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "cronorunner https://inscripciones.cronorunner.com/evento/xxv-volta-a-peu-pel-xuquer-riola": {
             "date": "2027-07-24",
@@ -5002,7 +5412,48 @@
               8
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
+          }
+        }
+      }
+    },
+    {
+      "id": "auto-multiesport-f9d6a2682644",
+      "name": "2027 – XXX VOLTA A PEU A CASTELLÓ DE RUGAT",
+      "date": "2027-08-06",
+      "time": "19:30",
+      "town": "Castelló de Rugat",
+      "lat": 38.88333,
+      "lon": -0.36667,
+      "location": "Castelló de Rugat; consulta l’eixida en la convocatòria",
+      "distances": [
+        7.7
+      ],
+      "type": "popular",
+      "sourceIds": [
+        "multiesport"
+      ],
+      "sources": [
+        {
+          "label": "Multiesport · convocatòria",
+          "url": "https://multiesport.es/event/2027-xxx-volta-a-peu-a-castello-de-rugat/"
+        }
+      ],
+      "url": "https://multiesport.es/event/2027-xxx-volta-a-peu-a-castello-de-rugat/",
+      "note": "Convocatòria incorporada automàticament des de la plataforma. Confirma les modalitats, els horaris i els dorsals a la font.",
+      "verifiedAt": "2026-12-24",
+      "verification": "automatic",
+      "automation": {
+        "checkedAt": "2026-12-24T09:27:21.956Z",
+        "observations": {
+          "multiesport https://multiesport.es/event/2027-xxx-volta-a-peu-a-castello-de-rugat": {
+            "date": "2027-08-06",
+            "time": "19:30",
+            "distances": [
+              7.7
+            ],
+            "location": null,
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -5049,6 +5500,47 @@
       }
     },
     {
+      "id": "auto-multiesport-49662b032418",
+      "name": "2027 – XXXIII VOLTA A PEU A QUATRETONDA MEMORIAL ANDRÉS BELLA SAN LEÓN",
+      "date": "2027-08-22",
+      "time": "09:00",
+      "town": "Quatretonda",
+      "lat": 38.95,
+      "lon": -0.4,
+      "location": "Quatretonda; consulta l’eixida en la convocatòria",
+      "distances": [
+        7.4
+      ],
+      "type": "popular",
+      "sourceIds": [
+        "multiesport"
+      ],
+      "sources": [
+        {
+          "label": "Multiesport · convocatòria",
+          "url": "https://multiesport.es/event/2027-xxxiii-volta-a-peu-a-quatretonda-memorial-andres-bella-san-leon/"
+        }
+      ],
+      "url": "https://multiesport.es/event/2027-xxxiii-volta-a-peu-a-quatretonda-memorial-andres-bella-san-leon/",
+      "note": "Convocatòria incorporada automàticament des de la plataforma. Confirma les modalitats, els horaris i els dorsals a la font.",
+      "verifiedAt": "2026-12-24",
+      "verification": "automatic",
+      "automation": {
+        "checkedAt": "2026-12-24T09:27:21.956Z",
+        "observations": {
+          "multiesport https://multiesport.es/event/2027-xxxiii-volta-a-peu-a-quatretonda-memorial-andres-bella-san-leon": {
+            "date": "2027-08-22",
+            "time": "09:00",
+            "distances": [
+              7.4
+            ],
+            "location": null,
+            "checkedAt": "2026-12-24T09:27:21.956Z"
+          }
+        }
+      }
+    },
+    {
       "id": "auto-cronorunner-dde30a436252",
       "name": "XIV Gran fons Alfafar",
       "date": "2027-09-12",
@@ -5075,7 +5567,7 @@
       "verifiedAt": "2026-12-23",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "cronorunner https://inscripciones.cronorunner.com/evento/xiv-gran-fons-alfafar": {
             "date": "2027-09-12",
@@ -5084,7 +5576,7 @@
               15
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -5162,7 +5654,7 @@
       "verifiedAt": "2026-12-09",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "vcr https://valenciaciudaddelrunning.com/evento/volta-a-peu-als-barris-de-sant-marcelli-i-sant-isidre": {
             "date": "2027-09-19",
@@ -5171,7 +5663,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           },
           "fdm https://fdmvalencia.es/eventos/xlix-volta-a-peu-als-barris-de-sant-marcelli-i-sant-isidre-contra-la-violencia-de-genere-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027": {
             "date": "2027-09-19",
@@ -5180,7 +5672,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       },
@@ -5194,6 +5686,47 @@
           "source": "organització"
         }
       ]
+    },
+    {
+      "id": "auto-multiesport-c3abd04a4c63",
+      "name": "2027 – 48º EDICIÓ CROSS DE SANT RAFAEL",
+      "date": "2027-09-25",
+      "time": "16:00",
+      "town": "Ontinyent",
+      "lat": 38.82191,
+      "lon": -0.60603,
+      "location": "Ontinyent; consulta l’eixida en la convocatòria",
+      "distances": [
+        7.5
+      ],
+      "type": "popular",
+      "sourceIds": [
+        "multiesport"
+      ],
+      "sources": [
+        {
+          "label": "Multiesport · convocatòria",
+          "url": "https://multiesport.es/event/2027-48o-edicio-de-festa-sant-rafel/"
+        }
+      ],
+      "url": "https://multiesport.es/event/2027-48o-edicio-de-festa-sant-rafel/",
+      "note": "Convocatòria incorporada automàticament des de la plataforma. Confirma les modalitats, els horaris i els dorsals a la font.",
+      "verifiedAt": "2026-12-24",
+      "verification": "automatic",
+      "automation": {
+        "checkedAt": "2026-12-24T09:27:21.956Z",
+        "observations": {
+          "multiesport https://multiesport.es/event/2027-48o-edicio-de-festa-sant-rafel": {
+            "date": "2027-09-25",
+            "time": "16:00",
+            "distances": [
+              7.5
+            ],
+            "location": null,
+            "checkedAt": "2026-12-24T09:27:21.956Z"
+          }
+        }
+      }
     },
     {
       "id": "auto-vcr-acf720e36f0b",
@@ -5227,7 +5760,7 @@
       "verifiedAt": "2026-12-18",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "vcr https://valenciaciudaddelrunning.com/evento/15k-nocturna-valencia": {
             "date": "2027-09-25",
@@ -5236,7 +5769,7 @@
               15
             ],
             "location": "Avinguda de I&#039;Enginyer Manuel Soto 14",
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           },
           "fdm https://fdmvalencia.es/eventos/15k-nocturna-valencia-gana-energia-2027": {
             "date": "2027-09-25",
@@ -5245,7 +5778,7 @@
               15
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -5277,7 +5810,7 @@
       "verifiedAt": "2026-12-23",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "cronorunner https://inscripciones.cronorunner.com/evento/xlii-10k-volta-a-peu-port-de-catarroja": {
             "date": "2027-10-02",
@@ -5286,7 +5819,7 @@
               10
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -5323,7 +5856,7 @@
       "verifiedAt": "2026-12-09",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "vcr https://valenciaciudaddelrunning.com/evento/volta-de-les-falles": {
             "date": "2027-10-03",
@@ -5332,7 +5865,7 @@
               5
             ],
             "location": "Avinguda del Marqués de Sotelo 6",
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           },
           "fdm https://fdmvalencia.es/eventos/xvii-volta-a-peu-de-les-falles-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027": {
             "date": "2027-10-03",
@@ -5341,7 +5874,7 @@
               5
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       },
@@ -5355,6 +5888,88 @@
           "source": "organització"
         }
       ]
+    },
+    {
+      "id": "auto-multiesport-e0c8cf9283ef",
+      "name": "2027 – XI ESTRET TRAIL BELLÚS",
+      "date": "2027-10-03",
+      "time": "09:30",
+      "town": "Bellús",
+      "lat": 38.9458,
+      "lon": -0.48697,
+      "location": "Bellús; consulta l’eixida en la convocatòria",
+      "distances": [
+        12.3
+      ],
+      "type": "trail",
+      "sourceIds": [
+        "multiesport"
+      ],
+      "sources": [
+        {
+          "label": "Multiesport · convocatòria",
+          "url": "https://multiesport.es/event/2027-xi-estret-trail-bellus/"
+        }
+      ],
+      "url": "https://multiesport.es/event/2027-xi-estret-trail-bellus/",
+      "note": "Convocatòria incorporada automàticament des de la plataforma. Confirma les modalitats, els horaris i els dorsals a la font.",
+      "verifiedAt": "2026-12-24",
+      "verification": "automatic",
+      "automation": {
+        "checkedAt": "2026-12-24T09:27:21.956Z",
+        "observations": {
+          "multiesport https://multiesport.es/event/2027-xi-estret-trail-bellus": {
+            "date": "2027-10-03",
+            "time": "09:30",
+            "distances": [
+              12.3
+            ],
+            "location": null,
+            "checkedAt": "2026-12-24T09:27:21.956Z"
+          }
+        }
+      }
+    },
+    {
+      "id": "auto-multiesport-8cea4343e5b3",
+      "name": "2027 – XXI VOLTA PEL BENICADELL",
+      "date": "2027-10-17",
+      "time": "09:30",
+      "town": "Salem",
+      "lat": 38.8521,
+      "lon": -0.37977,
+      "location": "Salem; consulta l’eixida en la convocatòria",
+      "distances": [
+        15.3
+      ],
+      "type": "popular",
+      "sourceIds": [
+        "multiesport"
+      ],
+      "sources": [
+        {
+          "label": "Multiesport · convocatòria",
+          "url": "https://multiesport.es/event/2027-xxi-volta-pel-benicadell/"
+        }
+      ],
+      "url": "https://multiesport.es/event/2027-xxi-volta-pel-benicadell/",
+      "note": "Convocatòria incorporada automàticament des de la plataforma. Confirma les modalitats, els horaris i els dorsals a la font.",
+      "verifiedAt": "2026-12-24",
+      "verification": "automatic",
+      "automation": {
+        "checkedAt": "2026-12-24T09:27:21.956Z",
+        "observations": {
+          "multiesport https://multiesport.es/event/2027-xxi-volta-pel-benicadell": {
+            "date": "2027-10-17",
+            "time": "09:30",
+            "distances": [
+              15.3
+            ],
+            "location": null,
+            "checkedAt": "2026-12-24T09:27:21.956Z"
+          }
+        }
+      }
     },
     {
       "id": "mitja-valencia-2027",
@@ -5395,7 +6010,7 @@
       "note": "Data publicada per AIMS. La fitxa de VCR publica l’eixida a les 08:25 des de l’avinguda dels Tarongers. Accés a dorsals amb període de fidelitat i sorteig.",
       "verifiedAt": "2026-12-20",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "vcr https://valenciaciudaddelrunning.com/evento/medio-maraton-valencia": {
             "date": "2027-10-24",
@@ -5404,7 +6019,7 @@
               21.0975
             ],
             "location": "Avinguda dels Tarongers",
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           },
           "fdm https://fdmvalencia.es/eventos/medio-maraton-valencia-trinidad-alfonso-wizz-air-2027": {
             "date": "2027-10-24",
@@ -5413,7 +6028,7 @@
               21.0975
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       },
@@ -5460,7 +6075,7 @@
       "verifiedAt": "2026-12-14",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "vcr https://valenciaciudaddelrunning.com/evento/maraton-valencia": {
             "date": "2027-12-05",
@@ -5469,7 +6084,7 @@
               42.195
             ],
             "location": "Plaça de la Marató",
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           },
           "fdm https://fdmvalencia.es/eventos/maraton-valencia-trinidad-alfonso-zurich-2027": {
             "date": "2027-12-05",
@@ -5478,7 +6093,7 @@
               42
             ],
             "location": null,
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       },
@@ -5520,7 +6135,7 @@
       "verifiedAt": "2026-12-18",
       "verification": "automatic",
       "automation": {
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "observations": {
           "vcr https://valenciaciudaddelrunning.com/evento/10k-pas-ras-port-de-valencia": {
             "date": "2027-12-12",
@@ -5529,7 +6144,7 @@
               10
             ],
             "location": "Carrer del Moll de la Duana",
-            "checkedAt": "2026-12-23T12:15:36.777Z"
+            "checkedAt": "2026-12-24T09:27:21.956Z"
           }
         }
       }
@@ -5563,7 +6178,7 @@
   },
   "manualReviewAt": "2026-11-08",
   "sync": {
-    "checkedAt": "2026-12-23T12:15:36.777Z",
+    "checkedAt": "2026-12-24T09:27:21.956Z",
     "status": "partial",
     "lastSuccessfulAt": "2026-12-21T13:24:32.577Z",
     "sources": [
@@ -5571,8 +6186,8 @@
         "id": "cronorunner",
         "name": "Cronorunner",
         "status": "ok",
-        "checkedAt": "2026-12-23T12:15:36.777Z",
-        "read": 85,
+        "checkedAt": "2026-12-24T09:27:21.956Z",
+        "read": 86,
         "eligible": 20,
         "errors": 0
       },
@@ -5580,7 +6195,7 @@
         "id": "sportmaniacs",
         "name": "Sportmaniacs",
         "status": "ok",
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "read": 23,
         "eligible": 14,
         "errors": 0
@@ -5589,7 +6204,7 @@
         "id": "runatica",
         "name": "Runática",
         "status": "ok",
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "read": 17,
         "eligible": 3,
         "errors": 0
@@ -5598,17 +6213,17 @@
         "id": "multiesport",
         "name": "Multiesport",
         "status": "partial",
-        "checkedAt": "2026-12-23T12:15:36.777Z",
-        "read": 20,
-        "eligible": 4,
-        "errors": 4
+        "checkedAt": "2026-12-24T09:27:21.956Z",
+        "read": 43,
+        "eligible": 20,
+        "errors": 3
       },
       {
         "id": "crono4sports",
         "name": "Crono4Sports",
         "status": "ok",
-        "checkedAt": "2026-12-23T12:15:36.777Z",
-        "read": 23,
+        "checkedAt": "2026-12-24T09:27:21.956Z",
+        "read": 24,
         "eligible": 3,
         "errors": 0
       },
@@ -5616,7 +6231,7 @@
         "id": "toprun",
         "name": "TopRun",
         "status": "ok",
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "read": 3,
         "eligible": 3,
         "errors": 0
@@ -5625,7 +6240,7 @@
         "id": "vcr",
         "name": "Valencia Ciudad del Running",
         "status": "ok",
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "read": 23,
         "eligible": 15,
         "errors": 0
@@ -5634,7 +6249,7 @@
         "id": "fdm",
         "name": "Fundació Esportiva Municipal",
         "status": "ok",
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "read": 22,
         "eligible": 15,
         "errors": 0
@@ -5643,7 +6258,7 @@
         "id": "runcancer",
         "name": "RunCáncer",
         "status": "ok",
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "read": 3,
         "eligible": 1,
         "errors": 0
@@ -5652,7 +6267,7 @@
         "id": "rockthesport",
         "name": "RockTheSport",
         "status": "ok",
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "read": 2,
         "eligible": 0,
         "errors": 0
@@ -5661,14 +6276,14 @@
         "id": "mychip",
         "name": "Mychip",
         "status": "ok",
-        "checkedAt": "2026-12-23T12:15:36.777Z",
+        "checkedAt": "2026-12-24T09:27:21.956Z",
         "read": 9,
         "eligible": 1,
         "errors": 0
       }
     ],
-    "changes": 1,
-    "pending": 24
+    "changes": 15,
+    "pending": 30
   },
   "automaticPending": [
     {
@@ -5732,6 +6347,16 @@
       ]
     },
     {
+      "name": "2027 – XIV VOLTA A PEU NOCTURNA A PALOMAR",
+      "reason": "Població sense coordenades inequívoces",
+      "sources": [
+        {
+          "label": "multiesport",
+          "url": "https://multiesport.es/event/2027-xiv-volta-a-peu-nocturna-a-palomar/"
+        }
+      ]
+    },
+    {
       "name": "BACKYARD BORJA´S EXTREME XATIVA 2027",
       "reason": "Distància de carrera sense confirmar",
       "sources": [
@@ -5742,12 +6367,62 @@
       ]
     },
     {
+      "name": "2027 – XXII PUJADA A LA FONT FREDA D´ATZENETA",
+      "reason": "Població sense coordenades inequívoces",
+      "sources": [
+        {
+          "label": "multiesport",
+          "url": "https://multiesport.es/event/2027-xxii-pujada-a-la-font-freda-datzeneta/"
+        }
+      ]
+    },
+    {
+      "name": "2027 – V VOLTA A PEU ALS POBLETS DEL RIU (DESDE )",
+      "reason": "Població sense coordenades inequívoces",
+      "sources": [
+        {
+          "label": "multiesport",
+          "url": "https://multiesport.es/event/2027-v-volta-a-peu-als-poblets-del-riu-desde/"
+        }
+      ]
+    },
+    {
+      "name": "2027 – XXII VOLTA PEU A LA POBLA DEL DUC",
+      "reason": "Població sense coordenades inequívoces",
+      "sources": [
+        {
+          "label": "multiesport",
+          "url": "https://multiesport.es/event/2027-xxii-volta-peu-a-la-pobla-del-duc/"
+        }
+      ]
+    },
+    {
+      "name": "2027 – XXIII VOLTA A PEU A LLUTXENT",
+      "reason": "Població sense coordenades inequívoces",
+      "sources": [
+        {
+          "label": "multiesport",
+          "url": "https://multiesport.es/event/2027-xxiii-volta-a-peu-a-llutxent/"
+        }
+      ]
+    },
+    {
       "name": "2027 CABEÇÓ TRAIL DE AIGÜES",
       "reason": "Població sense coordenades inequívoces",
       "sources": [
         {
           "label": "multiesport",
           "url": "https://multiesport.es/event/2027-cabeco-trail-de-aigues/"
+        }
+      ]
+    },
+    {
+      "name": "2027 – VIII OTOS TRAIL – PUJADA AL CASTELL DE CARBONERA",
+      "reason": "Població sense coordenades inequívoces",
+      "sources": [
+        {
+          "label": "multiesport",
+          "url": "https://multiesport.es/event/2027-viii-otos-trail-pujada-al-castell-de-carbonera/"
         }
       ]
     },
