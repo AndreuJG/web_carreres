@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-25T12:18:16.376Z",
+  "checkedAt": "2026-12-25T20:31:52.969Z",
   "today": "2026-12-25",
   "status": "ok",
   "window": {
@@ -372,7 +372,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-25T12:18:16.376Z",
+      "checkedAt": "2026-12-25T20:31:52.969Z",
       "status": "ok",
       "catalogEntries": 75,
       "read": 86,
@@ -1334,7 +1334,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-25T12:18:16.376Z",
+      "checkedAt": "2026-12-25T20:31:52.969Z",
       "status": "ok",
       "catalogEntries": 27,
       "read": 23,
@@ -1689,7 +1689,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-25T12:18:16.376Z",
+      "checkedAt": "2026-12-25T20:31:52.969Z",
       "status": "ok",
       "catalogEntries": 19,
       "read": 18,
@@ -1957,7 +1957,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-25T12:18:16.376Z",
+      "checkedAt": "2026-12-25T20:31:52.969Z",
       "status": "ok",
       "catalogEntries": 39,
       "read": 43,
@@ -2480,10 +2480,10 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-25T12:18:16.376Z",
+      "checkedAt": "2026-12-25T20:31:52.969Z",
       "status": "ok",
       "catalogEntries": 26,
-      "read": 24,
+      "read": 23,
       "eligible": 3,
       "errors": [],
       "withdrawn": [],
@@ -2526,10 +2526,6 @@
         {
           "url": "https://crono4sports.com/evento/san-silvestre-de-betxi",
           "name": "San Silvestre de Betxí",
-          "date": "2026-12-26",
-          "town": "Betxí",
-          "distances": [],
-          "time": "11:00",
           "status": "excluded",
           "reason": "Fora de la província"
         },
@@ -2750,7 +2746,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-25T12:18:16.376Z",
+      "checkedAt": "2026-12-25T20:31:52.969Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -2797,7 +2793,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-25T12:18:16.376Z",
+      "checkedAt": "2026-12-25T20:31:52.969Z",
       "status": "ok",
       "catalogEntries": 26,
       "read": 23,
@@ -3074,7 +3070,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-25T12:18:16.376Z",
+      "checkedAt": "2026-12-25T20:31:52.969Z",
       "status": "ok",
       "catalogEntries": 22,
       "read": 22,
@@ -3343,7 +3339,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-25T12:18:16.376Z",
+      "checkedAt": "2026-12-25T20:31:52.969Z",
       "status": "ok",
       "catalogEntries": 1,
       "read": 3,
@@ -3391,7 +3387,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-25T12:18:16.376Z",
+      "checkedAt": "2026-12-25T20:31:52.969Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -3428,7 +3424,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-25T12:18:16.376Z",
+      "checkedAt": "2026-12-25T20:31:52.969Z",
       "status": "ok",
       "catalogEntries": 6,
       "read": 9,
