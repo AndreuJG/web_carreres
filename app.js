@@ -1,27 +1,15 @@
 import {language, locale, t, localize} from './lib/i18n.js';
 import {method as spanishMethod} from './lib/es-pages.js';
 import {createRaceMap} from './lib/map.js';
-import {municipalities, searchMunicipalities} from './lib/municipalities.js';
-import { selectRaces, madridToday, oneYearAfter, matchesDistance, formatDistance, escapeHtml as h, makeCalendar, isHidden, TYPE_LABELS } from './lib/races.js';
+import {municipalities, searchMunicipalities, townName, ofTown} from './lib/municipalities.js';
+import { selectRaces, madridToday, oneYearAfter, weekendOf, matchesDistance, formatDistance, distanceKm, escapeHtml as h, makeCalendar, isHidden, TYPE_LABELS } from './lib/races.js';
 import { loadCatalog, LIVE_CATALOG_URL } from './lib/catalog.js';
 
 const $ = selector => document.querySelector(selector);
 const form = $('#filters');
 const dialog = $('#info-dialog');
-let data, visible = [], savedOnly = false, toastTimer;
-const raceMap = createRaceMap({container: $('#race-map'), status: $('#map-status'), onSelect: id => raceDetails(id)});
-let mapActive = false;
-$('#map-toggle').addEventListener('click', async () => {
-  const button = $('#map-toggle');
-  button.disabled = true;
-  try {
-    if (mapActive) {raceMap.hide(); mapActive = false;}
-    else {await raceMap.show(); mapActive = true;}
-    button.setAttribute('aria-expanded', String(mapActive));
-    button.textContent = t(mapActive ? 'Amagar mapa' : 'Carregar mapa');
-  } catch (error) {console.error('No s’ha pogut obrir el mapa:', error); raceMap.hide(); $('#map-status').textContent = t('No s’ha pogut obrir el mapa. Torna-ho a provar o consulta la llista.');}
-  finally {button.disabled = false;}
-});
+let data, visible = [], savedOnly = false, view = 'list', toastTimer, leavingSheet = false;
+const raceMap = createRaceMap({container: $('#race-map'), renderRaces: races => `<ul class="race-rows">${races.map(race => raceRow(race, true)).join('')}</ul>`});
 let saved = [];
 try {
   const stored = JSON.parse(localStorage.getItem('correr-a-prop:saved') || '[]');
@@ -52,9 +40,10 @@ function syncUrl() {
   params.set('radius', state.radius);
   if (state.sort !== 'date') params.set('sort', state.sort);
   if (savedOnly) params.set('saved', '1');
+  if (view === 'map') params.set('view', 'map');
   if (language === 'es') params.set('lang','es');
   for (const distance of new FormData(form).getAll('distance')) params.append('distance', distance);
-  try { history.replaceState(null, '', `${location.pathname}${params.size ? `?${params}` : ''}${location.hash}`); } catch { /* A restrictive embedded preview must not prevent filtering. */ }
+  try { history.replaceState(history.state, '', `${location.pathname}${params.size ? `?${params}` : ''}${location.hash}`); } catch { /* A restrictive embedded preview must not prevent filtering. */ }
 }
 
 function restoreUrl() {
@@ -73,59 +62,93 @@ function restoreUrl() {
   $('#radius').value = ['all', '10', '25', '50'].includes(String(radius)) ? radius : '50';
   for (const input of form.querySelectorAll('[name="distance"]')) input.checked = params.getAll('distance').includes(input.value);
   savedOnly = params.get('saved') === '1';
+  view = params.get('view') === 'map' ? 'map' : 'list';
+  if ($('#search').value) openSearch(true);
+}
+
+function openSearch(open) {
+  $('#search-row').hidden = !open;
+  $('#search-toggle').setAttribute('aria-expanded', String(open));
 }
 
 function distanceLabel(race) {
   return race.distances.map(km => formatDistance(km)).join(' / ');
 }
 
-function card(race) {
-  const isSaved = saved.includes(race.id);
-  return `<article class="race-card" aria-labelledby="title-${h(race.id)}">
-    <time class="date-tile" datetime="${race.date}" aria-label="${h(longDate(race.date))}"><span class="weekday">${h(displayDate(race.date, { weekday: 'short' }).replace('.', ''))}</span><strong>${race.date.slice(8)}</strong><span class="month">${h(displayDate(race.date, { month: 'short' }).replace('.', ''))}</span></time>
-    <div><h3 style="margin:0"><button class="race-title" translate="no" id="title-${h(race.id)}" data-detail="${h(race.id)}">${h(race.name)}</button></h3>
-      <div class="race-info" translate="no"><span>⌖ ${h(race.town)}</span><span>~${formatDistance(race.proximity)} km de ${h(municipalities.find(town => town.id === $('#origin').value)?.name || 'Catarroja')}</span></div>
-      <div class="race-tags"><span class="tag tag-${race.type}">${TYPE_LABELS[race.type]}</span><span class="tag verified-tag">✓ Data publicada</span></div></div>
-    <div class="race-right"><div class="race-distance">${distanceLabel(race)} <small>km</small></div><button class="detail-link" data-detail="${h(race.id)}" aria-label="Veure detalls de ${h(race.name)}">Veure carrera <span aria-hidden="true">↗</span></button></div>
-    <button class="save-button" data-save="${h(race.id)}" aria-label="${isSaved ? 'Llevar de guardades' : 'Guardar'}: ${h(race.name)}" aria-pressed="${isSaved}"><span aria-hidden="true">${isSaved ? '♥' : '♡'}</span></button>
-  </article>`;
+const currentOrigin = () => municipalities.find(town => town.id === $('#origin').value);
+const shortDay = day => displayDate(day, {weekday: 'short'}).replace('.', '');
+const heart = '<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.2 4.2 0 0 1 12 7.2a4.2 4.2 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg>';
+
+function raceRow(race, showMonth = false) {
+  const track = race.routes?.length ? ` · <b>${t('Recorregut')}</b>` : '';
+  const mark = saved.includes(race.id) ? ` <span class="row-saved" role="img" aria-label="${t('Guardada')}">♥</span>` : '';
+  return `<li translate="no"><button class="race-row" data-detail="${h(race.id)}">
+    <time datetime="${race.date}"><span>${h(shortDay(race.date))}</span><strong>${Number(race.date.slice(8))}</strong>${showMonth ? `<span>${h(displayDate(race.date, {month: 'short'}).replace('.', ''))}</span>` : ''}</time>
+    <span class="row-main"><strong>${h(race.name)}${mark}</strong><span>${h(race.town)}${Math.round(race.proximity) ? `, a ${Math.round(race.proximity)} km` : ''}${track}</span></span>
+    <span class="row-distance">${distanceLabel(race)} km</span></button></li>`;
+}
+
+function weekendBlock(races, isNext) {
+  return `<section class="weekend"><h2>${isNext ? 'El pròxim cap de setmana' : 'Este cap de setmana'}</h2><ul translate="no">${races.map(race => `<li><button data-detail="${h(race.id)}"><span><strong>${h(race.name)}</strong><span>${h(shortDay(race.date))} ${Number(race.date.slice(8))}${race.time ? `, ${race.time}` : ''} · ${h(race.town)}</span></span><b>${distanceLabel(race)} km</b></button></li>`).join('')}</ul></section>`;
+}
+
+function renderControls() {
+  const origin = currentOrigin(), radius = $('#radius').value, spanish = language === 'es';
+  const whole = radius === 'all';
+  $('#radius-lead').textContent = whole ? (spanish ? 'en' : 'per') : (spanish ? 'a menos de' : 'a menys de');
+  $('#radius-text').textContent = whole ? t('tota la província') : `${radius} km`;
+  const [join, name] = whole ? [spanish ? 'desde ' : 'des de ', townName(origin)] : ofTown(origin, language);
+  $('#radius-join').textContent = join;
+  $('#origin-mirror').textContent = name;
+  if (document.activeElement !== originSearch) originSearch.value = townName(origin);
+  $('#sort').options[1].textContent = spanish ? `Más cerca de ${townName(origin)}` : `Més prop ${ofTown(origin, language).join('')}`;
+  const chosen = {
+    month: $('#month').value && $('#month').selectedOptions[0].textContent,
+    type: $('#type').value && $('#type').selectedOptions[0].textContent
+  };
+  const distances = [...form.querySelectorAll('[name="distance"]:checked')];
+  chosen.distance = distances.length > 1 ? `${t('Distància')} · ${distances.length}` : distances[0]?.nextElementSibling.textContent;
+  for (const [key, empty] of [['month', 'Quan'], ['distance', 'Distància'], ['type', 'Tipus']]) {
+    $(`#${key}-text`).textContent = chosen[key] || t(empty);
+    $(`#${key}-text`).closest('.chip').classList.toggle('chip-on', Boolean(chosen[key]));
+  }
+  $('#more-filters').classList.toggle('chip-on', Boolean($('#source').value) || $('#sort').value !== 'date');
+  $('#saved-count').textContent = saved.length;
+  $('#saved-count').hidden = !saved.length;
+  $('#saved-nav').setAttribute('aria-pressed', String(savedOnly));
+  $('#saved-heading').hidden = !savedOnly;
+  for (const button of document.querySelectorAll('[data-view]')) button.setAttribute('aria-pressed', String(button.dataset.view === view));
+  $('#race-list').hidden = view !== 'list';
+  $('#race-map').hidden = view !== 'map';
+}
+
+function raceList() {
+  if (!visible.length) {
+    return `<div class="empty-state"><h2>${savedOnly ? 'La teua pròxima meta encara no està guardada' : 'Cap carrera amb estos filtres'}</h2><p>${savedOnly ? 'Toca el cor d’una carrera per a tindre-la ací. Només es mostren les que continuen dins del període i dels filtres.' : 'Prova a ampliar el radi o a canviar la distància i el mes. Només mostrem carreres futures amb data publicada.'}</p><button class="primary-button" data-reset>Veure totes les carreres</button></div>`;
+  }
+  if ($('#sort').value === 'near') return `<ul class="race-rows">${visible.map(race => raceRow(race, true)).join('')}</ul>`;
+  const {from, to, isNext} = weekendOf(madridToday());
+  const weekend = savedOnly ? [] : visible.filter(race => race.date >= from && race.date <= to);
+  const months = new Map();
+  for (const race of visible) {
+    if (weekend.includes(race)) continue;
+    const month = race.date.slice(0, 7);
+    if (!months.has(month)) months.set(month, []);
+    months.get(month).push(race);
+  }
+  const thisYear = madridToday().slice(0, 4);
+  return (weekend.length ? weekendBlock(weekend, isNext) : '') + [...months].map(([month, races]) =>
+    `<h2 class="month-heading"><span>${h(displayDate(`${month}-01`, {month: 'long', ...(month.startsWith(thisYear) ? {} : {year: 'numeric'})}))}</span> <small>${races.length} ${races.length === 1 ? 'carrera' : 'carreres'}</small></h2><ul class="race-rows">${races.map(race => raceRow(race)).join('')}</ul>`).join('');
 }
 
 function render({ updateUrl = true } = {}) {
   if (!data) return;
-  const selectedDistances = new FormData(form).getAll('distance');
-  visible = selectRaces(data.races, municipalities.find(town => town.id === $('#origin').value) || data.origin, filters()).filter(race => !selectedDistances.length || selectedDistances.some(distance => matchesDistance(race.distances, distance)));
-  $('#saved-count').textContent = saved.length;
-  $('#saved-nav').setAttribute('aria-pressed', String(savedOnly));
-  $('#saved-filter').setAttribute('aria-pressed', String(savedOnly));
-  $('#saved-filter').textContent = `${savedOnly ? '♥' : '♡'} Només guardades`;
-  $('#agenda-title').firstChild.textContent = savedOnly ? 'Les teues carreres ' : 'Carreres a l’horitzó ';
-  $('#result-count').textContent = visible.length;
-  const today = madridToday();
-  $('#results-description').textContent = `${visible.length} ${visible.length === 1 ? 'carrera' : 'carreres'} · fins al ${longDate(oneYearAfter(today))}`;
+  const selectedDistances = new FormData(form).getAll('distance'), origin = currentOrigin();
+  visible = selectRaces(data.races, origin, filters()).filter(race => !selectedDistances.length || selectedDistances.some(distance => matchesDistance(race.distances, distance)));
+  renderControls();
+  $('#results-description').textContent = `${visible.length} ${visible.length === 1 ? 'carrera' : 'carreres'} · fins al ${longDate(oneYearAfter(madridToday()))}`;
   $('#export').disabled = !visible.length;
-  if (!visible.length) {
-    $('#race-list').innerHTML = `<div class="empty-state"><div class="empty-icon" aria-hidden="true">${savedOnly ? '♡' : '⌕'}</div><h3>${savedOnly ? 'La teua pròxima meta encara no està guardada' : 'Cap carrera amb estos filtres'}</h3><p>${savedOnly ? 'Toca el cor d’una carrera per a tindre-la ací. Només es mostren les que continuen dins del període i dels filtres.' : 'Prova a ampliar el radi o a canviar la distància i el mes. Només mostrem carreres futures amb data publicada.'}</p><button class="primary-button" data-reset>Veure totes les carreres →</button></div>`;
-  } else if ($('#sort').value === 'near') {
-    $('#race-list').innerHTML = visible.map(card).join('');
-  } else {
-    let currentMonth = '';
-    $('#race-list').innerHTML = visible.map(race => {
-      const month = race.date.slice(0, 7);
-      let heading = '';
-      if (month !== currentMonth) {
-        const count = visible.filter(item => item.date.startsWith(month)).length;
-        heading = `<h3 class="month-heading">${h(displayDate(race.date, { month: 'long', year: 'numeric' }))}<small>${count} ${count === 1 ? 'carrera' : 'carreres'}</small></h3>`;
-        currentMonth = month;
-      }
-      return heading + card(race);
-    }).join('');
-  }
-  const origin = municipalities.find(town => town.id === $('#origin').value);
-  if (document.activeElement !== originSearch) originSearch.value = origin.name;
-  $('#origin-coordinates').textContent = origin.name;
-  $('#art-origin').textContent = origin.name + ' ↗';
-  $('#sort').options[1].textContent = 'Més prop de ' + origin.name;
+  $('#race-list').innerHTML = raceList();
   try { localStorage.setItem('correr-a-prop:location', JSON.stringify({origin: origin.id, radius: $('#radius').value})); } catch {}
   raceMap.update(visible, origin, $('#radius').value);
   localize();
@@ -142,6 +165,7 @@ function clearControls() {
   for (const control of form.querySelectorAll('select')) if (!['origin', 'radius'].includes(control.id)) control.selectedIndex = 0;
   $('#search').value = '';
   $('#sort').value = 'date';
+  openSearch(false);
   savedOnly = false;
 }
 
@@ -161,7 +185,7 @@ function openDialog(content, raceId = '', show = true) {
   $('#dialog-content').innerHTML = content;
   localize($('#dialog-content'));
   dialog.dataset.race = raceId;
-  if (show && !dialog.open) dialog.showModal();
+  if (show && !dialog.open) {dialog.showModal(); dialog.scrollTop = 0;}
 }
 
 function raceRoutes(race) {
@@ -173,23 +197,56 @@ function raceRoutes(race) {
   const items = routes.map(route => {
     const label = route.year < edition ? 'Edició anterior · el recorregut pot haver canviat'
       : route.year === edition ? 'Edició actual' : 'Confirma l’edició amb l’organització';
-    return `<li><strong>${h(route.modality)} · ${route.year}</strong> · ${label}<br>
-      <a href="${h(route.url)}" target="_blank" rel="noopener noreferrer">${formats[route.kind]} ↗</a>
-      · <a href="${h(route.sourceUrl)}" target="_blank" rel="noopener noreferrer">Font de ${h(route.source)} ↗</a></li>`;
+    return `<li><strong>${h(route.modality)}</strong> <span>${route.year} · ${label}</span>
+      <span class="route-links"><a href="${h(route.url)}" target="_blank" rel="noopener noreferrer">${formats[route.kind]} ↗</a>
+      <a href="${h(route.sourceUrl)}" target="_blank" rel="noopener noreferrer">Font de ${h(route.source)} ↗</a></span></li>`;
   });
   const guide = routes.some(route => ['gpx', 'tcx', 'fit', 'wikiloc'].includes(route.kind))
     ? '<p>Si tens el fitxer del track, pots <a href="https://support.garmin.com/es-ES/?faq=wKuZXCaZRP4mWPX5aRz5h5" target="_blank" rel="noopener noreferrer">importar-lo a Garmin Connect ↗</a> i enviar-lo al rellotge.</p>' : '';
-  return `<h3>Recorreguts</h3><ul>${items.join('')}</ul>${guide}`;
+  return `<h3>Recorreguts</h3><ul class="route-list">${items.join('')}</ul>${guide}`;
+}
+
+const icon = path => `<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="${path}"/></svg>`;
+// The published start when there is one; otherwise the town.
+function directionsUrl(race) {
+  const place = race.location.split(';')[0].trim();
+  const destination = place.includes(race.town) || race.town.includes(place) ? place : `${place}, ${race.town}`;
+  return `https://www.google.com/maps/dir/?${new URLSearchParams({api: '1', destination: `${destination}, València`})}`;
 }
 
 function raceDetails(id, show = true) {
   const race = data.races.find(item => item.id === id);
   if (!race) return;
-  openDialog(`<h2 id="dialog-title" translate="no">${h(race.name)}</h2><span class="tag tag-${race.type}">${TYPE_LABELS[race.type]}</span>
-    <div class="dialog-detail-grid"><div><span>Data</span>${h(longDate(race.date))}</div><div><span>Distància</span>${distanceLabel(race)} km</div><div><span>Hora publicada</span>${race.time || 'Pendent de confirmar'}</div><div><span>Població</span>${h(race.town)}</div></div>
+  const origin = currentOrigin(), isSaved = saved.includes(id);
+  const away = Math.round(distanceKm(origin, race));
+  const near = h(race.town) + (away ? `, a ${away} km ${h(language === 'es' ? `de ${townName(origin)}` : ofTown(origin, language).join(''))}` : '');
+  const day = displayDate(race.date, {weekday: 'long', day: 'numeric', month: 'long', year: 'numeric'});
+  openDialog(`<p class="sheet-date">${h(day)}${race.time ? `, ${race.time}` : ' · Hora pendent de confirmar'}</p>
+    <h2 id="dialog-title" translate="no">${h(race.name)}</h2>
+    <p class="sheet-place" translate="no">${near}</p><p class="sheet-facts"><strong translate="no">${distanceLabel(race)} km</strong> · ${TYPE_LABELS[race.type]}</p>
+    <div class="sheet-actions"><button data-save="${h(race.id)}" aria-pressed="${isSaved}">${heart}${isSaved ? 'Guardada' : 'Guardar'}</button><button data-calendar="${h(race.id)}">${icon('M4 6h16v14H4zM4 10h16M8 3v5M16 3v5')}Calendari</button><button data-share="${h(race.id)}">${icon('M12 15V4M8 8l4-4 4 4M5 13v7h14v-7')}Compartir</button><a href="${h(directionsUrl(race))}" target="_blank" rel="noopener noreferrer">${icon('M12 21s7-6.200 7-11.500a7 7 0 0 0-14 0C5 14.800 12 21 12 21zM12 7.500v4')}Arribar-hi</a></div>
+    ${race.automaticNote ? `<p class="review-summary" translate="no">${h(race.automaticNote)}</p>` : ''}
     ${raceRoutes(race)}
-    <p><b>Eixida:</b> ${h(race.location)}</p>${race.automaticNote ? `<p class="review-summary" translate="no">${h(race.automaticNote)}</p>` : ''}<p translate="no">${language === 'es' ? '<small>Notas del catálogo (idioma original):</small><br>' : ''}${h(race.note)}</p><h3>Fonts d’esta convocatòria</h3><ul>${race.sources.map(source => `<li><a href="${h(source.url)}" target="_blank" rel="noopener noreferrer">${h(source.label)} ↗</a></li>`).join('')}</ul><p>${race.verification === 'automatic' ? 'Incorporada automàticament' : 'Revisada manualment'} el ${h(longDate(race.verifiedAt))}.${race.automation?.checkedAt ? ` Última consulta automàtica: ${h(checkedDate(race.automation.checkedAt))}.` : ''} Confirma les condicions i els dorsals disponibles a la font.</p>
-    <div class="dialog-actions"><a class="primary-button" href="${h(race.url)}" target="_blank" rel="noopener noreferrer">Consultar la convocatòria ↗</a><button class="secondary-button" data-calendar="${h(race.id)}">↓ Afegir al calendari</button><button class="secondary-button" data-save="${h(race.id)}" aria-pressed="${saved.includes(id)}">${saved.includes(id) ? '♥ Guardada' : '♡ Guardar'}</button></div><p style="font-size:10px">El fitxer de calendari guarda el dia complet; els horaris publicats apareixen en la descripció.</p>`, id, show);
+    <h3>Eixida</h3><p>${h(race.location)}</p>
+    <h3>Fonts d’esta convocatòria</h3><ul class="source-links">${race.sources.map(source => `<li><a href="${h(source.url)}" target="_blank" rel="noopener noreferrer">${h(source.label)} ↗</a></li>`).join('')}</ul>
+    <details class="sheet-notes"><summary>Notes i revisió</summary><p translate="no">${language === 'es' ? '<small>Notas del catálogo (idioma original):</small><br>' : ''}${h(race.note)}</p><p>${race.verification === 'automatic' ? 'Incorporada automàticament' : 'Revisada manualment'} el ${h(longDate(race.verifiedAt))}.${race.automation?.checkedAt ? ` Última consulta automàtica: ${h(checkedDate(race.automation.checkedAt))}.` : ''} Confirma les condicions i els dorsals disponibles a la font.</p><p>El fitxer de calendari guarda el dia complet; els horaris publicats apareixen en la descripció.</p></details>
+    <div class="sheet-main"><a class="primary-button" href="${h(race.url)}" target="_blank" rel="noopener noreferrer">Veure la convocatòria oficial</a></div>`, id, show);
+}
+
+// The phone's back button closes the sheet instead of leaving the agenda.
+function openRace(id) {
+  raceDetails(id);
+  if (dialog.open) try { history.pushState({race: id}, ''); } catch { /* The sheet also works without history. */ }
+}
+
+async function shareRace(id) {
+  const race = data.races.find(item => item.id === id), url = new URL(location.pathname, location.href);
+  url.searchParams.set('race', id);
+  if (language === 'es') url.searchParams.set('lang', 'es');
+  try {
+    if (navigator.share) await navigator.share({title: race.name, text: `${race.name} · ${longDate(race.date)} · ${race.town}`, url: url.href});
+    else {await navigator.clipboard.writeText(url.href); toast('Enllaç copiat');}
+  } catch (error) {if (error.name !== 'AbortError') toast('No s’ha pogut compartir l’enllaç');}
 }
 
 function showSources() {
@@ -214,7 +271,7 @@ function downloadCalendar(races) {
   const blob = new Blob([makeCalendar(races, new Date(), language)], { type: 'text/calendar;charset=utf-8' });
   const url = URL.createObjectURL(blob), link = document.createElement('a');
   link.href = url;
-  link.download = races.length === 1 ? `${races[0].id}.ics` : 'carreres-catarroja.ics';
+  link.download = races.length === 1 ? `${races[0].id}.ics` : 'carreres-a-prop.ics';
   document.body.append(link); link.click(); link.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
   toast('Calendari descarregat · esdeveniments de dia complet');
@@ -224,14 +281,21 @@ document.addEventListener('click', event => {
   const save = event.target.closest('[data-save]');
   const detail = event.target.closest('[data-detail]');
   const calendar = event.target.closest('[data-calendar]');
+  const share = event.target.closest('[data-share]');
   if (save) toggleSave(save.dataset.save);
-  else if (detail) raceDetails(detail.dataset.detail);
+  else if (detail) openRace(detail.dataset.detail);
+  else if (share) shareRace(share.dataset.share);
   else if (calendar) downloadCalendar(data.races.filter(race => race.id === calendar.dataset.calendar));
   else if (event.target.closest('[data-reset]')) resetFilters();
+  for (const menu of form.querySelectorAll('.chip-menu[open]')) if (!menu.contains(event.target)) menu.open = false;
+});
+document.addEventListener('keydown', event => {
+  const menu = event.key === 'Escape' && form.querySelector('.chip-menu[open]');
+  if (menu) {menu.open = false; menu.querySelector('summary').focus();}
 });
 const originSearch = $('#origin-search'), originOptions = $('#origin-options');
 let originActive = -1;
-const originName = () => municipalities.find(town => town.id === $('#origin').value).name;
+const originName = () => townName(currentOrigin());
 function activateOrigin(index) {
   const options = originOptions.querySelectorAll('[role="option"]');
   options[originActive]?.classList.remove('active');
@@ -246,7 +310,7 @@ function activateOrigin(index) {
 }
 function openOrigins(query) {
   const towns = searchMunicipalities(query), current = $('#origin').value;
-  originOptions.innerHTML = towns.map(town => `<li role="option" translate="no" id="origin-${town.id}" data-town="${town.id}" aria-selected="${town.id === current}">${h(town.name)}</li>`).join('')
+  originOptions.innerHTML = towns.map(town => `<li role="option" translate="no" id="origin-${town.id}" data-town="${town.id}" aria-selected="${town.id === current}">${h(townName(town))}</li>`).join('')
     || `<li class="town-empty" role="presentation">${t('Cap municipi amb este nom')}</li>`;
   originOptions.hidden = false;
   originSearch.setAttribute('aria-expanded', 'true');
@@ -273,9 +337,9 @@ originSearch.addEventListener('focus', () => {
   if (matchMedia('(max-width: 760px)').matches) originSearch.scrollIntoView({block: 'start'});
 });
 originSearch.addEventListener('click', () => {if (data && originOptions.hidden) openOrigins('');});
-originSearch.addEventListener('input', () => {if (data) openOrigins(originSearch.value);});
+originSearch.addEventListener('input', () => {if (data) {$('#origin-mirror').textContent = originSearch.value; openOrigins(originSearch.value);}});
 // Leaving without choosing keeps the previous town.
-originSearch.addEventListener('blur', () => {if (data) {closeOrigins(); originSearch.value = originName();}});
+originSearch.addEventListener('blur', () => {if (data) {closeOrigins(); renderControls();}});
 originSearch.addEventListener('change', event => event.stopPropagation());
 originSearch.addEventListener('keydown', event => {
   if (!data || event.isComposing) return;
@@ -304,13 +368,35 @@ form.addEventListener('submit', event => event.preventDefault());
 form.addEventListener('reset', event => { event.preventDefault(); resetFilters(); });
 $('#search').addEventListener('input', () => render());
 $('#sort').addEventListener('change', () => render());
-for (const id of ['saved-nav', 'saved-filter']) $(`#${id}`).addEventListener('click', () => { savedOnly = !savedOnly; render(); if (id === 'saved-nav') $('#agenda').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' }); });
-for (const id of ['sources-open', 'sidebar-sources']) $(`#${id}`).addEventListener('click', showSources);
-for (const id of ['method-open', 'footer-method']) $(`#${id}`).addEventListener('click', showMethod);
+$('#saved-nav').addEventListener('click', () => {savedOnly = !savedOnly; render();});
+$('#saved-filter').addEventListener('click', () => {savedOnly = false; render(); $('#saved-nav').focus();});
+$('#search-toggle').addEventListener('click', () => {
+  const open = $('#search-row').hidden;
+  openSearch(open);
+  if (open) $('#search').focus();
+  else if ($('#search').value) {$('#search').value = ''; render();}
+});
+for (const button of document.querySelectorAll('[data-view]')) button.addEventListener('click', () => {view = button.dataset.view; renderControls(); syncUrl();});
+$('#sources-open').addEventListener('click', showSources);
+$('#method-open').addEventListener('click', showMethod);
 $('#dialog-close').addEventListener('click', () => dialog.close());
+dialog.addEventListener('close', () => {
+  const id = dialog.dataset.race;
+  if (!id) return;
+  if (history.state?.race) {leavingSheet = true; history.back();}
+  else syncUrl();
+  // Saving from the sheet redraws the list, so the row that opened it has to be found again.
+  [...document.querySelectorAll('[data-detail]')].find(row => row.dataset.detail === id && row.offsetParent)?.focus({preventScroll: true});
+});
 dialog.addEventListener('click', event => { if (event.target === dialog) { const bounds = dialog.getBoundingClientRect(); if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) dialog.close(); } });
 $('#export').addEventListener('click', () => downloadCalendar(visible));
-window.addEventListener('popstate', () => { if (data) { restoreUrl(); render({ updateUrl: false }); } });
+window.addEventListener('popstate', () => {
+  if (!data) return;
+  if (leavingSheet) {leavingSheet = false; syncUrl(); return;}
+  if (history.state?.race) raceDetails(history.state.race);
+  else if (dialog.open && dialog.dataset.race) dialog.close();
+  else {restoreUrl(); render({updateUrl: false});}
+});
 
 async function init() {
   try {
@@ -341,13 +427,15 @@ async function init() {
       $('#data-status').classList.add('stale');
       $('#data-status').textContent += ' · Cal revisar les fonts';
     }
-    if (matchMedia('(max-width: 760px)').matches) $('#filter-details').open = false;
     restoreUrl(); render({ updateUrl: false });
+    const linked = history.state?.race || new URLSearchParams(location.search).get('race');
+    if (linked && data.races.some(race => race.id === linked)) raceDetails(linked);
+    else if (linked) toast('Esta carrera ja no està en l’agenda');
   } catch (error) {
     console.error('No s’ha pogut carregar el calendari', error);
     $('#data-status').textContent = 'El calendari no s’ha pogut carregar';
     $('#results-description').textContent = 'Error en carregar les dades';
-    $('#race-list').innerHTML = '<div class="empty-state"><h3>No hem pogut preparar l’agenda</h3><p>Comprova la connexió i torna-ho a provar.</p><button class="primary-button" id="retry">Tornar a carregar</button></div>';
+    $('#race-list').innerHTML = '<div class="empty-state"><h2>No hem pogut preparar l’agenda</h2><p>Comprova la connexió i torna-ho a provar.</p><button class="primary-button" id="retry">Tornar a carregar</button></div>';
     $('#retry').addEventListener('click', () => location.reload());
     localize();
   }

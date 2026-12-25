@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Carreres populars a menys de 50 km de Catarroja",
+  "description": "Carreres a peu a la província de València",
   "scripts": {
     "dev": "node scripts/serve.mjs",
     "build": "npm run check && node scripts/build.mjs",
@@ -17,8 +17,5 @@
   },
   "devDependencies": {
     "cheerio": "1.2.0"
-  },
-  "dependencies": {
-    "leaflet": "1.9.4"
   }
 }

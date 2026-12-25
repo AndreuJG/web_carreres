@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {mapGroups} from '../lib/map.js';
+import {mapGroups, clusterPoints} from '../lib/map.js';
 import {CONSENT_KEY, CONSENT_LIFETIME, readConsent} from '../lib/consent.js';
 import {readFile} from 'node:fs/promises';
 import vm from 'node:vm';
@@ -32,6 +32,16 @@ test('el mapa agrupa carreres del mateix municipi amb les coordenades del poble'
   assert.equal(groups.length,2);
   assert.deepEqual(groups.find(g=>g.name==='Catarroja').races.map(r=>r.id),['a','b']);
   assert.equal(mapGroups([]).length,0);
+});
+test('el mapa ajunta els punts que es taparien i no en perd cap', () => {
+  const point=(x,y,count)=>({x,y,races:Array(count).fill({})});
+  const clusters=clusterPoints([point(0,0,1),point(10,0,3),point(100,0,1)],27);
+  assert.deepEqual(clusters.map(c=>[c.x,c.groups.length]),[[10,2],[100,1]]);
+});
+test('la portada no carrega cap recurs d’un altre servidor', async () => {
+  const html=await readFile(new URL('../index.html',import.meta.url),'utf8');
+  assert(!/<(?:script|img|iframe)[^>]+src=["']https?:|<link[^>]+href=["']https?:/.test(html));
+  for(const file of ['../lib/map.js','../styles.css']) assert(!/https?:\/\/(?!www\.w3\.org\/2000\/svg)|@import/.test(await readFile(new URL(file,import.meta.url),'utf8')));
 });
 test('consentiment invàlid, caducat o inaccessible mai activa analítica', () => {
   const now=1800000000000;
