@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
-import {parseDay,parseTime,distancesFrom,notRunning,candidateDecision,createTownResolver,mergeCandidates,sameRace,pageWithdrawn} from '../scripts/sync/core.mjs';
+import {clean,parseDay,parseTime,distancesFrom,notRunning,candidateDecision,createTownResolver,mergeCandidates,mergeRouteLinks,sameRace,pageWithdrawn} from '../scripts/sync/core.mjs';
 import {cronoEdition,sportDetail,multiDetail} from '../scripts/sync/parsers.mjs';
 import {discover,seedLinks,SOURCE_DEFINITIONS} from '../scripts/sync/sources.mjs';
 import {createClient} from '../scripts/sync/http.mjs';
@@ -226,6 +226,25 @@ test('una cursa amb la fitxa retirada s’amaga al tercer dia i torna quan es re
  assert.equal(moved.data.races.length,seeded.races.length);
  assert.equal(get(moved).url,url);
  assert.deepEqual(get(moved).sources.map(s=>s.url),[url]);
+});
+test('els textos amb entitats HTML es netegen sense comptar com a canvi',()=>{
+ assert.equal(clean('Passeig de l&#039;Albereda'),"Passeig de l'Albereda");
+ assert.equal(clean('Passeig de l&amp;#039;Albereda &amp; port'),"Passeig de l'Albereda & port");
+ assert.equal(clean('Pla&ccedil;a &Agrave; &desconegut;'),'Plaça À &desconegut;');
+ const seeded=structuredClone(catalog),target=seeded.races.find(r=>r.id===race.id);
+ const url='https://inscripciones.cronorunner.com/evento/prova';
+ Object.assign(target,{verification:'automatic',location:'Carrer de l&#039;Horta',url,sources:[{label:'Cronorunner',url}]});
+ const first=mergeCandidates(seeded,[{...observation,url,location:clean('Carrer de l&#039;Horta')}],day,stamp);
+ first.data.races.find(r=>r.id===race.id).automation.observations['cronorunner '+url].location='Carrer de l&#039;Horta';
+ const next=mergeCandidates(first.data,[{...observation,url,location:clean('Carrer de l&#039;Horta')}],day,stamp);
+ assert.deepEqual(next.changes,[]);
+ assert(!JSON.stringify(next.data).includes('&#039;'));
+});
+test('un recorregut que obri una pàgina del PDF no es duplica',()=>{
+ const target={id:'x',name:'X',date:'2027-01-10',routes:[{url:'https://example.org/reglament.pdf#page=5'}]};
+ const link={url:'https://example.org/reglament.pdf',label:'Recorregut 2027 5 km',kind:'pdf',years:['2027'],marked:true,sourceUrl:'https://example.org/'};
+ assert.deepEqual(mergeRouteLinks(target,{date:'2027-01-10',distances:[5],routeLinks:[link]}),[]);
+ assert.equal(target.routes.length,1);
 });
 test('una cursa amb un altre enllaç vigent no s’amaga',()=>{
  const seeded=structuredClone(catalog),target=seeded.races.find(r=>r.id===race.id);

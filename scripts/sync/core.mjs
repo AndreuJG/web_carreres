@@ -2,7 +2,14 @@ import {provinceMunicipality} from '../../lib/municipalities.js';
 import { createHash } from 'node:crypto';
 import { normalize, distanceKm, oneYearAfter } from '../../lib/races.js';
 
-export const clean = value => String(value ?? '').replace(/\\u([0-9a-f]{4})/gi, (_, hex) => String.fromCharCode(parseInt(hex, 16))).replace(/\s+/g, ' ').trim();
+// Some sources publish text escaped for HTML, at times twice («l&amp;#039;Albereda»).
+const ENTITIES = {quot: '"', apos: "'", lt: '<', gt: '>', nbsp: ' ', rsquo: '’', lsquo: '‘', ldquo: '“', rdquo: '”', ndash: '–', mdash: '—', middot: '·', ordm: 'º', ordf: 'ª', agrave: 'à', egrave: 'è', eacute: 'é', iacute: 'í', iuml: 'ï', oacute: 'ó', ograve: 'ò', uacute: 'ú', uuml: 'ü', aacute: 'á', ccedil: 'ç', ntilde: 'ñ'};
+export const decodeEntities = value => value.replace(/&amp;/gi, '&').replace(/&(?:#(\d{1,7})|#x([0-9a-f]{1,6})|([a-z]+));/gi, (match, dec, hex, name) => {
+  if (name) return ENTITIES[name] ?? (/^[A-Z]/.test(name) ? ENTITIES[name.toLowerCase()]?.toUpperCase() : undefined) ?? match;
+  const code = dec ? Number(dec) : parseInt(hex, 16);
+  return code > 0 && code <= 0x10ffff ? String.fromCodePoint(code) : match;
+});
+export const clean = value => decodeEntities(String(value ?? '')).replace(/\\u([0-9a-f]{4})/gi, (_, hex) => String.fromCharCode(parseInt(hex, 16))).replace(/\s+/g, ' ').trim();
 export const norm = value => normalize(clean(value)).replace(/[^a-z0-9]+/g, ' ').trim();
 export function canonical(value) {
   const url = new URL(value);
@@ -89,9 +96,9 @@ export function mergeRouteLinks(race, candidate) {
   const pending = [];
   const edition = Number(candidate.date.slice(0, 4));
   if (Number(race.date.slice(0, 4)) !== edition) return pending;
-  const routes = new Map((race.routes || []).map(route => [route.url, route]));
+  const routes = new Map((race.routes || []).map(route => [route.url.replace(/#.*$/, ''), route]));
   for (const link of candidate.routeLinks || []) {
-    if (routes.has(link.url)) continue;
+    if (routes.has(link.url.replace(/#.*$/, ''))) continue;
     const distances = distancesFrom(link.label);
     const matching = candidate.distances.filter(km => distances.some(distance => Math.abs(distance - km) < 0.15));
     const km = matching.length === 1 && distances.length === 1 ? matching[0]
@@ -100,7 +107,7 @@ export function mergeRouteLinks(race, candidate) {
     const direct = ['gpx', 'tcx', 'fit'].includes(link.kind);
     if (km !== null && link.marked && (direct || link.kind === 'wikiloc' || link.kind === 'pdf')
         && editionMatches) {
-      routes.set(link.url, {
+      routes.set(link.url.replace(/#.*$/, ''), {
         url: link.url, sourceUrl: link.sourceUrl, source: 'convocatòria', kind: link.kind,
         year: edition, modality: `${String(km).replace('.', ',')} km`
       });
@@ -134,6 +141,11 @@ export function pageWithdrawn(error, item, discovery) {
 export function mergeCandidates(data, candidates, today, checkedAt, withdrawnUrls = []) {
   const next=structuredClone(data), changes=[], pending=[], routePending=[];
   const gone=new Set(withdrawnUrls.map(canonical)), confirmed=new Set();
+  // Older readings kept HTML entities; clean both sides so that they do not look like a change.
+  for(const race of next.races) {
+    race.location=clean(race.location);
+    for(const reading of Object.values(race.automation?.observations||{}))if(reading.location)reading.location=clean(reading.location);
+  }
   // Labels shown to readers must name the source, not its internal identifier.
   const sourceName=id=>next.sources?.find(s=>s.id===id)?.name||id;
   for (const candidate of candidates) {

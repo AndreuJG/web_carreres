@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { madridToday, oneYearAfter, distanceKm, selectRaces, makeCalendar, matchesDistance } from '../lib/races.js';
+import { madridToday, oneYearAfter, distanceKm, selectRaces, makeCalendar, startPlace, matchesDistance } from '../lib/races.js';
 
 const origin = { lat: 39.402, lon: -0.403 };
 const fixture = { id: 'test', name: 'Carrera d’Alcàsser', town: 'Alcàsser', date: '2027-01-10', time: null, lat: 39.368, lon: -0.444, distances: [5, 10], type: 'popular', sourceIds: ['cronorunner'], location: 'Plaça del Castell', note: 'Hora pendent.', url: 'https://example.org/' };
@@ -36,12 +36,25 @@ test('les variants d’una carrera coincideixen amb més d’un filtre', () => {
   assert(matchesDistance([21.0975], 'half'));
   assert(matchesDistance([42.195], 'marathon'));
 });
-test('el calendari usa dies complets, límits exclusius, escapament i plegat UTF-8', () => {
-  const calendar = makeCalendar([{ ...fixture, date: '2026-12-31', name: 'Una carrera, solidària; de prova', note: 'À'.repeat(100) + '\nSegona línia' }], new Date('2026-11-08T12:00:00Z'));
+test('el calendari sense hora usa dies complets, límits exclusius, escapament i plegat UTF-8', () => {
+  const calendar = makeCalendar([{ ...fixture, time: null, date: '2026-12-31', name: 'Una carrera, solidària; de prova', note: 'À'.repeat(100) + '\nSegona línia' }], new Date('2026-11-08T12:00:00Z'));
   assert(calendar.includes('DTSTART;VALUE=DATE:20261231\r\nDTEND;VALUE=DATE:20270101'));
   assert(calendar.includes('Una carrera\\, solidària\\; de prova'));
   assert.equal((calendar.match(/BEGIN:VEVENT/g) || []).length, 1);
   assert(calendar.split('\r\n').every(line => new TextEncoder().encode(line).length <= 75));
+});
+test('el calendari comença a l’hora de Madrid, també en horari d’estiu i en passar de mitjanit', () => {
+  const winter = makeCalendar([{ ...fixture, date: '2027-01-10', time: '08:15' }]);
+  assert(winter.includes('DTSTART:20270110T071500Z\r\nDTEND:20270110T091500Z'));
+  const summer = makeCalendar([{ ...fixture, date: '2027-09-25', time: '22:30' }]);
+  assert(summer.includes('DTSTART:20270925T203000Z\r\nDTEND:20270925T223000Z'));
+  assert(!summer.includes('VALUE=DATE'));
+});
+test('el lloc d’eixida és l’adreça publicada o, si no se sap, el poble', () => {
+  const place = (location, town) => startPlace({location, town});
+  assert.equal(place('Plaça Major', 'Rocafort'), 'Plaça Major, Rocafort');
+  assert.equal(place('Canals; consulta l’eixida en la convocatòria', 'Canals'), 'Canals');
+  assert.equal(place('Carrer Major (junt al parc)', 'Silla'), 'Carrer Major, Silla');
 });
 test('el catàleg revisat conté 46 cites futures, amb exclusió automàtica posterior', async () => {
   const data = JSON.parse(await readFile(new URL('./fixtures/catalog-2026-11-08.json', import.meta.url), 'utf8'));

@@ -581,7 +581,7 @@
             "distances": [
               6
             ],
-            "location": "Passeig de l&#039;Albereda",
+            "location": "Passeig de l'Albereda",
             "checkedAt": "2026-11-21T15:51:24.978Z"
           },
           "runcancer": {
@@ -969,7 +969,7 @@
             "distances": [
               5
             ],
-            "location": "Passeig de l&#039;Albereda",
+            "location": "Passeig de l'Albereda",
             "checkedAt": "2026-12-04T09:27:16.257Z"
           },
           "fdm": {
@@ -1031,7 +1031,7 @@
               0.6,
               1.2
             ],
-            "location": "Passeig de l&#039;Albereda 47a",
+            "location": "Passeig de l'Albereda 47a",
             "checkedAt": "2026-12-04T09:27:16.257Z"
           },
           "fdm": {
@@ -1997,7 +1997,7 @@
       "town": "Canals",
       "lat": 38.96251,
       "lon": -0.58443,
-      "location": "Canals; consulta l’eixida en la convocatòria",
+      "location": "Avinguda de Vicent Ferri",
       "distances": [
         3.3
       ],
@@ -2038,7 +2038,7 @@
       "town": "Requena",
       "lat": 39.48834,
       "lon": -1.10044,
-      "location": "Requena",
+      "location": "Avinguda de l’Arrabal (porta del Mercat)",
       "distances": [
         4.7
       ],
@@ -2123,7 +2123,7 @@
       "town": "Barx",
       "lat": 39.013,
       "lon": -0.3,
-      "location": "Barx; consulta el punt d’eixida en la convocatòria",
+      "location": "Carrer de Gandia",
       "distances": [
         11,
         21
@@ -2182,7 +2182,7 @@
       "town": "Carcaixent",
       "lat": 39.1218,
       "lon": -0.44812,
-      "location": "Carcaixent; consulta l’eixida en la convocatòria",
+      "location": "El Passeig",
       "distances": [
         5
       ],
@@ -2224,7 +2224,7 @@
       "town": "Monserrat",
       "lat": 39.36667,
       "lon": -0.6,
-      "location": "Monserrat; consulta l’eixida en la convocatòria",
+      "location": "Plaça de la Constitució",
       "distances": [
         4.5
       ],
@@ -2261,7 +2261,7 @@
           "kind": "pdf",
           "year": 2026,
           "modality": "4,5 km",
-          "url": "https://inscripciones.cronorunner.com/api/events/editions/134/regulation",
+          "url": "https://inscripciones.cronorunner.com/api/events/editions/134/regulation#page=1",
           "sourceUrl": "https://inscripciones.cronorunner.com/evento/x-sant-silvestre-de-montserrat-2026",
           "source": "organització"
         }
@@ -2323,7 +2323,7 @@
       "town": "Albuixech",
       "lat": 39.55,
       "lon": -0.31667,
-      "location": "Albuixech",
+      "location": "Avinguda de la Mare de Déu d’Albuixech (cantó amb el carrer del Matadero)",
       "distances": [
         5
       ],
@@ -2353,7 +2353,10 @@
             "location": "Albuixech",
             "checkedAt": "2026-12-25T12:18:16.376Z"
           }
-        }
+        },
+        "lockedFields": [
+          "location"
+        ]
       }
     },
     {
@@ -2364,7 +2367,7 @@
       "town": "Carlet",
       "lat": 39.2266,
       "lon": -0.52142,
-      "location": "Carlet; consulta l’eixida en la convocatòria",
+      "location": "Plaça de Salvador Giner",
       "distances": [
         5
       ],
@@ -2405,7 +2408,7 @@
       "town": "Rocafort",
       "lat": 39.53333,
       "lon": -0.4,
-      "location": "Rocafort; consulta l’eixida en la convocatòria",
+      "location": "Plaça Major",
       "distances": [
         4.75
       ],
@@ -2463,7 +2466,7 @@
       "town": "Torrent",
       "lat": 39.43705,
       "lon": -0.46546,
-      "location": "Torrent; consulta l’eixida en la convocatòria",
+      "location": "Carrer de Ramón y Cajal, a l’altura de l’Ajuntament",
       "distances": [
         3.08
       ],
@@ -2500,7 +2503,7 @@
           "kind": "pdf",
           "year": 2026,
           "modality": "3,08 km",
-          "url": "https://inscripciones.cronorunner.com/api/events/editions/114/regulation",
+          "url": "https://inscripciones.cronorunner.com/api/events/editions/114/regulation#page=5",
           "sourceUrl": "https://inscripciones.cronorunner.com/evento/xvii-san-silvetre-solidaria-ciutat-de-torrent",
           "source": "organització"
         }
@@ -2574,10 +2577,10 @@
       "verifiedAt": "2026-11-08",
       "routes": [
         {
-          "kind": "map",
+          "kind": "pdf",
           "year": 2026,
           "modality": "5 km",
-          "url": "https://www.fdmvalencia.es/es/eventos/san-silvestre-valencia-2026/",
+          "url": "https://www.fdmvalencia.es/wp-content/uploads/2026/12/reglamento_san_silvestre_2026.pdf#page=1",
           "sourceUrl": "https://www.fdmvalencia.es/es/eventos/san-silvestre-valencia-2026/",
           "source": "organització"
         }
@@ -2591,7 +2594,7 @@
       "town": "Albalat de la Ribera",
       "lat": 39.2,
       "lon": -0.38333,
-      "location": "Albalat de la Ribera; consulta l’eixida en la convocatòria",
+      "location": "Plaça de la Cort",
       "distances": [
         0.3,
         0.8,
@@ -2636,7 +2639,7 @@
       "town": "Alginet",
       "lat": 39.26667,
       "lon": -0.46667,
-      "location": "Alginet; consulta l’eixida en la convocatòria",
+      "location": "Plaça de la Constitució",
       "distances": [
         5
       ],
@@ -2677,7 +2680,7 @@
       "town": "Xeraco",
       "lat": 39.034,
       "lon": -0.216,
-      "location": "Xeraco; consulta el punt d’eixida en la convocatòria",
+      "location": "Ronda de Bruguieres",
       "distances": [
         7,
         15
@@ -2729,7 +2732,7 @@
       "town": "Canals",
       "lat": 38.96251,
       "lon": -0.58443,
-      "location": "Canals; consulta el punt d’eixida en la convocatòria",
+      "location": "Club de Tennis de Canals",
       "distances": [
         12,
         20.5,
@@ -2773,7 +2776,8 @@
           }
         },
         "lockedFields": [
-          "distances"
+          "distances",
+          "location"
         ]
       },
       "routes": [
@@ -2866,7 +2870,7 @@
             "distances": [
               10
             ],
-            "location": "Passeig de l&#039;Albereda",
+            "location": "Passeig de l'Albereda",
             "checkedAt": "2026-12-25T12:18:16.376Z"
           },
           "vcr https://valenciaciudaddelrunning.com/evento/5k-vamos": {
@@ -2875,7 +2879,7 @@
             "distances": [
               5
             ],
-            "location": "Passeig de l&#039;Albereda",
+            "location": "Passeig de l'Albereda",
             "checkedAt": "2026-12-25T12:18:16.376Z"
           },
           "fdm https://fdmvalencia.es/eventos/10k-valencia-ibercaja-by-kiprun-2027-5k-valencia-ibercaja-2027": {
@@ -2898,7 +2902,7 @@
           "kind": "pdf",
           "year": 2026,
           "modality": "10 km",
-          "url": "https://10kvalencia.com/wp-content/uploads/2026/01/Datos-2026.pdf",
+          "url": "https://10kvalencia.com/wp-content/uploads/2026/01/Datos-2026.pdf#page=2",
           "sourceUrl": "https://10kvalencia.com/wp-content/uploads/2026/01/Datos-2026.pdf",
           "source": "organització"
         },
@@ -2971,7 +2975,7 @@
       "town": "Museros",
       "lat": 39.56667,
       "lon": -0.35,
-      "location": "Museros; consulta l’eixida en la convocatòria",
+      "location": "Ajuntament de Museros",
       "distances": [
         5
       ],
@@ -3008,7 +3012,7 @@
           "kind": "pdf",
           "year": 2027,
           "modality": "5 km (2 voltes)",
-          "url": "https://inscripciones.cronorunner.com/api/events/editions/113/regulation",
+          "url": "https://inscripciones.cronorunner.com/api/events/editions/113/regulation#page=5",
           "sourceUrl": "https://inscripciones.cronorunner.com/evento/sant-roquense-2027",
           "source": "organització"
         }
@@ -3022,7 +3026,7 @@
       "town": "Catarroja",
       "lat": 39.402,
       "lon": -0.403,
-      "location": "Catarroja; consulta l’eixida en la convocatòria",
+      "location": "Avinguda de la Rambleta, 69",
       "distances": [
         5.8
       ],
@@ -3063,7 +3067,7 @@
       "town": "València",
       "lat": 39.47,
       "lon": -0.376,
-      "location": "València; consulta l’eixida en la convocatòria",
+      "location": "Avinguda de les Tres Creus",
       "distances": [
         5
       ],
@@ -3118,7 +3122,7 @@
           "kind": "map",
           "year": 2027,
           "modality": "5 km",
-          "url": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xxviii-carrera-popular-galapagos-3f-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
+          "url": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xxviii-carrera-popular-galapagos-3f-circuit-de-carreres-caixa-popular-ciutat-de-valencia/#:~:text=Recorrido%20de%20la%20carrera",
           "sourceUrl": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xxviii-carrera-popular-galapagos-3f-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
           "source": "organització"
         }
@@ -3184,7 +3188,7 @@
       "town": "Vilamarxant",
       "lat": 39.56916,
       "lon": -0.62453,
-      "location": "Vilamarxant; consulta l’eixida en la convocatòria",
+      "location": "Camp de futbol, avinguda del Poliesportiu",
       "distances": [
         8,
         14,
@@ -3307,7 +3311,7 @@
       "town": "Turís",
       "lat": 39.38333,
       "lon": -0.7,
-      "location": "Turís; consulta l’eixida en la convocatòria",
+      "location": "Plaça de Vicent Ribes",
       "distances": [
         0.6,
         1,
@@ -3356,7 +3360,7 @@
       "town": "València",
       "lat": 39.47,
       "lon": -0.376,
-      "location": "València; consulta l’eixida en la convocatòria",
+      "location": "Avinguda de França, 60",
       "distances": [
         5
       ],
@@ -3411,7 +3415,7 @@
           "kind": "map",
           "year": 2027,
           "modality": "5 km",
-          "url": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xii-carrera-never-stop-running-nunca-te-rindas-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
+          "url": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xii-carrera-never-stop-running-nunca-te-rindas-circuit-de-carreres-caixa-popular-ciutat-de-valencia/#:~:text=Recorrido%20de%20la%20carrera",
           "sourceUrl": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xii-carrera-never-stop-running-nunca-te-rindas-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
           "source": "organització"
         }
@@ -3468,7 +3472,7 @@
       "town": "Alzira",
       "lat": 39.151,
       "lon": -0.435,
-      "location": "Alzira; consulta l’eixida en la plataforma",
+      "location": "Avinguda del Parc, 23",
       "distances": [
         21.0975
       ],
@@ -3508,7 +3512,7 @@
       "town": "Fortaleny",
       "lat": 39.18333,
       "lon": -0.3,
-      "location": "Fortaleny; consulta l’eixida en la convocatòria",
+      "location": "Avinguda del País Valencià",
       "distances": [
         8
       ],
@@ -3550,7 +3554,7 @@
       "town": "Xàtiva",
       "lat": 38.99,
       "lon": -0.518,
-      "location": "Xàtiva; consulta el punt d’eixida en la convocatòria",
+      "location": "Albereda de Jaume I",
       "distances": [
         10
       ],
@@ -3607,7 +3611,7 @@
       "town": "Llosa de Ranes",
       "lat": 39.02163,
       "lon": -0.53803,
-      "location": "Llosa de Ranes (la)",
+      "location": "Pavelló municipal, avinguda de la Constitució, 95",
       "distances": [
         13,
         20,
@@ -3641,7 +3645,10 @@
             "location": "Llosa de Ranes (la)",
             "checkedAt": "2026-12-25T12:18:16.376Z"
           }
-        }
+        },
+        "lockedFields": [
+          "location"
+        ]
       },
       "routes": [
         {
@@ -3808,7 +3815,7 @@
       "town": "València",
       "lat": 39.47,
       "lon": -0.376,
-      "location": "València; consulta l’eixida en la convocatòria",
+      "location": "Avinguda d’Aragó, 15",
       "distances": [
         5
       ],
@@ -3840,7 +3847,7 @@
             "distances": [
               5
             ],
-            "location": "Avinguda d&#039;Aragó 15",
+            "location": "Avinguda d'Aragó 15",
             "checkedAt": "2026-12-25T12:18:16.376Z"
           },
           "fdm https://fdmvalencia.es/eventos/viii-volta-a-peu-runners-ciutat-de-valencia-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027": {
@@ -3859,7 +3866,7 @@
           "kind": "map",
           "year": 2027,
           "modality": "5 km",
-          "url": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/viii-volta-a-peu-runners-ciutat-de-valencia-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
+          "url": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/viii-volta-a-peu-runners-ciutat-de-valencia-circuit-de-carreres-caixa-popular-ciutat-de-valencia/#:~:text=Recorrido%20de%20la%20carrera",
           "sourceUrl": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/viii-volta-a-peu-runners-ciutat-de-valencia-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
           "source": "organització"
         }
@@ -3918,7 +3925,7 @@
             "distances": [
               10
             ],
-            "location": "Passeig de l&#039;Albereda",
+            "location": "Passeig de l'Albereda",
             "checkedAt": "2026-12-25T12:18:16.376Z"
           },
           "fdm https://fdmvalencia.es/eventos/carrera-10kfem-2027": {
@@ -3987,7 +3994,7 @@
       "town": "Utiel",
       "lat": 39.56667,
       "lon": -1.2,
-      "location": "Utiel; consulta l’eixida en la convocatòria",
+      "location": "Àrea recreativa del Remedio",
       "distances": [
         11,
         20
@@ -4030,7 +4037,7 @@
       "town": "Miramar",
       "lat": 38.95036,
       "lon": -0.14007,
-      "location": "Eixida i meta a Miramar",
+      "location": "Miramar; eixida i meta",
       "distances": [
         5,
         21.097
@@ -4137,7 +4144,7 @@
       "town": "La Font de la Figuera",
       "lat": 38.8,
       "lon": -0.88333,
-      "location": "La Font de la Figuera; consulta l’eixida en la convocatòria",
+      "location": "Plaça Major",
       "distances": [
         11.5,
         20.5
@@ -4309,7 +4316,7 @@
       "town": "València",
       "lat": 39.47,
       "lon": -0.376,
-      "location": "València; consulta l’eixida en la convocatòria",
+      "location": "Avinguda del Mestre Rodrigo, 86",
       "distances": [
         5
       ],
@@ -4360,7 +4367,7 @@
           "kind": "map",
           "year": 2027,
           "modality": "5 km",
-          "url": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/viii-volta-a-peu-per-la-discapacitat-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
+          "url": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/viii-volta-a-peu-per-la-discapacitat-circuit-de-carreres-caixa-popular-ciutat-de-valencia/#:~:text=Recorrido%20de%20la%20carrera",
           "sourceUrl": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/viii-volta-a-peu-per-la-discapacitat-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
           "source": "organització"
         }
@@ -4374,7 +4381,7 @@
       "town": "Chelva",
       "lat": 39.7493,
       "lon": -0.99684,
-      "location": "Chelva",
+      "location": "Plaça Major",
       "distances": [
         10.5,
         16,
@@ -4408,7 +4415,10 @@
             "location": "Chelva",
             "checkedAt": "2026-12-25T12:18:16.376Z"
           }
-        }
+        },
+        "lockedFields": [
+          "location"
+        ]
       }
     },
     {
@@ -4625,7 +4635,7 @@
               7.5,
               15
             ],
-            "location": "Avinguda de I&#039;Enginyer Manuel Soto 14",
+            "location": "Avinguda de I'Enginyer Manuel Soto 14",
             "checkedAt": "2026-12-25T12:18:16.376Z"
           },
           "fdm https://fdmvalencia.es/eventos/15k-y-7-5k-abierta-al-mar-2027": {
@@ -4807,7 +4817,7 @@
       "town": "Alcàsser",
       "lat": 39.368,
       "lon": -0.444,
-      "location": "Alcàsser; consulta l’eixida en la convocatòria",
+      "location": "Poliesportiu d’Alcàsser; meta a la plaça del Castell",
       "distances": [
         21
       ],
@@ -4889,7 +4899,7 @@
       "town": "València",
       "lat": 39.47,
       "lon": -0.376,
-      "location": "València; consulta l’eixida en la convocatòria",
+      "location": "Avinguda del Mestre Rodrigo, 86",
       "distances": [
         5
       ],
@@ -4940,7 +4950,7 @@
           "kind": "map",
           "year": 2027,
           "modality": "5 km",
-          "url": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xii-carrera-jose-antonio-redolat-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
+          "url": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xii-carrera-jose-antonio-redolat-circuit-de-carreres-caixa-popular-ciutat-de-valencia/#:~:text=Recorrido%20de%20la%20carrera",
           "sourceUrl": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xii-carrera-jose-antonio-redolat-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
           "source": "organització"
         }
@@ -5036,7 +5046,7 @@
       "town": "València",
       "lat": 39.47,
       "lon": -0.376,
-      "location": "València; consulta l’eixida en la convocatòria",
+      "location": "Passeig de l’Albereda, 47",
       "distances": [
         5
       ],
@@ -5073,7 +5083,7 @@
           "kind": "map",
           "year": 2027,
           "modality": "5 km",
-          "url": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/ix-carrera-marta-fernandez-de-castro-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
+          "url": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/ix-carrera-marta-fernandez-de-castro-circuit-de-carreres-caixa-popular-ciutat-de-valencia/#:~:text=Recorrido%20de%20la%20carrera",
           "sourceUrl": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/ix-carrera-marta-fernandez-de-castro-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
           "source": "organització"
         }
@@ -5210,7 +5220,7 @@
       "town": "Anna",
       "lat": 39.02029,
       "lon": -0.64621,
-      "location": "Anna",
+      "location": "Albufera d’Anna",
       "distances": [
         9
       ],
@@ -5240,7 +5250,10 @@
             "location": "Anna",
             "checkedAt": "2026-12-25T12:18:16.376Z"
           }
-        }
+        },
+        "lockedFields": [
+          "location"
+        ]
       },
       "routes": [
         {
@@ -5706,7 +5719,7 @@
           "kind": "map",
           "year": 2027,
           "modality": "5 km",
-          "url": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xlix-volta-a-peu-als-barris-de-sant-marcel%c2%b7li-i-sant-isidre-contra-la-violencia-de-genere-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
+          "url": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xlix-volta-a-peu-als-barris-de-sant-marcel%c2%b7li-i-sant-isidre-contra-la-violencia-de-genere-circuit-de-carreres-caixa-popular-ciutat-de-valencia/#:~:text=Recorrido%20de%20la%20carrera",
           "sourceUrl": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xlix-volta-a-peu-als-barris-de-sant-marcel%c2%b7li-i-sant-isidre-contra-la-violencia-de-genere-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
           "source": "organització"
         }
@@ -5761,7 +5774,7 @@
       "town": "València",
       "lat": 39.47,
       "lon": -0.376,
-      "location": "Avinguda de I&#039;Enginyer Manuel Soto 14",
+      "location": "Avinguda de l’Enginyer Manuel Soto, 14",
       "distances": [
         15
       ],
@@ -5793,7 +5806,7 @@
             "distances": [
               15
             ],
-            "location": "Avinguda de I&#039;Enginyer Manuel Soto 14",
+            "location": "Avinguda de I'Enginyer Manuel Soto 14",
             "checkedAt": "2026-12-25T12:18:16.376Z"
           },
           "fdm https://fdmvalencia.es/eventos/15k-nocturna-valencia-gana-energia-2027": {
@@ -5805,7 +5818,10 @@
             "location": null,
             "checkedAt": "2026-12-25T12:18:16.376Z"
           }
-        }
+        },
+        "lockedFields": [
+          "location"
+        ]
       }
     },
     {
@@ -5857,7 +5873,7 @@
       "town": "València",
       "lat": 39.47,
       "lon": -0.376,
-      "location": "València; consulta l’eixida en la convocatòria",
+      "location": "Avinguda del Marqués de Sotelo, 6",
       "distances": [
         5
       ],
@@ -5908,7 +5924,7 @@
           "kind": "map",
           "year": 2027,
           "modality": "5 km",
-          "url": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xvii-volta-a-peu-de-les-falles-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
+          "url": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xvii-volta-a-peu-de-les-falles-circuit-de-carreres-caixa-popular-ciutat-de-valencia/#:~:text=Recorrido%20de%20la%20carrera",
           "sourceUrl": "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xvii-volta-a-peu-de-les-falles-circuit-de-carreres-caixa-popular-ciutat-de-valencia/",
           "source": "organització"
         }
@@ -6004,7 +6020,7 @@
       "town": "València",
       "lat": 39.47,
       "lon": -0.376,
-      "location": "València; consulta l’eixida definitiva",
+      "location": "Avinguda dels Tarongers",
       "distances": [
         21.0975
       ],
@@ -6076,7 +6092,7 @@
       "town": "València",
       "lat": 39.47,
       "lon": -0.376,
-      "location": "València; consulta l’eixida en la convocatòria",
+      "location": "Plaça de la Marató",
       "distances": [
         42
       ],

@@ -2,7 +2,7 @@ import {language, locale, t, localize} from './lib/i18n.js';
 import {method as spanishMethod} from './lib/es-pages.js';
 import {createRaceMap} from './lib/map.js';
 import {municipalities, searchMunicipalities, townName, ofTown} from './lib/municipalities.js';
-import { selectRaces, madridToday, oneYearAfter, weekendOf, matchesDistance, formatDistance, distanceKm, escapeHtml as h, makeCalendar, isHidden, TYPE_LABELS } from './lib/races.js';
+import { selectRaces, madridToday, oneYearAfter, weekendOf, matchesDistance, formatDistance, distanceKm, escapeHtml as h, makeCalendar, startPlace, isHidden, TYPE_LABELS } from './lib/races.js';
 import { loadCatalog, LIVE_CATALOG_URL } from './lib/catalog.js';
 
 const $ = selector => document.querySelector(selector);
@@ -197,8 +197,10 @@ function raceRoutes(race) {
   const items = routes.map(route => {
     const label = route.year < edition ? 'Edició anterior · el recorregut pot haver canviat'
       : route.year === edition ? 'Edició actual' : 'Confirma l’edició amb l’organització';
+    // Some viewers ignore the page in the link, so the label names it too.
+    const page = route.kind === 'pdf' && route.url.match(/#page=(\d+)$/)?.[1];
     return `<li><strong>${h(route.modality)}</strong> <span>${route.year} · ${label}</span>
-      <span class="route-links"><a href="${h(route.url)}" target="_blank" rel="noopener noreferrer">${formats[route.kind]} ↗</a>
+      <span class="route-links"><a href="${h(route.url)}" target="_blank" rel="noopener noreferrer">${formats[route.kind]}${page ? ` (pàg. ${page})` : ''} ↗</a>
       <a href="${h(route.sourceUrl)}" target="_blank" rel="noopener noreferrer">Font de ${h(route.source)} ↗</a></span></li>`;
   });
   const guide = routes.some(route => ['gpx', 'tcx', 'fit', 'wikiloc'].includes(route.kind))
@@ -207,11 +209,10 @@ function raceRoutes(race) {
 }
 
 const icon = path => `<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="${path}"/></svg>`;
-// The published start when there is one; otherwise the town.
 function directionsUrl(race) {
-  const place = race.location.split(';')[0].trim();
-  const destination = place.includes(race.town) || race.town.includes(place) ? place : `${place}, ${race.town}`;
-  return `https://www.google.com/maps/dir/?${new URLSearchParams({api: '1', destination: `${destination}, València`})}`;
+  const place = startPlace(race);
+  const destination = race.town === 'València' && place.endsWith('València') ? place : `${place}, València`;
+  return `https://www.google.com/maps/dir/?${new URLSearchParams({api: '1', destination})}`;
 }
 
 function raceDetails(id, show = true) {
@@ -224,12 +225,12 @@ function raceDetails(id, show = true) {
   openDialog(`<p class="sheet-date">${h(day)}${race.time ? `, ${race.time}` : ' · Hora pendent de confirmar'}</p>
     <h2 id="dialog-title" translate="no">${h(race.name)}</h2>
     <p class="sheet-place" translate="no">${near}</p><p class="sheet-facts"><strong translate="no">${distanceLabel(race)} km</strong> · ${TYPE_LABELS[race.type]}</p>
-    <div class="sheet-actions"><button data-save="${h(race.id)}" aria-pressed="${isSaved}">${heart}${isSaved ? 'Guardada' : 'Guardar'}</button><button data-calendar="${h(race.id)}">${icon('M4 6h16v14H4zM4 10h16M8 3v5M16 3v5')}Calendari</button><button data-share="${h(race.id)}">${icon('M12 15V4M8 8l4-4 4 4M5 13v7h14v-7')}Compartir</button><a href="${h(directionsUrl(race))}" target="_blank" rel="noopener noreferrer">${icon('M12 21s7-6.200 7-11.500a7 7 0 0 0-14 0C5 14.800 12 21 12 21zM12 7.500v4')}Arribar-hi</a></div>
+    <div class="sheet-actions"><button data-save="${h(race.id)}" aria-pressed="${isSaved}">${heart}${isSaved ? 'Guardada' : 'Guardar'}</button><button data-calendar="${h(race.id)}">${icon('M4 6h16v14H4zM4 10h16M8 3v5M16 3v5')}Calendari</button><button data-share="${h(race.id)}">${icon('M12 15V4M8 8l4-4 4 4M5 13v7h14v-7')}Compartir</button><a href="${h(directionsUrl(race))}" target="_blank" rel="noopener noreferrer">${icon('M12 21s7-6.200 7-11.500a7 7 0 0 0-14 0C5 14.800 12 21 12 21zM12 7.500v4')}Com arribar</a></div>
     ${race.automaticNote ? `<p class="review-summary" translate="no">${h(race.automaticNote)}</p>` : ''}
     ${raceRoutes(race)}
     <h3>Eixida</h3><p>${h(race.location)}</p>
     <h3>Fonts d’esta convocatòria</h3><ul class="source-links">${race.sources.map(source => `<li><a href="${h(source.url)}" target="_blank" rel="noopener noreferrer">${h(source.label)} ↗</a></li>`).join('')}</ul>
-    <details class="sheet-notes"><summary>Notes i revisió</summary><p translate="no">${language === 'es' ? '<small>Notas del catálogo (idioma original):</small><br>' : ''}${h(race.note)}</p><p>${race.verification === 'automatic' ? 'Incorporada automàticament' : 'Revisada manualment'} el ${h(longDate(race.verifiedAt))}.${race.automation?.checkedAt ? ` Última consulta automàtica: ${h(checkedDate(race.automation.checkedAt))}.` : ''} Confirma les condicions i els dorsals disponibles a la font.</p><p>El fitxer de calendari guarda el dia complet; els horaris publicats apareixen en la descripció.</p></details>
+    <details class="sheet-notes"><summary>Notes i revisió</summary><p translate="no">${language === 'es' ? '<small>Notas del catálogo (idioma original):</small><br>' : ''}${h(race.note)}</p><p>${race.verification === 'automatic' ? 'Incorporada automàticament' : 'Revisada manualment'} el ${h(longDate(race.verifiedAt))}.${race.automation?.checkedAt ? ` Última consulta automàtica: ${h(checkedDate(race.automation.checkedAt))}.` : ''} Confirma les condicions i els dorsals disponibles a la font.</p><p>El fitxer de calendari comença a la primera hora publicada i dura dues hores orientatives. Si no hi ha hora, ocupa el dia complet.</p></details>
     <div class="sheet-main"><a class="primary-button" href="${h(race.url)}" target="_blank" rel="noopener noreferrer">Veure la convocatòria oficial</a></div>`, id, show);
 }
 
@@ -263,7 +264,7 @@ function showSources() {
 
 function showMethod() {
   if (!data) return;
-  openDialog(`<h2 id="dialog-title">A prop, i encara per córrer.</h2><p>Una selecció de carreres a peu amb convocatòria publicada. No és un calendari exhaustiu de totes les proves de la província.</p><h3>Què vol dir «a prop»?</h3><p>Carreres amb convocatòria publicada als municipis de la província de València. Pots veure tota la província o aplicar un radi des del poble que tries. El radi es calcula en línia recta entre centres aproximats de poblacions amb la fórmula de Haversine. La llista inclou els 266 municipis i les coordenades provenen de GeoNames (CC BY 4.0). El poble i el radi es recorden en este navegador.</p><h3>Quin període cobrim?</h3><p>Des de demà fins a un any després de hui, segons l’hora d’Europe/Madrid. Excloem tot el dia actual per a no mostrar proves que ja hagen acabat. El límit es mou cada dia.</p><h3>Com es revisen les dades?</h3><p>La selecció de partida es va revisar manualment el ${h(longDate(data.manualReviewAt || data.updatedAt))}. Consultem diàriament els calendaris i les fitxes per a incorporar convocatòries i detectar canvis. Les dates passades s’oculten automàticament. Si una font falla o una dada és ambigua, conservem les dades bones i deixem el cas pendent. No s’han inventat dates de 2027 a partir d’edicions anteriors.</p><p>Els esdeveniments amb diverses distàncies compten com una cita. Incloem ruta, trail i proves infantils identificades com a tals. Mostrem les distàncies de carrera, excloent marxes, triatlons, natació i competicions híbrides amb obstacles. Els abonaments de circuit no compten com una carrera addicional. Les hores desconegudes es marquen com a pendents. Els ajustos manuals de reglament es conserven davant de xifres arrodonides del calendari.</p><h3>I les carreres guardades?</h3><p>Es guarden només en este navegador, sense compte ni servidor. Pots exportar les carreres visibles a un fitxer .ics. Es creen esdeveniments de dia complet per a evitar confusions entre modalitats i horaris.</p>`);
+  openDialog(`<h2 id="dialog-title">A prop, i encara per córrer.</h2><p>Una selecció de carreres a peu amb convocatòria publicada. No és un calendari exhaustiu de totes les proves de la província.</p><h3>Què vol dir «a prop»?</h3><p>Carreres amb convocatòria publicada als municipis de la província de València. Pots veure tota la província o aplicar un radi des del poble que tries. El radi es calcula en línia recta entre centres aproximats de poblacions amb la fórmula de Haversine. La llista inclou els 266 municipis i les coordenades provenen de GeoNames (CC BY 4.0). El poble i el radi es recorden en este navegador.</p><h3>Quin període cobrim?</h3><p>Des de demà fins a un any després de hui, segons l’hora d’Europe/Madrid. Excloem tot el dia actual per a no mostrar proves que ja hagen acabat. El límit es mou cada dia.</p><h3>Com es revisen les dades?</h3><p>La selecció de partida es va revisar manualment el ${h(longDate(data.manualReviewAt || data.updatedAt))}. Consultem diàriament els calendaris i les fitxes per a incorporar convocatòries i detectar canvis. Les dates passades s’oculten automàticament. Si una font falla o una dada és ambigua, conservem les dades bones i deixem el cas pendent. No s’han inventat dates de 2027 a partir d’edicions anteriors.</p><p>Els esdeveniments amb diverses distàncies compten com una cita. Incloem ruta, trail i proves infantils identificades com a tals. Mostrem les distàncies de carrera, excloent marxes, triatlons, natació i competicions híbrides amb obstacles. Els abonaments de circuit no compten com una carrera addicional. Les hores desconegudes es marquen com a pendents. Els ajustos manuals de reglament es conserven davant de xifres arrodonides del calendari.</p><h3>I les carreres guardades?</h3><p>Es guarden només en este navegador, sense compte ni servidor. Pots exportar les carreres visibles a un fitxer .ics. Cada esdeveniment comença a la primera hora publicada i dura dues hores orientatives; si encara no hi ha hora, ocupa el dia complet.</p>`);
 }
 
 function downloadCalendar(races) {
@@ -274,7 +275,7 @@ function downloadCalendar(races) {
   link.download = races.length === 1 ? `${races[0].id}.ics` : 'carreres-a-prop.ics';
   document.body.append(link); link.click(); link.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
-  toast('Calendari descarregat · esdeveniments de dia complet');
+  toast('Calendari descarregat · comprova l’hora de la teua modalitat');
 }
 
 document.addEventListener('click', event => {
@@ -313,6 +314,9 @@ function openOrigins(query) {
   originOptions.innerHTML = towns.map(town => `<li role="option" translate="no" id="origin-${town.id}" data-town="${town.id}" aria-selected="${town.id === current}">${h(townName(town))}</li>`).join('')
     || `<li class="town-empty" role="presentation">${t('Cap municipi amb este nom')}</li>`;
   originOptions.hidden = false;
+  // The town can sit near the right edge: shift the list so that it stays on screen.
+  originOptions.style.left = '0px';
+  originOptions.style.left = `${Math.min(0, document.documentElement.clientWidth - 20 - originOptions.getBoundingClientRect().right)}px`;
   originSearch.setAttribute('aria-expanded', 'true');
   originOptions.scrollTop = 0;
   originActive = -1;

@@ -41,7 +41,7 @@ npm test
 
 **Convocatòries:** només edicions amb data publicada en una font primària o en la plataforma de la prova. No extrapolem l’any següent. Les cites amb diverses distàncies apareixen una vegada; els filtres comproven totes les variants. Incloem ruta, trail i proves infantils independents; s’exclouen triatlons, natació, ciclisme, caminades i competicions híbrides/OCR. Els abonaments de circuit no són carreres addicionals. Una data publicada no implica que queden dorsals.
 
-**Calendari descarregat:** esdeveniments de dia complet amb els horaris en la descripció. Això evita assignar un horari incorrecte quan un mateix esdeveniment té diferents modalitats. El fitxer és una còpia estàtica; no rep ajornaments automàticament.
+**Calendari descarregat:** cada esdeveniment comença a la primera hora publicada i dura dues hores orientatives; els horaris de les modalitats apareixen en la descripció. Sense hora publicada, ocupa el dia complet. El fitxer és una còpia estàtica; no rep ajornaments automàticament.
 
 ## Fonts i estat de la recerca
 
