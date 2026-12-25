@@ -1,13 +1,4 @@
 {
-  "catalog": "9f7c72d6b9e02f8553b533996de573d93c0b8717",
-  "lastSentDay": "2026-12-24",
-  "pending": {
-    "catalog": "9852cba550e1b758966a797b214c38c740610383",
-    "parts": [
-      {
-        "text": "<b>Novetats de Córrer a prop · 25/12/2026</b>\n\n<b>Canvi</b> · <a href=\"https://inscripciones.cronorunner.com/evento/xxv-volta-a-peu-pel-xuquer-riola\">XXV Volta a peu pel xúquer - Riola</a>\nRiola · Hora: 09:00 → 20:00\nFont: Cronorunner\n\n<b>Estat de l’actualització</b>\n\nConsulta parcial\n25/12/26 10:27 · hora de València\nFonts amb incidències · Multiesport (3 incidències; 43 fitxes llegides), Fundació Esportiva Municipal (12 incidències; 9 fitxes llegides)\n\n<a href=\"https://carreresprop.vercel.app/\">Consulta l’agenda</a>",
-        "messageId": 42
-      }
-    ]
-  }
+  "catalog": "9852cba550e1b758966a797b214c38c740610383",
+  "lastSentDay": "2026-12-25"
 }
