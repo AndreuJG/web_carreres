@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-25T09:27:24.339Z",
+  "checkedAt": "2026-12-25T10:59:19.358Z",
   "today": "2026-12-25",
   "status": "partial",
   "window": {
@@ -9,16 +9,7 @@
     "province": "46",
     "radiusKm": null
   },
-  "changes": [
-    {
-      "kind": "updated",
-      "id": "auto-cronorunner-490e79040205",
-      "fields": [
-        "time"
-      ],
-      "source": "cronorunner"
-    }
-  ],
+  "changes": [],
   "pending": [
     {
       "name": "VIII Trail Kids 3 Pics Vilamarxant",
@@ -291,6 +282,26 @@
       ]
     },
     {
+      "name": "Volta a Peu València 2027",
+      "reason": "Distància de carrera sense confirmar",
+      "sources": [
+        {
+          "label": "fdm",
+          "url": "https://www.fdmvalencia.es/eventos/volta-a-peu-valencia-2027/"
+        }
+      ]
+    },
+    {
+      "name": "Mini Maratón València MSC 2027",
+      "reason": "Distància de carrera sense confirmar",
+      "sources": [
+        {
+          "label": "fdm",
+          "url": "https://www.fdmvalencia.es/eventos/mini-maraton-valencia-msc-2027/"
+        }
+      ]
+    },
+    {
       "name": "X SAN SILVESTRE DE CULLERA",
       "reason": "Distància de carrera sense confirmar",
       "sources": [
@@ -361,12 +372,13 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-25T09:27:24.339Z",
+      "checkedAt": "2026-12-25T10:59:19.358Z",
       "status": "ok",
       "catalogEntries": 75,
       "read": 86,
       "eligible": 20,
       "errors": [],
+      "withdrawn": [],
       "decisions": [
         {
           "url": "https://inscripciones.cronorunner.com/evento/xli-10k-volta-a-peu-port-de-catarroja",
@@ -1322,12 +1334,13 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-25T09:27:24.339Z",
+      "checkedAt": "2026-12-25T10:59:19.358Z",
       "status": "ok",
       "catalogEntries": 27,
       "read": 23,
       "eligible": 14,
       "errors": [],
+      "withdrawn": [],
       "decisions": [
         {
           "url": "https://sportmaniacs.com/es/races/xi-trail-navarres",
@@ -1676,12 +1689,13 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-25T09:27:24.339Z",
+      "checkedAt": "2026-12-25T10:59:19.358Z",
       "status": "ok",
       "catalogEntries": 19,
       "read": 18,
       "eligible": 3,
       "errors": [],
+      "withdrawn": [],
       "decisions": [
         {
           "url": "https://www.runatica.com/event/xxxvii-cross-escolar-alzira-2026",
@@ -1943,23 +1957,32 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-25T09:27:24.339Z",
+      "checkedAt": "2026-12-25T10:59:19.358Z",
       "status": "partial",
       "catalogEntries": 39,
-      "read": 43,
+      "read": 42,
       "eligible": 20,
       "errors": [
         {
+          "url": "https://multiesport.es/event/apiarium-reconco-trail-domingo-2/",
+          "message": "The operation was aborted due to timeout"
+        }
+      ],
+      "withdrawn": [
+        {
           "url": "https://multiesport.es/event/2027-xxxiii-volta-popular-a-bolbaite/",
-          "message": "HTTP 404 en multiesport.es/event/2027-xxxiii-volta-popular-a-bolbaite/"
+          "name": "2027 – XXXIII VOLTA POPULAR A BOLBAITE",
+          "raceId": "auto-multiesport-de30ca5534b2"
         },
         {
           "url": "https://multiesport.es/event/2027-ix-carrera-popular-a-cofrentes/",
-          "message": "HTTP 404 en multiesport.es/event/2027-ix-carrera-popular-a-cofrentes/"
+          "name": "2027 – IX CARRERA POPULAR A COFRENTES",
+          "raceId": "auto-multiesport-dbe7832100b0"
         },
         {
           "url": "https://multiesport.es/event/2027-xviii-volta-popular-a-la-granja-de-la-costera/",
-          "message": "HTTP 404 en multiesport.es/event/2027-xviii-volta-popular-a-la-granja-de-la-costera/"
+          "name": "2027 – XVIII VOLTA POPULAR A LA GRANJA DE LA COSTERA",
+          "raceId": "auto-multiesport-ab6048fd4f88"
         }
       ],
       "decisions": [
@@ -2396,18 +2419,6 @@
           "reason": "Fora de la província"
         },
         {
-          "url": "https://multiesport.es/event/apiarium-reconco-trail-domingo-2/",
-          "name": "APIARIUM RECONCO TRAIL SÁBADO + DOMINGO",
-          "date": "2027-04-18",
-          "town": "Biar",
-          "distances": [
-            15.25
-          ],
-          "time": "09:00",
-          "status": "excluded",
-          "reason": "Fora de la província"
-        },
-        {
           "url": "https://multiesport.es/event/2027-aquatrail-del-cabo/",
           "name": "2027 AQUATRAIL DEL CABO",
           "date": "2027-08-01",
@@ -2462,12 +2473,13 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-25T09:27:24.339Z",
+      "checkedAt": "2026-12-25T10:59:19.358Z",
       "status": "ok",
       "catalogEntries": 26,
       "read": 24,
       "eligible": 3,
       "errors": [],
+      "withdrawn": [],
       "decisions": [
         {
           "url": "https://crono4sports.com/evento/xxvi-volta-a-peu-xeraco-gran-fons-manolo-pardo",
@@ -2731,12 +2743,13 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-25T09:27:24.339Z",
+      "checkedAt": "2026-12-25T10:59:19.358Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
       "eligible": 3,
       "errors": [],
+      "withdrawn": [],
       "decisions": [
         {
           "url": "https://www.toprun.es/eventos/san-silvestre-moncada-2026",
@@ -2777,12 +2790,13 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-25T09:27:24.339Z",
+      "checkedAt": "2026-12-25T10:59:19.358Z",
       "status": "ok",
       "catalogEntries": 26,
       "read": 23,
       "eligible": 15,
       "errors": [],
+      "withdrawn": [],
       "decisions": [
         {
           "url": "https://www.valenciaciudaddelrunning.com/evento/10k-valencia/",
@@ -3053,62 +3067,143 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-25T09:27:24.339Z",
-      "status": "partial",
-      "catalogEntries": 0,
-      "read": 9,
-      "eligible": 9,
-      "errors": [
-        {
-          "stage": "catalog",
-          "message": "fetch failed"
-        },
+      "checkedAt": "2026-12-25T10:59:19.358Z",
+      "status": "ok",
+      "catalogEntries": 22,
+      "read": 22,
+      "eligible": 15,
+      "errors": [],
+      "withdrawn": [],
+      "decisions": [
         {
           "url": "https://www.fdmvalencia.es/eventos/bimbo-valencia-breakfast-run-2026/",
-          "message": "fetch failed"
+          "name": "Bimbo València Breakfast Run 2026",
+          "date": "2026-12-05",
+          "town": "València",
+          "distances": [
+            5
+          ],
+          "time": "09:00",
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
-          "url": "https://www.fdmvalencia.es/es/eventos/mini-maraton-valencia-msc-2026/",
-          "message": "fetch failed"
+          "url": "https://www.fdmvalencia.es/eventos/mini-maraton-valencia-msc-2026/",
+          "name": "Mini Maratón València MSC 2026",
+          "date": "2026-12-05",
+          "town": "València",
+          "distances": [
+            0.3,
+            0.6,
+            1.2
+          ],
+          "time": "11:00",
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
           "url": "https://www.fdmvalencia.es/eventos/maraton-valencia-trinidad-alfonso-zurich-2026/",
-          "message": "fetch failed"
+          "name": "Maratón Valencia Trinidad Alfonso Zurich 2026",
+          "date": "2026-12-06",
+          "town": "València",
+          "distances": [
+            42
+          ],
+          "time": "08:15",
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
-          "url": "https://www.fdmvalencia.es/es/eventos/pas-ras-al-port-de-valencia-2026/",
-          "message": "The operation was aborted due to timeout"
+          "url": "https://www.fdmvalencia.es/eventos/pas-ras-al-port-de-valencia-2026/",
+          "name": "Pas Ras al Port de València 2026",
+          "date": "2026-12-13",
+          "town": "València",
+          "distances": [
+            10
+          ],
+          "time": "09:00",
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
           "url": "https://www.fdmvalencia.es/es/eventos/san-silvestre-valencia-2026/",
-          "message": "fetch failed"
+          "name": "San Silvestre Popular Valenciana El Corte Inglés 2026",
+          "date": "2026-12-30",
+          "town": "València",
+          "distances": [
+            5
+          ],
+          "time": "20:00",
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
         },
         {
-          "url": "https://www.fdmvalencia.es/es/eventos/10k-valencia-ibercaja-by-kiprun-2027-5k-valencia-ibercaja-2027/",
-          "message": "fetch failed"
+          "url": "https://www.fdmvalencia.es/eventos/10k-valencia-ibercaja-by-kiprun-2027-5k-valencia-ibercaja-2027/",
+          "name": "10K València Ibercaja by Kiprun 2027 | 5K València Ibercaja 2027",
+          "date": "2027-01-10",
+          "town": "València",
+          "distances": [
+            5,
+            10
+          ],
+          "time": "08:15",
+          "status": "eligible"
         },
         {
           "url": "https://www.fdmvalencia.es/eventos/xxviii-carrera-popular-galapagos-3f-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
-          "message": "fetch failed"
+          "name": "XXVIII Carrera Popular Galápagos 3F – Circuit de Carreres Caixa Popular Ciutat de València 2027",
+          "date": "2027-01-17",
+          "town": "València",
+          "distances": [
+            5
+          ],
+          "time": "09:00",
+          "status": "eligible"
         },
         {
           "url": "https://www.fdmvalencia.es/eventos/xii-carrera-never-stop-running-nunca-te-rindas-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
-          "message": "The operation was aborted due to timeout"
+          "name": "XII Carrera Never Stop Running ‘Nunca te rindas’ – Circuit de Carreres Caixa Popular Ciutat de València 2027",
+          "date": "2027-01-31",
+          "town": "València",
+          "distances": [
+            5
+          ],
+          "time": "09:00",
+          "status": "eligible"
         },
         {
           "url": "https://www.fdmvalencia.es/eventos/viii-volta-a-peu-runners-ciutat-de-valencia-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
-          "message": "The operation was aborted due to timeout"
+          "name": "VIII Volta a Peu Runners Ciutat de València – Circuit de Carreres Caixa Popular Ciutat de València 2027",
+          "date": "2027-02-14",
+          "town": "València",
+          "distances": [
+            5
+          ],
+          "time": "09:00",
+          "status": "eligible"
         },
         {
-          "url": "https://www.fdmvalencia.es/es/eventos/carrera-10kfem-2027/",
-          "message": "The operation was aborted due to timeout"
+          "url": "https://www.fdmvalencia.es/eventos/carrera-10kfem-2027/",
+          "name": "Carrera 10KFem 2027",
+          "date": "2027-02-21",
+          "town": "València",
+          "distances": [
+            10
+          ],
+          "time": "09:00",
+          "status": "eligible"
         },
         {
           "url": "https://www.fdmvalencia.es/eventos/viii-volta-a-peu-per-la-discapacitat-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
-          "message": "The operation was aborted due to timeout"
-        }
-      ],
-      "decisions": [
+          "name": "VIII Volta a Peu per la Discapacitat – Circuit de Carreres Caixa Popular Ciutat de València 2027",
+          "date": "2027-04-10",
+          "town": "València",
+          "distances": [
+            5
+          ],
+          "time": "18:00",
+          "status": "eligible"
+        },
         {
           "url": "https://www.fdmvalencia.es/eventos/15k-y-7-5k-abierta-al-mar-2027/",
           "name": "15K i 7.5K Abierta al Mar 2027",
@@ -3209,18 +3304,45 @@
           ],
           "time": "08:15",
           "status": "eligible"
+        },
+        {
+          "url": "https://www.fdmvalencia.es/eventos/gran-premio-internacional-de-atletismo-ciudad-de-valencia-2027/",
+          "name": "Meeting Maratón València 2027",
+          "status": "excluded",
+          "reason": "Modalitat o abonament exclòs"
+        },
+        {
+          "url": "https://www.fdmvalencia.es/eventos/volta-a-peu-valencia-2027/",
+          "name": "Volta a Peu València 2027",
+          "date": "2027-05-16",
+          "town": "València",
+          "distances": [],
+          "time": "10:00",
+          "status": "excluded",
+          "reason": "Distància de carrera sense confirmar"
+        },
+        {
+          "url": "https://www.fdmvalencia.es/eventos/mini-maraton-valencia-msc-2027/",
+          "name": "Mini Maratón València MSC 2027",
+          "date": "2027-12-04",
+          "town": "València",
+          "distances": [],
+          "time": "11:00",
+          "status": "excluded",
+          "reason": "Distància de carrera sense confirmar"
         }
       ]
     },
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-25T09:27:24.339Z",
+      "checkedAt": "2026-12-25T10:59:19.358Z",
       "status": "ok",
       "catalogEntries": 1,
       "read": 3,
       "eligible": 1,
       "errors": [],
+      "withdrawn": [],
       "decisions": [
         {
           "url": "https://runcancer.com/events/valencia-2026/",
@@ -3262,12 +3384,13 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-25T09:27:24.339Z",
+      "checkedAt": "2026-12-25T10:59:19.358Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
       "eligible": 0,
       "errors": [],
+      "withdrawn": [],
       "decisions": [
         {
           "url": "https://web.rockthesport.com/es/event/xxv-mitja-marato-samaruc-2026-algemesi",
@@ -3298,12 +3421,13 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-25T09:27:24.339Z",
+      "checkedAt": "2026-12-25T10:59:19.358Z",
       "status": "ok",
       "catalogEntries": 6,
       "read": 9,
       "eligible": 1,
       "errors": [],
+      "withdrawn": [],
       "decisions": [
         {
           "url": "https://www.mychip.es/e/mou-te-per-la-mpoc-2026",
