@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-25T10:59:19.358Z",
+  "checkedAt": "2026-12-25T12:09:21.533Z",
   "today": "2026-12-25",
-  "status": "partial",
+  "status": "ok",
   "window": {
     "after": "2026-12-25",
     "through": "2027-12-25",
@@ -372,7 +372,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-25T10:59:19.358Z",
+      "checkedAt": "2026-12-25T12:09:21.533Z",
       "status": "ok",
       "catalogEntries": 75,
       "read": 86,
@@ -1334,7 +1334,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-25T10:59:19.358Z",
+      "checkedAt": "2026-12-25T12:09:21.533Z",
       "status": "ok",
       "catalogEntries": 27,
       "read": 23,
@@ -1689,7 +1689,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-25T10:59:19.358Z",
+      "checkedAt": "2026-12-25T12:09:21.533Z",
       "status": "ok",
       "catalogEntries": 19,
       "read": 18,
@@ -1957,17 +1957,12 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-25T10:59:19.358Z",
-      "status": "partial",
+      "checkedAt": "2026-12-25T12:09:21.533Z",
+      "status": "ok",
       "catalogEntries": 39,
-      "read": 42,
+      "read": 43,
       "eligible": 20,
-      "errors": [
-        {
-          "url": "https://multiesport.es/event/apiarium-reconco-trail-domingo-2/",
-          "message": "The operation was aborted due to timeout"
-        }
-      ],
+      "errors": [],
       "withdrawn": [
         {
           "url": "https://multiesport.es/event/2027-xxxiii-volta-popular-a-bolbaite/",
@@ -2419,6 +2414,18 @@
           "reason": "Fora de la província"
         },
         {
+          "url": "https://multiesport.es/event/apiarium-reconco-trail-domingo-2/",
+          "name": "APIARIUM RECONCO TRAIL SÁBADO + DOMINGO",
+          "date": "2027-04-18",
+          "town": "Biar",
+          "distances": [
+            15.25
+          ],
+          "time": "09:00",
+          "status": "excluded",
+          "reason": "Fora de la província"
+        },
+        {
           "url": "https://multiesport.es/event/2027-aquatrail-del-cabo/",
           "name": "2027 AQUATRAIL DEL CABO",
           "date": "2027-08-01",
@@ -2473,7 +2480,7 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-25T10:59:19.358Z",
+      "checkedAt": "2026-12-25T12:09:21.533Z",
       "status": "ok",
       "catalogEntries": 26,
       "read": 24,
@@ -2743,7 +2750,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-25T10:59:19.358Z",
+      "checkedAt": "2026-12-25T12:09:21.533Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -2790,7 +2797,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-25T10:59:19.358Z",
+      "checkedAt": "2026-12-25T12:09:21.533Z",
       "status": "ok",
       "catalogEntries": 26,
       "read": 23,
@@ -3067,7 +3074,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-25T10:59:19.358Z",
+      "checkedAt": "2026-12-25T12:09:21.533Z",
       "status": "ok",
       "catalogEntries": 22,
       "read": 22,
@@ -3336,7 +3343,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-25T10:59:19.358Z",
+      "checkedAt": "2026-12-25T12:09:21.533Z",
       "status": "ok",
       "catalogEntries": 1,
       "read": 3,
@@ -3384,7 +3391,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-25T10:59:19.358Z",
+      "checkedAt": "2026-12-25T12:09:21.533Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -3421,7 +3428,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-25T10:59:19.358Z",
+      "checkedAt": "2026-12-25T12:09:21.533Z",
       "status": "ok",
       "catalogEntries": 6,
       "read": 9,
