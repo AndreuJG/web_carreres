@@ -21,6 +21,10 @@ export function validateCatalog(data){
   assert(race.sourceIds?.length&&race.sourceIds.every(s=>sources.has(s)),`Font desconeguda: ${race.id}`);
   assert(race.sources?.length&&race.sources.every(s=>s.label),`Sense fonts: ${race.id}`);
   https(race.url);race.sources.forEach(s=>https(s.url));
+  if (race.withdrawal !== undefined) {
+   const {days,hiddenAt}=race.withdrawal;
+   assert(Array.isArray(days)&&days.length&&days.every(validDay)&&(hiddenAt===undefined||validDay(hiddenAt)),`Retirada invàlida: ${race.id}`);
+  }
   if (race.routes !== undefined) {
    assert(Array.isArray(race.routes)&&race.routes.every(isRoute),`Recorreguts invàlids: ${race.id}`);
    assert(new Set(race.routes.map(route=>route.url)).size===race.routes.length,`Recorregut duplicat: ${race.id}`);

@@ -1,8 +1,8 @@
 import {language, locale, t, localize} from './lib/i18n.js';
 import {method as spanishMethod} from './lib/es-pages.js';
 import {createRaceMap} from './lib/map.js';
-import {municipalities} from './lib/municipalities.js';
-import { selectRaces, madridToday, oneYearAfter, matchesDistance, formatDistance, escapeHtml as h, makeCalendar, TYPE_LABELS } from './lib/races.js';
+import {municipalities, searchMunicipalities} from './lib/municipalities.js';
+import { selectRaces, madridToday, oneYearAfter, matchesDistance, formatDistance, escapeHtml as h, makeCalendar, isHidden, TYPE_LABELS } from './lib/races.js';
 import { loadCatalog, LIVE_CATALOG_URL } from './lib/catalog.js';
 
 const $ = selector => document.querySelector(selector);
@@ -122,6 +122,7 @@ function render({ updateUrl = true } = {}) {
     }).join('');
   }
   const origin = municipalities.find(town => town.id === $('#origin').value);
+  if (document.activeElement !== originSearch) originSearch.value = origin.name;
   $('#origin-coordinates').textContent = origin.name;
   $('#art-origin').textContent = origin.name + ' ↗';
   $('#sort').options[1].textContent = 'Més prop de ' + origin.name;
@@ -228,6 +229,76 @@ document.addEventListener('click', event => {
   else if (calendar) downloadCalendar(data.races.filter(race => race.id === calendar.dataset.calendar));
   else if (event.target.closest('[data-reset]')) resetFilters();
 });
+const originSearch = $('#origin-search'), originOptions = $('#origin-options');
+let originActive = -1;
+const originName = () => municipalities.find(town => town.id === $('#origin').value).name;
+function activateOrigin(index) {
+  const options = originOptions.querySelectorAll('[role="option"]');
+  options[originActive]?.classList.remove('active');
+  originActive = options.length ? (index + options.length) % options.length : -1;
+  const option = options[originActive];
+  if (!option) {originSearch.removeAttribute('aria-activedescendant'); return;}
+  option.classList.add('active');
+  originSearch.setAttribute('aria-activedescendant', option.id);
+  // Scroll only the list, not the page.
+  if (option.offsetTop < originOptions.scrollTop) originOptions.scrollTop = option.offsetTop;
+  else if (option.offsetTop + option.offsetHeight > originOptions.scrollTop + originOptions.clientHeight) originOptions.scrollTop = option.offsetTop + option.offsetHeight - originOptions.clientHeight;
+}
+function openOrigins(query) {
+  const towns = searchMunicipalities(query), current = $('#origin').value;
+  originOptions.innerHTML = towns.map(town => `<li role="option" translate="no" id="origin-${town.id}" data-town="${town.id}" aria-selected="${town.id === current}">${h(town.name)}</li>`).join('')
+    || `<li class="town-empty" role="presentation">${t('Cap municipi amb este nom')}</li>`;
+  originOptions.hidden = false;
+  originSearch.setAttribute('aria-expanded', 'true');
+  originOptions.scrollTop = 0;
+  originActive = -1;
+  activateOrigin(query ? 0 : Math.max(0, towns.findIndex(town => town.id === current)));
+}
+function closeOrigins() {
+  originOptions.hidden = true;
+  originSearch.setAttribute('aria-expanded', 'false');
+  originSearch.removeAttribute('aria-activedescendant');
+}
+function chooseOrigin(id) {
+  $('#origin').value = id;
+  originSearch.value = originName();
+  closeOrigins();
+  render();
+}
+originSearch.addEventListener('focus', () => {
+  if (!data) return;
+  originSearch.select();
+  openOrigins('');
+  // Leave room for the list above the on-screen keyboard.
+  if (matchMedia('(max-width: 760px)').matches) originSearch.scrollIntoView({block: 'start'});
+});
+originSearch.addEventListener('click', () => {if (data && originOptions.hidden) openOrigins('');});
+originSearch.addEventListener('input', () => {if (data) openOrigins(originSearch.value);});
+// Leaving without choosing keeps the previous town.
+originSearch.addEventListener('blur', () => {if (data) {closeOrigins(); originSearch.value = originName();}});
+originSearch.addEventListener('change', event => event.stopPropagation());
+originSearch.addEventListener('keydown', event => {
+  if (!data || event.isComposing) return;
+  if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+    event.preventDefault();
+    if (originOptions.hidden) openOrigins('');
+    else activateOrigin(originActive + (event.key === 'ArrowDown' ? 1 : -1));
+  } else if (event.key === 'Enter') {
+    event.preventDefault();
+    const option = originOptions.hidden ? null : originOptions.querySelector('.active');
+    if (option) {chooseOrigin(option.dataset.town); originSearch.blur();}
+  } else if (event.key === 'Escape' && !originOptions.hidden) {
+    event.preventDefault();
+    closeOrigins();
+    originSearch.value = originName();
+  }
+});
+// Keep the focus in the field while the list is tapped or scrolled.
+originOptions.addEventListener('mousedown', event => event.preventDefault());
+originOptions.addEventListener('click', event => {
+  const option = event.target.closest('[data-town]');
+  if (option) {chooseOrigin(option.dataset.town); originSearch.blur();}
+});
 form.addEventListener('change', () => render());
 form.addEventListener('submit', event => event.preventDefault());
 form.addEventListener('reset', event => { event.preventDefault(); resetFilters(); });
@@ -250,6 +321,8 @@ async function init() {
     data = loaded.data;
     const knownIds = new Set(data.races.map(race => race.id));
     saved = [...new Set(saved)].filter(id => knownIds.has(id));
+    // Saved ids are checked first, so a withdrawn race is still saved if it returns.
+    data.races = data.races.filter(race => !isHidden(race));
     const upcoming = selectRaces(data.races, data.origin, {province: true, radius: 'all'});
     const months = [...new Set(upcoming.map(race => race.date.slice(0, 7)))];
     for (const month of months) $('#month').add(new Option(displayDate(`${month}-01`, { month: 'long', year: 'numeric' }), month));
@@ -269,7 +342,6 @@ async function init() {
       $('#data-status').textContent += ' · Cal revisar les fonts';
     }
     if (matchMedia('(max-width: 760px)').matches) $('#filter-details').open = false;
-    for (const town of [...municipalities].sort((a,b) => a.name.localeCompare(b.name, 'ca'))) $('#origin').add(new Option(town.name, town.id));
     restoreUrl(); render({ updateUrl: false });
   } catch (error) {
     console.error('No s’ha pogut carregar el calendari', error);

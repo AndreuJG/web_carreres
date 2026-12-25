@@ -111,3 +111,17 @@ test('incorpora un GPX amb modalitat i edició acreditades i conserva els dubtes
   assert.equal(pending.length, 3);
   assert.equal(pending.at(-1).url, 'https://es.wikiloc.com/wikiloc/view.do?id=123456');
 });
+
+test('Telegram distingix una carrera recuperada d’una nova o modificada i no anuncia que s’amaga', () => {
+  const hidden = {...race, withdrawal: {days: ['2026-11-10', '2026-11-11', '2026-11-12'], hiddenAt: '2026-11-12'}};
+  const news = (before, after) => raceNews({races: before}, {races: after}, new Set(), date);
+  assert.deepEqual(news([race], [hidden]), []);
+  assert.deepEqual(news([hidden], [hidden]), []);
+  assert.deepEqual(news([], [hidden]), []);
+  const [same] = news([hidden], [race]);
+  assert.equal(same.label, 'Torna a l’agenda');
+  assert.deepEqual(same.details, ['01/12/2026', '5 / 10 km']);
+  const [changed] = news([hidden], [{...race, time: '10:00'}]);
+  assert.equal(changed.label, 'Torna a l’agenda amb canvis');
+  assert.deepEqual(changed.details, ['Hora: 09:00 → 10:00']);
+});

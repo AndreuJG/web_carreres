@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
-import {parseDay,parseTime,distancesFrom,notRunning,candidateDecision,createTownResolver,mergeCandidates,sameRace} from '../scripts/sync/core.mjs';
+import {parseDay,parseTime,distancesFrom,notRunning,candidateDecision,createTownResolver,mergeCandidates,sameRace,pageWithdrawn} from '../scripts/sync/core.mjs';
 import {cronoEdition,sportDetail,multiDetail} from '../scripts/sync/parsers.mjs';
 import {discover,seedLinks,SOURCE_DEFINITIONS} from '../scripts/sync/sources.mjs';
 import {createClient} from '../scripts/sync/http.mjs';
@@ -185,4 +185,51 @@ test('FDM: la distància del recorregut en valencià preval sobre mencions a la 
 test('un míting d’atletisme en pista no és una carrera popular encara que porte «Maratón» en el nom',()=>{
  assert(notRunning('Meeting Maratón València 2027'));
  assert.equal(candidateDecision({...observation,name:'Meeting Maratón València 2027',sport:'Meeting Maratón València 2027',date:'2026-11-20'},catalog.origin,day),'Modalitat exclosa o abonament de circuit');
+});
+
+test('una fitxa només compta com a retirada amb un 404 i un calendari llegit bé que ja no la inclou',()=>{
+ const item={url:'https://multiesport.es/event/a/',existingId:'a'},missing=Error('HTTP 404 en multiesport.es/event/a/');
+ const calendar={items:[{url:'https://multiesport.es/event/b/'}],errors:[]};
+ assert(pageWithdrawn(missing,item,calendar));
+ assert(!pageWithdrawn(Error('HTTP 403 en multiesport.es/event/a/'),item,calendar));
+ assert(!pageWithdrawn(Error('fetch failed'),item,calendar));
+ assert(!pageWithdrawn(missing,item,{items:[],errors:[]}));
+ assert(!pageWithdrawn(missing,item,{...calendar,errors:['calendari incomplet']}));
+ assert(!pageWithdrawn(missing,item,{items:[{url:item.url}],errors:[]}));
+ assert(!pageWithdrawn(missing,{url:item.url},calendar));
+});
+test('una cursa amb la fitxa retirada s’amaga al tercer dia i torna quan es republica',()=>{
+ const seeded=structuredClone(catalog),target=seeded.races.find(r=>r.id===race.id);
+ target.sources=[{label:'Cronorunner',url:race.url}];
+ const get=result=>result.data.races.find(r=>r.id===race.id);
+ const run=(data,today,candidates=[],gone=[race.url])=>mergeCandidates(data,candidates,today,stamp,gone);
+ let result=run(seeded,'2026-11-09');
+ result=run(result.data,'2026-11-09');
+ assert.deepEqual(get(result).withdrawal,{days:['2026-11-09']});
+ result=run(result.data,'2026-11-10');
+ assert.equal(get(result).withdrawal.hiddenAt,undefined);
+ // Reading the page again before the third day starts the count over.
+ assert.equal(get(run(result.data,'2026-11-11',[observation],[])).withdrawal,undefined);
+ // An inconclusive day neither counts nor resets.
+ result=run(result.data,'2026-11-11',[],[]);
+ assert.equal(get(result).withdrawal.days.length,2);
+ result=run(result.data,'2026-11-12');
+ assert.equal(get(result).withdrawal.hiddenAt,'2026-11-12');
+ assert.deepEqual(result.changes,[{kind:'hidden',id:race.id}]);
+ validateCatalog(result.data);
+ const back=run(result.data,'2026-11-13',[observation],[]);
+ assert.equal(get(back).withdrawal,undefined);
+ assert.deepEqual(back.changes.map(c=>c.kind),['restored']);
+ // Republished at another address: same race, with the dead link replaced.
+ const url='https://inscripciones.cronorunner.com/evento/nova-adreca';
+ const moved=run(result.data,'2026-11-13',[{...observation,url}]);
+ assert.equal(moved.data.races.length,seeded.races.length);
+ assert.equal(get(moved).url,url);
+ assert.deepEqual(get(moved).sources.map(s=>s.url),[url]);
+});
+test('una cursa amb un altre enllaç vigent no s’amaga',()=>{
+ const seeded=structuredClone(catalog),target=seeded.races.find(r=>r.id===race.id);
+ target.sources=[{label:'Cronorunner',url:race.url},{label:'Organització',url:'https://example.org/cursa'}];
+ const {data}=mergeCandidates(seeded,[],day,stamp,[race.url]);
+ assert.equal(data.races.find(r=>r.id===race.id).withdrawal,undefined);
 });

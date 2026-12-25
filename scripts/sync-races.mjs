@@ -3,7 +3,7 @@ import {readFile,writeFile,mkdir,rename} from 'node:fs/promises';
 import {fileURLToPath} from 'node:url';
 import {createClient} from './sync/http.mjs';
 import {SOURCE_DEFINITIONS,discover,seedLinks,readItem} from './sync/sources.mjs';
-import {canonical,clean,norm,createTownResolver,candidateDecision,mergeCandidates,circuitPass,notRunning,sameRace} from './sync/core.mjs';
+import {canonical,clean,norm,createTownResolver,candidateDecision,mergeCandidates,circuitPass,notRunning,sameRace,pageWithdrawn} from './sync/core.mjs';
 import {madridToday,oneYearAfter,distanceKm} from '../lib/races.js';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
@@ -20,7 +20,7 @@ const request=createClient(),resolveTown=createTownResolver(gazetteer,catalog);
 const results=[];
 
 async function runSource(def){
- const result={id:def.id,name:def.name,checkedAt,status:'ok',catalogEntries:0,read:0,eligible:0,errors:[],decisions:[],candidates:[]};
+ const result={id:def.id,name:def.name,checkedAt,status:'ok',catalogEntries:0,read:0,eligible:0,errors:[],withdrawn:[],decisions:[],candidates:[]};
  let discovery={items:[],errors:[]};
  try{discovery=await discover(def,request,today);result.catalogEntries=discovery.items.length;result.errors.push(...discovery.errors);}catch(error){result.errors.push({stage:'catalog',message:error.message});}
  const seed=seedLinks(def,catalog,today),items=new Map(seed.map(x=>[canonical(x.url),x]));
@@ -56,18 +56,21 @@ async function runSource(def){
    result.read++;if(!reason)result.eligible++;
    result.decisions.push({url:item.url,name:candidate.name,date:candidate.date,town:candidate.town,distances:candidate.distances,time:candidate.time,status:reason?'excluded':'eligible',...(reason?{reason}:{})});
    result.candidates.push(candidate);
-  }catch(error){result.errors.push({url:item.url,message:error.message});}
+  }catch(error){
+   if(pageWithdrawn(error,item,discovery))result.withdrawn.push({url:item.url,name:item.name,raceId:item.existingId});
+   else result.errors.push({url:item.url,message:error.message});
+  }
  }
  result.status=result.errors.length?(result.read?'partial':'error'):'ok';
  if(!result.read && !result.catalogEntries && !def.catalogs.length)result.status='error';
- console.log(`${def.name}: ${result.status}; ${result.catalogEntries} al calendari, ${result.read} fitxes llegides, ${result.eligible} admissibles, ${result.errors.length} errors.`);
+ console.log(`${def.name}: ${result.status}; ${result.catalogEntries} al calendari, ${result.read} fitxes llegides, ${result.eligible} admissibles, ${result.errors.length} errors, ${result.withdrawn.length} fitxes retirades.`);
  return result;
 }
 
 // Two independent sources at once, with sequential reads within each provider.
 for(let i=0;i<definitions.length;i+=2)results.push(...await Promise.all(definitions.slice(i,i+2).map(runSource)));
 const candidates=results.flatMap(r=>r.candidates);
-const merged=mergeCandidates(catalog,candidates,today,checkedAt);
+const merged=mergeCandidates(catalog,candidates,today,checkedAt,results.flatMap(r=>r.withdrawn.map(page=>page.url)));
 const successful=results.filter(r=>r.status==='ok').length,usable=successful>0||results.some(r=>r.read>0);
 const status=successful===definitions.length?'ok':usable?'partial':'error';
 const report={schemaVersion:1,checkedAt,today,status,window:{after:today,through:oneYearAfter(today),province:catalog.origin.province||null,radiusKm:catalog.origin.province?null:50},changes:merged.changes,pending:merged.pending,routePending:merged.routePending,sources:results.map(({candidates,...rest})=>rest)};
@@ -89,7 +92,7 @@ if(!dryRun){
  }
 }
 if(process.env.GITHUB_STEP_SUMMARY){
- const summary=[`## Actualització de carreres · ${today}`,`Estat: **${status}**. ${merged.changes.length} canvis; ${merged.pending.length} convocatòries pendents.`, '', '| Font | Estat | Fitxes | Admissibles | Errors |','| --- | --- | ---: | ---: | ---: |',...results.map(r=>`| ${r.name} | ${r.status} | ${r.read} | ${r.eligible} | ${r.errors.length} |`),'','Les fonts fallides conserven les últimes dades bones. El detall és en l’artefacte sync-report.',''].join('\n');
+ const summary=[`## Actualització de carreres · ${today}`,`Estat: **${status}**. ${merged.changes.length} canvis; ${merged.pending.length} convocatòries pendents.`, '', '| Font | Estat | Fitxes | Admissibles | Errors | Retirades |','| --- | --- | ---: | ---: | ---: | ---: |',...results.map(r=>`| ${r.name} | ${r.status} | ${r.read} | ${r.eligible} | ${r.errors.length} | ${r.withdrawn.length} |`),'','Les fonts fallides conserven les últimes dades bones. El detall és en l’artefacte sync-report.',''].join('\n');
  await writeFile(process.env.GITHUB_STEP_SUMMARY,summary,{flag:'a'});
 }
 console.log(`${dryRun?'Simulació':'Actualització'}: ${status}; ${merged.data.races.length} cites, ${merged.changes.length} canvis. Informe en reports/sync.json.`);

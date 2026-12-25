@@ -38,6 +38,7 @@ La primera consulta completa del **09/11/2026** ha llegit **101 fitxes en onze f
 ## Proteccions de dades
 
 - Mai s’esborra una carrera perquè una pàgina falle, torne 403, quede buida o desaparega d’una llista. Es conserva l’última versió bona. Una cancel·lació explícita sí que pot retirar-la.
+- Una fitxa es considera retirada si dona 404 o 410 i el calendari de la font s’ha llegit bé i ja no la inclou. No compta com a error de la font. Si passa en tres dies diferents, sense cap lectura bona entremig, i la cursa no té cap altre enllaç vigent, la web l’amaga (`withdrawal.hiddenAt`), però es conserva en `data/races.json` i es continua consultant. Els dies sense una resposta concloent no sumen ni reinicien el compte. Quan una font la torna a publicar, reapareix automàticament.
 - Les noves cites necessiten dia, població resolta sense ambigüitat i almenys una distància de carrera. Les incompletes queden fora de l’agenda com a pendents.
 - Només entren dates posteriors a hui i fins a un any després, i poblacions de la província de València, identificades amb el nomenclàtor municipal. Els anys següents no s’extrapolen.
 - Es distingixen dates de carrera i d’inscripció, caminades, dorsals zero, infantils i abonaments de circuit.
@@ -79,7 +80,7 @@ El nomenclàtor és una còpia local de [GeoNames](https://www.geonames.org/expo
 3. Executa **Novetats de carreres en Telegram → Run workflow → send** per publicar el resum del dia. GitHub programa una comprovació cada hora, al minut 17 UTC. El remitent calcula el dia i l’hora en Europe/Madrid. Publica el primer resum pendent a partir de les 10.00 i permet recuperar un retard fins a les 21.59. Les execucions posteriors reconeixen que el dia ja està enviat. Entre les 22.00 i les 09.59 espera al pròxim matí. GitHub pot retardar o ometre execucions programades. Els modes manuals `send` i `test` poden publicar a qualsevol hora. El mode `preview` mostra el resum en el registre.
 4. Per mostrar l’enllaç en el peu de la web, afegix la mateixa variable pública `TELEGRAM_CHAT_ID` al projecte de Vercel i redesplega.
 
-El resum diari inclou les altes, les cancel·lacions confirmades i els canvis de data, hora i distàncies. Cada dia envia també la confirmació dels dies sense novetats i l’estat de l’última consulta, amb les fonts que tenen incidències. L’estat es conserva en la branca `telegram-state`. Un rebuig explícit de Telegram conserva els fragments pendents per al següent intent. Davant d’un lliurament incert, revisa el canal i executa `confirm-delivery` si el missatge hi apareix o `retry-delivery` si hi falta. Després executa `send` per reprendre l’enviament.
+El resum diari inclou les altes, les cancel·lacions confirmades i els canvis de data, hora i distàncies. Una carrera amagada que es recupera ix com a «Torna a l’agenda», o «Torna a l’agenda amb canvis» si han variat les dades; quan s’amaga no s’anuncia. Cada dia envia també la confirmació dels dies sense novetats i l’estat de l’última consulta, amb les fonts que tenen incidències. L’estat es conserva en la branca `telegram-state`. Un rebuig explícit de Telegram conserva els fragments pendents per al següent intent. Davant d’un lliurament incert, revisa el canal i executa `confirm-delivery` si el missatge hi apareix o `retry-delivery` si hi falta. Després executa `send` per reprendre l’enviament.
 
 ## Vercel Web Analytics
 

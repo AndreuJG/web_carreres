@@ -22,3 +22,17 @@ test('el catàleg provincial admet Requena i exclou localitats de Castelló', ()
  assert.equal(selectRaces([race],centre,{province:true,radius:25},'2026-11-23').length,0);
  assert.equal(selectRaces([race],town,{province:true,radius:10},'2026-11-23').length,1);
 });
+
+test('la cerca de municipis ignora accents i l’ordre de l’article, i prioritza el nom', async () => {
+  const {searchMunicipalities} = await import('../lib/municipalities.js');
+  const names = query => searchMunicipalities(query).map(town => town.name);
+  assert.equal(names('').length, 266);
+  assert.equal(names('xati')[0], 'Xàtiva');
+  assert.equal(names('CATARR')[0], 'Catarroja');
+  assert.equal(names("l'alcudia")[0], "Alcúdia, l'");
+  assert.equal(names('sagunt')[0], 'Sagunto/Sagunt');
+  for (const [typed, name] of [['Játiva', 'Xàtiva'], ['burjasot', 'Burjassot'], ['picasent', 'Picassent'], ['ribarroja', 'Riba-roja de Túria']]) assert.equal(names(typed)[0], name);
+  assert(names('valencia').length > 0);
+  assert.deepEqual(names('qwrt'), []);
+  assert.deepEqual(names('???'), []);
+});

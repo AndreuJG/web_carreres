@@ -1,4 +1,4 @@
-import {formatDistance, madridToday, oneYearAfter} from '../../lib/races.js';
+import {formatDistance, isHidden, madridToday, oneYearAfter} from '../../lib/races.js';
 
 const html = value => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;')
   .replaceAll('>', '&gt;').replaceAll('"', '&quot;');
@@ -26,7 +26,7 @@ export function raceNews(before, after, cancelledIds, today) {
   const news = [];
   const add = item => news.push({...item, sources: sourceNames(item.race, [after, before])});
   for (const race of current.values()) {
-    if (!upcoming(race)) continue;
+    if (!upcoming(race) || isHidden(race)) continue;
     const old = previous.get(race.id);
     if (!old) {
       add({race, label: 'Nova carrera', details: [dayLabel(race.date), distanceLabel(race.distances)]});
@@ -38,7 +38,10 @@ export function raceNews(before, after, cancelledIds, today) {
     if (distanceKey(old.distances) !== distanceKey(race.distances)) {
       details.push(`Distància: ${distanceLabel(old.distances)} → ${distanceLabel(race.distances)}`);
     }
-    if (details.length) add({race, label: 'Canvi', details});
+    if (isHidden(old)) {
+      add({race, label: details.length ? 'Torna a l’agenda amb canvis' : 'Torna a l’agenda',
+        details: details.length ? details : [dayLabel(race.date), distanceLabel(race.distances)]});
+    } else if (details.length) add({race, label: 'Canvi', details});
   }
   for (const id of cancelledIds) {
     const race = previous.get(id);

@@ -123,8 +123,17 @@ export function applyDistanceChange(current, previous, next) {
   return [...kept, ...added.filter(km => !kept.some(k => sameKm(k, km)))].sort((a, b) => a - b);
 }
 
-export function mergeCandidates(data, candidates, today, checkedAt) {
+export const WITHDRAWAL_DAYS = 3;
+// A page counts as withdrawn only if it is missing (404/410) and the source's calendar was read well and omits it.
+export function pageWithdrawn(error, item, discovery) {
+  return Boolean(item.existingId) && /^HTTP (?:404|410) /.test(error.message)
+    && discovery.items.length > 0 && !discovery.errors.length
+    && !discovery.items.some(found => canonical(found.url) === canonical(item.url));
+}
+
+export function mergeCandidates(data, candidates, today, checkedAt, withdrawnUrls = []) {
   const next=structuredClone(data), changes=[], pending=[], routePending=[];
+  const gone=new Set(withdrawnUrls.map(canonical)), confirmed=new Set();
   // Labels shown to readers must name the source, not its internal identifier.
   const sourceName=id=>next.sources?.find(s=>s.id===id)?.name||id;
   for (const candidate of candidates) {
@@ -147,6 +156,11 @@ export function mergeCandidates(data, candidates, today, checkedAt) {
     }
     const observation={date:candidate.date,time:candidate.time||null,distances:candidate.distances,location:candidate.location||null,checkedAt};
     if(existing) {
+      confirmed.add(existing.id);
+      if(existing.withdrawal) {
+        if(existing.withdrawal.hiddenAt)changes.push({kind:'restored',id:existing.id,source:candidate.sourceId});
+        delete existing.withdrawal;
+      }
       // One source can publish several pages for one race (10K and 5K). Each page keeps its own reading.
       const key=observationKey(candidate);
       const previous=existing.automation?.observations?.[key];
@@ -173,12 +187,26 @@ export function mergeCandidates(data, candidates, today, checkedAt) {
       existing.automation={...existing.automation,checkedAt,observations};
       if(!existing.sourceIds.includes(candidate.sourceId))existing.sourceIds.push(candidate.sourceId);
       if(!existing.sources.some(s=>canonical(s.url)===canonical(candidate.url)))existing.sources.push({label:`${sourceName(candidate.sourceId)} · lectura automàtica`,url:candidate.url});
+      // Replace links to withdrawn pages once another page confirms the race.
+      if(gone.has(canonical(existing.url)))existing.url=candidate.url;
+      const host=new URL(canonical(candidate.url)).hostname;
+      existing.sources=existing.sources.filter(s=>!gone.has(canonical(s.url))||new URL(canonical(s.url)).hostname!==host);
       routePending.push(...mergeRouteLinks(existing, candidate));
     } else {
       const id=`auto-${candidate.sourceId}-${createHash('sha256').update(`${canonical(candidate.url)} ${candidate.date}`).digest('hex').slice(0,12)}`;
       next.races.push({id,name:candidate.name,date:candidate.date,time:candidate.time||null,town:candidate.town,lat:candidate.lat,lon:candidate.lon,location:candidate.location||`${candidate.town}; consulta l’eixida en la convocatòria`,distances:candidate.distances,type:candidate.type||raceType(candidate.name),sourceIds:[candidate.sourceId],sources:[{label:`${sourceName(candidate.sourceId)} · convocatòria`,url:candidate.url}],url:candidate.url,note:candidate.note||'Convocatòria incorporada automàticament des de la plataforma. Confirma les modalitats, els horaris i els dorsals a la font.',verifiedAt:today,verification:'automatic',automation:{checkedAt,observations:{[observationKey(candidate)]:observation}}});
       changes.push({kind:'added',id,name:candidate.name,url:candidate.url,source:candidate.sourceId});
       routePending.push(...mergeRouteLinks(next.races.at(-1), candidate));
+    }
+  }
+  for(const race of next.races) {
+    if(race.date<=today || confirmed.has(race.id) || race.withdrawal?.hiddenAt)continue;
+    if(![race.url,...race.sources.map(s=>s.url)].every(url=>gone.has(canonical(url))))continue;
+    const days=[...new Set([...(race.withdrawal?.days||[]),today])];
+    race.withdrawal={days};
+    if(days.length>=WITHDRAWAL_DAYS) {
+      race.withdrawal.hiddenAt=today;
+      changes.push({kind:'hidden',id:race.id});
     }
   }
   next.races.sort((a,b)=>a.date.localeCompare(b.date)||(a.time||'23:59').localeCompare(b.time||'23:59')||a.id.localeCompare(b.id));
