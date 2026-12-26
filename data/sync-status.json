@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-25T20:31:52.969Z",
-  "today": "2026-12-25",
+  "checkedAt": "2026-12-26T09:27:21.924Z",
+  "today": "2026-12-26",
   "status": "ok",
   "window": {
-    "after": "2026-12-25",
-    "through": "2027-12-25",
+    "after": "2026-12-26",
+    "through": "2027-12-26",
     "province": "46",
     "radiusKm": null
   },
@@ -38,16 +38,6 @@
         {
           "label": "sportmaniacs",
           "url": "https://sportmaniacs.com/es/races/san-silvestre-gilet-2026"
-        }
-      ]
-    },
-    {
-      "name": "SAN SILVESTRE CHESTENA 2026",
-      "reason": "Població sense coordenades inequívoces",
-      "sources": [
-        {
-          "label": "sportmaniacs",
-          "url": "https://sportmaniacs.com/es/races/san-silvestre-chestena-2026"
         }
       ]
     },
@@ -148,16 +138,6 @@
         {
           "label": "multiesport",
           "url": "https://multiesport.es/event/2027-viii-otos-trail-pujada-al-castell-de-carbonera/"
-        }
-      ]
-    },
-    {
-      "name": "San Silvestre Solidària de Palmera",
-      "reason": "Distància de carrera sense confirmar",
-      "sources": [
-        {
-          "label": "crono4sports",
-          "url": "https://crono4sports.com/evento/san-silvestre-solidaria-de-palmera"
         }
       ]
     },
@@ -372,7 +352,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-25T20:31:52.969Z",
+      "checkedAt": "2026-12-26T09:27:21.924Z",
       "status": "ok",
       "catalogEntries": 75,
       "read": 86,
@@ -1334,10 +1314,10 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-25T20:31:52.969Z",
+      "checkedAt": "2026-12-26T09:27:21.924Z",
       "status": "ok",
-      "catalogEntries": 27,
-      "read": 23,
+      "catalogEntries": 23,
+      "read": 22,
       "eligible": 14,
       "errors": [],
       "withdrawn": [],
@@ -1625,18 +1605,6 @@
           "reason": "Modalitat o abonament exclòs"
         },
         {
-          "url": "https://sportmaniacs.com/es/races/san-silvestre-chestena-2026",
-          "name": "SAN SILVESTRE CHESTENA 2026",
-          "date": "2026-12-26",
-          "town": "Pobla de Vallbona (la)",
-          "distances": [
-            3
-          ],
-          "time": "17:00",
-          "status": "excluded",
-          "reason": "Població sense coordenades inequívoces"
-        },
-        {
           "url": "https://sportmaniacs.com/es/races/x-trail-les-useres",
           "name": "X TRAIL LES USERES",
           "status": "excluded",
@@ -1665,31 +1633,13 @@
           "name": "XV SAN SILVESTRE D'ORPESA",
           "status": "excluded",
           "reason": "Fora de la província"
-        },
-        {
-          "url": "https://sportmaniacs.com/es/races/san-silvestre-benicassim-2026",
-          "name": "SAN SILVESTRE BENICASSIM 2026",
-          "status": "excluded",
-          "reason": "Fora de la província"
-        },
-        {
-          "url": "https://sportmaniacs.com/es/races/i-sant-silvestre-les-useres-2026",
-          "name": "I SANT SILVESTRE LES USERES 2026",
-          "status": "excluded",
-          "reason": "Fora de la província"
-        },
-        {
-          "url": "https://sportmaniacs.com/es/races/reglament-xvii-sentim-la-sant-silvestre-2026-nules",
-          "name": "XVII SENTIM LA SANT SILVESTRE 2026 (NULES)",
-          "status": "excluded",
-          "reason": "Fora de la província"
         }
       ]
     },
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-25T20:31:52.969Z",
+      "checkedAt": "2026-12-26T09:27:21.924Z",
       "status": "ok",
       "catalogEntries": 19,
       "read": 18,
@@ -1957,11 +1907,11 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-25T20:31:52.969Z",
+      "checkedAt": "2026-12-26T09:27:21.924Z",
       "status": "ok",
       "catalogEntries": 39,
       "read": 43,
-      "eligible": 20,
+      "eligible": 19,
       "errors": [],
       "withdrawn": [
         {
@@ -2039,7 +1989,8 @@
             3.3
           ],
           "time": "18:30",
-          "status": "eligible"
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
           "url": "https://multiesport.es/event/2027-ii-10k-bombers-xativa/",
@@ -2260,7 +2211,7 @@
           ],
           "time": "17:30",
           "status": "excluded",
-          "reason": "Fora de la província"
+          "reason": "Fora del període"
         },
         {
           "url": "https://multiesport.es/event/2027-circuit-de-curses-populars-de-la-vall-dalbaida/",
@@ -2480,7 +2431,7 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-25T20:31:52.969Z",
+      "checkedAt": "2026-12-26T09:27:21.924Z",
       "status": "ok",
       "catalogEntries": 26,
       "read": 23,
@@ -2537,7 +2488,7 @@
           "distances": [],
           "time": "18:00",
           "status": "excluded",
-          "reason": "Distància de carrera sense confirmar"
+          "reason": "Fora del període"
         },
         {
           "url": "https://crono4sports.com/evento/xiii-volta-a-peu-a-daimus-mem-fco-javier-fuster-motos",
@@ -2746,7 +2697,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-25T20:31:52.969Z",
+      "checkedAt": "2026-12-26T09:27:21.924Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -2793,7 +2744,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-25T20:31:52.969Z",
+      "checkedAt": "2026-12-26T09:27:21.924Z",
       "status": "ok",
       "catalogEntries": 26,
       "read": 23,
@@ -3070,7 +3021,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-25T20:31:52.969Z",
+      "checkedAt": "2026-12-26T09:27:21.924Z",
       "status": "ok",
       "catalogEntries": 22,
       "read": 22,
@@ -3339,7 +3290,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-25T20:31:52.969Z",
+      "checkedAt": "2026-12-26T09:27:21.924Z",
       "status": "ok",
       "catalogEntries": 1,
       "read": 3,
@@ -3387,7 +3338,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-25T20:31:52.969Z",
+      "checkedAt": "2026-12-26T09:27:21.924Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -3424,7 +3375,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-25T20:31:52.969Z",
+      "checkedAt": "2026-12-26T09:27:21.924Z",
       "status": "ok",
       "catalogEntries": 6,
       "read": 9,
