@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-27T09:27:20.565Z",
+  "checkedAt": "2026-12-27T11:45:11.344Z",
   "today": "2026-12-27",
   "status": "partial",
   "window": {
@@ -332,7 +332,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-27T09:27:20.565Z",
+      "checkedAt": "2026-12-27T11:45:11.344Z",
       "status": "ok",
       "catalogEntries": 75,
       "read": 86,
@@ -1296,7 +1296,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-27T09:27:20.565Z",
+      "checkedAt": "2026-12-27T11:45:11.344Z",
       "status": "ok",
       "catalogEntries": 20,
       "read": 22,
@@ -1617,7 +1617,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-27T09:27:20.565Z",
+      "checkedAt": "2026-12-27T11:45:11.344Z",
       "status": "ok",
       "catalogEntries": 19,
       "read": 18,
@@ -1885,7 +1885,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-27T09:27:20.565Z",
+      "checkedAt": "2026-12-27T11:45:11.344Z",
       "status": "ok",
       "catalogEntries": 38,
       "read": 43,
@@ -2409,7 +2409,7 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-27T09:27:20.565Z",
+      "checkedAt": "2026-12-27T11:45:11.344Z",
       "status": "ok",
       "catalogEntries": 24,
       "read": 22,
@@ -2659,7 +2659,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-27T09:27:20.565Z",
+      "checkedAt": "2026-12-27T11:45:11.344Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
@@ -2707,7 +2707,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-27T09:27:20.565Z",
+      "checkedAt": "2026-12-27T11:45:11.344Z",
       "status": "ok",
       "catalogEntries": 26,
       "read": 23,
@@ -2984,7 +2984,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-27T09:27:20.565Z",
+      "checkedAt": "2026-12-27T11:45:11.344Z",
       "status": "ok",
       "catalogEntries": 22,
       "read": 22,
@@ -3253,7 +3253,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-27T09:27:20.565Z",
+      "checkedAt": "2026-12-27T11:45:11.344Z",
       "status": "partial",
       "catalogEntries": 0,
       "read": 3,
@@ -3307,7 +3307,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-27T09:27:20.565Z",
+      "checkedAt": "2026-12-27T11:45:11.344Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -3344,9 +3344,9 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-27T09:27:20.565Z",
+      "checkedAt": "2026-12-27T11:45:11.344Z",
       "status": "ok",
-      "catalogEntries": 6,
+      "catalogEntries": 5,
       "read": 9,
       "eligible": 1,
       "errors": [],
@@ -3451,12 +3451,6 @@
           ],
           "time": "19:30",
           "status": "eligible"
-        },
-        {
-          "url": "https://www.mychip.es/e/xxxvi-san-silvestre-monovera",
-          "name": "XXXVI San Silvestre Monovera",
-          "status": "excluded",
-          "reason": "Fora de la província"
         },
         {
           "url": "https://www.mychip.es/e/xiii-san-silvestre-altea-2026",
