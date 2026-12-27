@@ -1,4 +1,12 @@
 {
   "catalog": "cb9c2ff42ff311385198c6d5fbcb26e648b51957",
-  "lastSentDay": "2026-12-26"
+  "lastSentDay": "2026-12-26",
+  "pending": {
+    "catalog": "0249c0bcf9e5ae7d43bd74d8a3ca340ae4e7b6cd",
+    "parts": [
+      {
+        "text": "<b>Resum diari de Córrer a prop · 27/12/2026</b>\n\nHui no hi ha novetats detectades en l’agenda.\n\nConsulta parcial\n27/12/26 10:27 · hora de València\nFonts amb incidències · RunCáncer (1 incidència; 3 fitxes llegides)\n\n<a href=\"https://carreresprop.vercel.app/\">Consulta l’agenda</a>"
+      }
+    ]
+  }
 }
