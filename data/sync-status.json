@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-26T11:38:35.035Z",
-  "today": "2026-12-26",
-  "status": "ok",
+  "checkedAt": "2026-12-27T09:27:20.565Z",
+  "today": "2026-12-27",
+  "status": "partial",
   "window": {
-    "after": "2026-12-26",
-    "through": "2027-12-26",
+    "after": "2026-12-27",
+    "through": "2027-12-27",
     "province": "46",
     "radiusKm": null
   },
@@ -122,6 +122,16 @@
       ]
     },
     {
+      "name": "2027 – XXII VOLTA A PEU A MONTAVERNER",
+      "reason": "Població sense coordenades inequívoces",
+      "sources": [
+        {
+          "label": "multiesport",
+          "url": "https://multiesport.es/event/2027-xxii-volta-a-peu-a-montaverner/"
+        }
+      ]
+    },
+    {
       "name": "2027 CABEÇÓ TRAIL DE AIGÜES",
       "reason": "Població sense coordenades inequívoces",
       "sources": [
@@ -138,16 +148,6 @@
         {
           "label": "multiesport",
           "url": "https://multiesport.es/event/2027-viii-otos-trail-pujada-al-castell-de-carbonera/"
-        }
-      ]
-    },
-    {
-      "name": "XIII Volta a peu a Daimús - Mem Fco. Javier Fuster Motos",
-      "reason": "Distància de carrera sense confirmar",
-      "sources": [
-        {
-          "label": "crono4sports",
-          "url": "https://crono4sports.com/evento/xiii-volta-a-peu-a-daimus-mem-fco-javier-fuster-motos"
         }
       ]
     },
@@ -178,16 +178,6 @@
         {
           "label": "crono4sports",
           "url": "https://crono4sports.com/evento/xi-cursa-popular-rafelcofer"
-        }
-      ]
-    },
-    {
-      "name": "San Silvestre Solidaria Carpesa",
-      "reason": "Distància de carrera sense confirmar",
-      "sources": [
-        {
-          "label": "vcr",
-          "url": "https://www.valenciaciudaddelrunning.com/evento/san-silvestre-solidaria-carpesa/"
         }
       ]
     },
@@ -280,16 +270,6 @@
           "url": "https://www.fdmvalencia.es/eventos/mini-maraton-valencia-msc-2027/"
         }
       ]
-    },
-    {
-      "name": "X SAN SILVESTRE DE CULLERA",
-      "reason": "Distància de carrera sense confirmar",
-      "sources": [
-        {
-          "label": "mychip",
-          "url": "https://www.mychip.es/e/x-san-silvestre-de-cullera"
-        }
-      ]
     }
   ],
   "routePending": [
@@ -352,11 +332,11 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-26T11:38:35.035Z",
+      "checkedAt": "2026-12-27T09:27:20.565Z",
       "status": "ok",
       "catalogEntries": 75,
       "read": 86,
-      "eligible": 20,
+      "eligible": 18,
       "errors": [],
       "withdrawn": [],
       "decisions": [
@@ -547,7 +527,8 @@
             5
           ],
           "time": "11:00",
-          "status": "eligible"
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
           "url": "https://inscripciones.cronorunner.com/evento/x-sant-silvestre-de-montserrat-2026",
@@ -558,7 +539,8 @@
             4.5
           ],
           "time": "19:00",
-          "status": "eligible"
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
           "url": "https://inscripciones.cronorunner.com/evento/x-sant-silvestre-ciutat-de-carlet",
@@ -1314,11 +1296,11 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-26T11:38:35.035Z",
+      "checkedAt": "2026-12-27T09:27:20.565Z",
       "status": "ok",
-      "catalogEntries": 23,
+      "catalogEntries": 20,
       "read": 22,
-      "eligible": 14,
+      "eligible": 12,
       "errors": [],
       "withdrawn": [],
       "decisions": [
@@ -1418,7 +1400,8 @@
             10
           ],
           "time": "09:00",
-          "status": "eligible"
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
           "url": "https://sportmaniacs.com/es/races/v-san-silvestre-trail-barx",
@@ -1426,11 +1409,12 @@
           "date": "2026-12-27",
           "town": "Barx",
           "distances": [
-            10,
-            20
+            11,
+            21
           ],
           "time": "09:00",
-          "status": "eligible"
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
           "url": "https://sportmaniacs.com/es/races/ix-san-silvestre-solidaria-de-albuixech",
@@ -1627,19 +1611,13 @@
           "name": "SAN SILVESTRE ONDA MARCHA SOLIDARIA",
           "status": "excluded",
           "reason": "Modalitat o abonament exclòs"
-        },
-        {
-          "url": "https://sportmaniacs.com/es/races/xv-san-silvestre-dorpesa",
-          "name": "XV SAN SILVESTRE D'ORPESA",
-          "status": "excluded",
-          "reason": "Fora de la província"
         }
       ]
     },
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-26T11:38:35.035Z",
+      "checkedAt": "2026-12-27T09:27:20.565Z",
       "status": "ok",
       "catalogEntries": 19,
       "read": 18,
@@ -1907,9 +1885,9 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-26T11:38:35.035Z",
+      "checkedAt": "2026-12-27T09:27:20.565Z",
       "status": "ok",
-      "catalogEntries": 39,
+      "catalogEntries": 38,
       "read": 43,
       "eligible": 19,
       "errors": [],
@@ -2202,18 +2180,6 @@
           "status": "eligible"
         },
         {
-          "url": "https://multiesport.es/event/2026-xx-san-silvestre-villenera-2026/",
-          "name": "2026- XX SAN SILVESTRE VILLENERA",
-          "date": "2026-12-26",
-          "town": "Villena",
-          "distances": [
-            6.87
-          ],
-          "time": "17:30",
-          "status": "excluded",
-          "reason": "Fora del període"
-        },
-        {
           "url": "https://multiesport.es/event/2027-circuit-de-curses-populars-de-la-vall-dalbaida/",
           "name": "2027 – CIRCUIT DE CURSES POPULARS DE LA VALL D´ALBAIDA",
           "date": "2027-01-01",
@@ -2310,6 +2276,18 @@
           "town": "Lllutxent",
           "distances": [
             7.7
+          ],
+          "time": "18:30",
+          "status": "excluded",
+          "reason": "Població sense coordenades inequívoces"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-xxii-volta-a-peu-a-montaverner/",
+          "name": "2027 – XXII VOLTA A PEU A MONTAVERNER",
+          "date": "2027-09-18",
+          "town": "Montaverner",
+          "distances": [
+            7.4
           ],
           "time": "18:30",
           "status": "excluded",
@@ -2431,10 +2409,10 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-26T11:38:35.035Z",
+      "checkedAt": "2026-12-27T09:27:20.565Z",
       "status": "ok",
-      "catalogEntries": 26,
-      "read": 23,
+      "catalogEntries": 24,
+      "read": 22,
       "eligible": 3,
       "errors": [],
       "withdrawn": [],
@@ -2475,22 +2453,6 @@
           "status": "eligible"
         },
         {
-          "url": "https://crono4sports.com/evento/san-silvestre-de-betxi",
-          "name": "San Silvestre de Betxí",
-          "status": "excluded",
-          "reason": "Fora de la província"
-        },
-        {
-          "url": "https://crono4sports.com/evento/san-silvestre-solidaria-de-palmera",
-          "name": "San Silvestre Solidària de Palmera",
-          "date": "2026-12-26",
-          "town": "Palmera",
-          "distances": [],
-          "time": "18:00",
-          "status": "excluded",
-          "reason": "Fora del període"
-        },
-        {
           "url": "https://crono4sports.com/evento/xiii-volta-a-peu-a-daimus-mem-fco-javier-fuster-motos",
           "name": "XIII Volta a peu a Daimús - Mem Fco. Javier Fuster Motos",
           "date": "2026-12-27",
@@ -2498,7 +2460,7 @@
           "distances": [],
           "time": "09:30",
           "status": "excluded",
-          "reason": "Distància de carrera sense confirmar"
+          "reason": "Fora del període"
         },
         {
           "url": "https://crono4sports.com/evento/cnab-primer-bany-de-lany-solidari-2027",
@@ -2697,11 +2659,11 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-26T11:38:35.035Z",
+      "checkedAt": "2026-12-27T09:27:20.565Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 3,
-      "eligible": 3,
+      "eligible": 2,
       "errors": [],
       "withdrawn": [],
       "decisions": [
@@ -2714,7 +2676,8 @@
             5
           ],
           "time": "19:00",
-          "status": "eligible"
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
           "url": "https://www.toprun.es/eventos/san-silvestre-rocafort-2026",
@@ -2744,7 +2707,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-26T11:38:35.035Z",
+      "checkedAt": "2026-12-27T09:27:20.565Z",
       "status": "ok",
       "catalogEntries": 26,
       "read": 23,
@@ -2926,7 +2889,7 @@
           "distances": [],
           "time": "10:00",
           "status": "excluded",
-          "reason": "Distància de carrera sense confirmar"
+          "reason": "Fora del període"
         },
         {
           "url": "https://www.valenciaciudaddelrunning.com/evento/san-silvestre-valencia/",
@@ -3021,7 +2984,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-26T11:38:35.035Z",
+      "checkedAt": "2026-12-27T09:27:20.565Z",
       "status": "ok",
       "catalogEntries": 22,
       "read": 22,
@@ -3290,12 +3253,17 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-26T11:38:35.035Z",
-      "status": "ok",
-      "catalogEntries": 1,
+      "checkedAt": "2026-12-27T09:27:20.565Z",
+      "status": "partial",
+      "catalogEntries": 0,
       "read": 3,
-      "eligible": 1,
-      "errors": [],
+      "eligible": 0,
+      "errors": [
+        {
+          "stage": "catalog",
+          "message": "Catàleg estructurat RunCáncer buit o canviat"
+        }
+      ],
       "withdrawn": [],
       "decisions": [
         {
@@ -3331,14 +3299,15 @@
             10
           ],
           "time": "09:00",
-          "status": "eligible"
+          "status": "excluded",
+          "reason": "Fora del període"
         }
       ]
     },
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-26T11:38:35.035Z",
+      "checkedAt": "2026-12-27T09:27:20.565Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -3375,7 +3344,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-26T11:38:35.035Z",
+      "checkedAt": "2026-12-27T09:27:20.565Z",
       "status": "ok",
       "catalogEntries": 6,
       "read": 9,
@@ -3503,7 +3472,7 @@
           "distances": [],
           "time": "18:30",
           "status": "excluded",
-          "reason": "Distància de carrera sense confirmar"
+          "reason": "Fora del període"
         },
         {
           "url": "https://www.mychip.es/e/san-silvestre-vallera-2026",
