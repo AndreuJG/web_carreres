@@ -2629,7 +2629,17 @@
             "checkedAt": "2026-12-28T14:10:49.833Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2019,
+          "modality": "6 km",
+          "url": "https://es.wikiloc.com/rutas-carrera/san-silvestre-albalat-44997691",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera/san-silvestre-albalat-44997691",
+          "source": "comunitat"
+        }
+      ]
     },
     {
       "id": "auto-cronorunner-5aa20cfd807f",
@@ -3028,7 +3038,6 @@
       "lon": -0.41667,
       "location": "Plaça de l'Alcalde Josep Lorente",
       "distances": [
-        12,
         12.5,
         20.5,
         42
@@ -3041,10 +3050,14 @@
         {
           "label": "Mychip · convocatòria",
           "url": "https://www.mychip.es/e/serralades-de-barxera-mabu-2027-lmvs-2627"
+        },
+        {
+          "label": "Organització · reglament de 2027",
+          "url": "https://mychip-prod-documents.s3.amazonaws.com/serralades-de-barxera-mabu-2027-lmvs-2627/Reglamento.pdf"
         }
       ],
       "url": "https://www.mychip.es/e/serralades-de-barxera-mabu-2027-lmvs-2627",
-      "note": "Data i modalitats de carrera publicades per Mychip. S’exclouen caminades, dorsals zero i altres esports. Consulta els horaris i les condicions de cada modalitat en la convocatòria.",
+      "note": "Marató de 42 km, trail de 20,5 km i sprint trail de 12,5 km, segons el reglament de 2027. S’exclou la marxa no competitiva de 12 km. Consulta l’horari de cada modalitat en la convocatòria.",
       "verifiedAt": "2026-12-28",
       "verification": "automatic",
       "automation": {
@@ -3062,8 +3075,29 @@
             "location": "Plaça de l'Alcalde Josep Lorente",
             "checkedAt": "2026-12-28T14:10:49.833Z"
           }
+        },
+        "lockedFields": [
+          "distances"
+        ]
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2026,
+          "modality": "20,5 km (trail)",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/trail-20k-serralades-de-barxeta-mabu-2026-292185297",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera-por-montana/trail-20k-serralades-de-barxeta-mabu-2026-292185297",
+          "source": "comunitat"
+        },
+        {
+          "kind": "wikiloc",
+          "year": 2025,
+          "modality": "12,5 km (sprint trail)",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/serralades-de-barxeta-mabu-2025-sprint-trail-12k-199543255",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera-por-montana/serralades-de-barxeta-mabu-2025-sprint-trail-12k-199543255",
+          "source": "comunitat"
         }
-      }
+      ]
     },
     {
       "id": "auto-cronorunner-a4d1a5c3d2ed",
@@ -3220,10 +3254,18 @@
         {
           "kind": "wikiloc",
           "year": 2026,
-          "modality": "24 km",
-          "url": "https://www.wikiloc.com/trail-running-trails/picaio-cim-trail-2026-247483949",
-          "sourceUrl": "https://utmb.world/utmb-index/races/48850.picaiocimtrail24kpicaiocimtrail.2026",
-          "source": "comunitat"
+          "modality": "25 km (Rodeno Sky)",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/track-oficial-25k-picaio-cim-trail-246819885",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera-por-montana/track-oficial-25k-picaio-cim-trail-246819885",
+          "source": "organització"
+        },
+        {
+          "kind": "wikiloc",
+          "year": 2024,
+          "modality": "11 km (Arrels)",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/track-oficial-11k-picaio-cim-trail-191722052",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera-por-montana/track-oficial-11k-picaio-cim-trail-191722052",
+          "source": "organització"
         }
       ]
     },
@@ -3279,6 +3321,22 @@
           "url": "https://es.wikiloc.com/rutas-carrera-por-montana/trail-3-pics-les-rodanes-14k-199305211",
           "sourceUrl": "https://es.wikiloc.com/rutas-carrera-por-montana/trail-3-pics-les-rodanes-14k-199305211",
           "source": "comunitat"
+        },
+        {
+          "kind": "wikiloc",
+          "year": 2024,
+          "modality": "Prova Reina 28 km",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/trail-3-pics-rodanes-2024-159433003",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera-por-montana/trail-3-pics-rodanes-2024-159433003",
+          "source": "comunitat"
+        },
+        {
+          "kind": "wikiloc",
+          "year": 2017,
+          "modality": "Iniciació 8 km",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/trail-3-pics-iniciacion-8k-les-rodanes-vilamarxant-21734766",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera-por-montana/trail-3-pics-iniciacion-8k-les-rodanes-vilamarxant-21734766",
+          "source": "organització"
         }
       ]
     },
@@ -3362,6 +3420,7 @@
       "distances": [
         0.6,
         1,
+        1.6,
         2,
         8.6,
         15.9
@@ -3374,11 +3433,15 @@
         {
           "label": "Cronorunner · convocatòria",
           "url": "https://inscripciones.cronorunner.com/evento/xxi-gran-fons-raimon-soria-turis"
+        },
+        {
+          "label": "Organització · reglament de 2027",
+          "url": "https://inscripciones.cronorunner.com/api/events/editions/179/regulation"
         }
       ],
       "url": "https://inscripciones.cronorunner.com/evento/xxi-gran-fons-raimon-soria-turis",
-      "note": "15K: 15.9 km (10:30) · 8,6: 8.6 km (10:30) · Benjamí: 0.6 km (09:30) · Aleví: 1 km (09:35) · Cadet: 2 km (09:45)",
-      "verifiedAt": "2026-12-23",
+      "note": "15K: 15.9 km (10:30) · 8,6: 8.6 km (10:30) · Benjamí: 0.6 km (09:30) · Aleví: 1 km (09:35) · Infantil: 1.6 km (09:40) · Cadet: 2 km (09:45)",
+      "verifiedAt": "2026-12-28",
       "verification": "automatic",
       "automation": {
         "checkedAt": "2026-12-28T14:10:49.833Z",
@@ -3397,7 +3460,25 @@
             "checkedAt": "2026-12-28T14:10:49.833Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2027,
+          "modality": "15,9 km",
+          "url": "https://es.wikiloc.com/rutas-carrera/vii-gran-fons-memorial-raimon-soria-turis-2773170",
+          "sourceUrl": "https://inscripciones.cronorunner.com/api/events/editions/179/regulation",
+          "source": "organització"
+        },
+        {
+          "kind": "wikiloc",
+          "year": 2027,
+          "modality": "8,6 km (iniciació)",
+          "url": "https://es.wikiloc.com/rutas-carrera/cursa-diniciacio-8-500-volta-curta-del-gran-fons-de-turis-16301738",
+          "sourceUrl": "https://inscripciones.cronorunner.com/api/events/editions/179/regulation",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "auto-fdm-4603b3ea9309",
@@ -3549,7 +3630,25 @@
             "checkedAt": "2026-12-28T14:10:49.833Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2027,
+          "modality": "21,0975 km",
+          "url": "https://es.wikiloc.com/rutas-carrera/mitja-marato-alzira-2026-248963315",
+          "sourceUrl": "https://www.runatica.com/event/doc/27013101reglamento.pdf",
+          "source": "organització"
+        },
+        {
+          "kind": "pdf",
+          "year": 2027,
+          "modality": "21,0975 km (plànol)",
+          "url": "https://www.runatica.com/event/doc/27013101reglamento.pdf#page=5",
+          "sourceUrl": "https://www.runatica.com/event/xxviii-mitja-marato-ciutat-alzira-2027",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "auto-cronorunner-3e53628801d5",
@@ -3763,7 +3862,17 @@
             "checkedAt": "2026-12-28T14:10:49.833Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2026,
+          "modality": "13,5 km",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/coves-de-larena-castell-vell-i-bassa-de-dalt-des-de-benissoda-249774929",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera-por-montana/coves-de-larena-castell-vell-i-bassa-de-dalt-des-de-benissoda-249774929",
+          "source": "comunitat"
+        }
+      ]
     },
     {
       "id": "lusitania-2027",
@@ -3811,7 +3920,33 @@
             "checkedAt": "2026-12-28T14:10:49.833Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "pdf",
+          "year": 2027,
+          "modality": "21 km (trail)",
+          "url": "https://inscripciones.cronorunner.com/api/events/editions/52/regulation#page=12",
+          "sourceUrl": "https://inscripciones.cronorunner.com/evento/carrera-lusitania",
+          "source": "organització"
+        },
+        {
+          "kind": "pdf",
+          "year": 2027,
+          "modality": "15 km (sprint trail)",
+          "url": "https://inscripciones.cronorunner.com/api/events/editions/52/regulation#page=13",
+          "sourceUrl": "https://inscripciones.cronorunner.com/evento/carrera-lusitania",
+          "source": "organització"
+        },
+        {
+          "kind": "pdf",
+          "year": 2027,
+          "modality": "10,5 km (iniciació)",
+          "url": "https://inscripciones.cronorunner.com/api/events/editions/52/regulation#page=14",
+          "sourceUrl": "https://inscripciones.cronorunner.com/evento/carrera-lusitania",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "auto-cronorunner-082268ba51f1",
@@ -3852,7 +3987,17 @@
             "checkedAt": "2026-12-28T14:10:49.833Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2026,
+          "modality": "10 km",
+          "url": "https://es.wikiloc.com/rutas-carrera/10k-albal-2026-por-esa-sonrisa-250484484",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera/10k-albal-2026-por-esa-sonrisa-250484484",
+          "source": "comunitat"
+        }
+      ]
     },
     {
       "id": "auto-fdm-7d797b97288d",
@@ -4012,11 +4157,15 @@
         {
           "label": "Organització · web oficial",
           "url": "https://maratodelacalderona.com/"
+        },
+        {
+          "label": "TopRun · reglament de 2027",
+          "url": "https://www.toprun.es/events/docs/Reglamento270228001.pdf"
         }
       ],
       "url": "https://www.toprun.es/eventos/marato-de-la-calderona-2027",
-      "note": "Modalitats de 21 i 42 km, amb eixida publicada a les 07:00. Confirma els detalls de cada recorregut en el reglament.",
-      "verifiedAt": "2026-11-08",
+      "note": "Marató de 42 km a les 07:00 i mitja marató de 21 km a les 09:00, segons el reglament de 2027. L’organització publicarà el track quan estiga autoritzat.",
+      "verifiedAt": "2026-12-28",
       "automation": {
         "checkedAt": "2026-12-28T14:10:49.833Z",
         "observations": {
@@ -4031,7 +4180,17 @@
             "checkedAt": "2026-12-28T14:10:49.833Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2026,
+          "modality": "42 km",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/xi-marato-de-la-calderona-43km-con-4-900md-de-serra-en-7deg36-valencia-1-3-2026-252585690",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera-por-montana/xi-marato-de-la-calderona-43km-con-4-900md-de-serra-en-7deg36-valencia-1-3-2026-252585690",
+          "source": "comunitat"
+        }
+      ]
     },
     {
       "id": "auto-runatica-17ef9c5974ec",
@@ -4130,6 +4289,14 @@
           "url": "https://www.wikiloc.com/running-trails/mitja-marao-platges-del-sud-2027-284634555?og=JnVP5azpZDA&wa=share",
           "sourceUrl": "https://www.arabellreguard.es/3442048_la-mitja-marato-platges-del-sud-penja-el-cartell-de-complet-i-la-5k-i-el-dorsal-0-mantenen-la-causa-oberta",
           "source": "comunitat"
+        },
+        {
+          "kind": "gpx",
+          "year": 2027,
+          "modality": "21,097 km",
+          "url": "https://www.platgesdelsud.com/assets/mitja-marato-platges-del-sud-2027.gpx",
+          "sourceUrl": "https://platgesdelsud.com/cursa.html",
+          "source": "organització"
         }
       ]
     },
@@ -4230,7 +4397,17 @@
         "lockedFields": [
           "distances"
         ]
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2026,
+          "modality": "20,5 km (trail)",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/trail-gegants-i-cabuts-la-font-de-la-figuera-2026-258918728",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera-por-montana/trail-gegants-i-cabuts-la-font-de-la-figuera-2026-258918728",
+          "source": "comunitat"
+        }
+      ]
     },
     {
       "id": "auto-multiesport-a3b24e78b8c0",
@@ -4271,7 +4448,17 @@
             "checkedAt": "2026-12-28T14:10:49.833Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2026,
+          "modality": "8,4 km",
+          "url": "https://es.wikiloc.com/rutas-carrera/volta-a-peu-alfarrasi-255342128",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera/volta-a-peu-alfarrasi-255342128",
+          "source": "comunitat"
+        }
+      ]
     },
     {
       "id": "auto-multiesport-21419015a7f0",
@@ -4312,7 +4499,17 @@
             "checkedAt": "2026-12-28T14:10:49.833Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2025,
+          "modality": "7,5 km",
+          "url": "https://es.wikiloc.com/rutas-carrera/volta-a-peu-a-albaida-2025-202440986",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera/volta-a-peu-a-albaida-2025-202440986",
+          "source": "comunitat"
+        }
+      ]
     },
     {
       "id": "auto-cronorunner-1085b037983a",
@@ -4324,7 +4521,7 @@
       "lon": -0.461,
       "location": "Picassent; consulta l’eixida en la convocatòria",
       "distances": [
-        1
+        10
       ],
       "type": "popular",
       "sourceIds": [
@@ -4337,8 +4534,8 @@
         }
       ],
       "url": "https://inscripciones.cronorunner.com/evento/viii-10k-ciutat-de-picassent",
-      "note": "10k: 1 km (09:00)",
-      "verifiedAt": "2026-12-23",
+      "note": "10K: 10 km (09:00). La plataforma indica 1.000 metres, però el nom de la prova i la modalitat són de 10 km.",
+      "verifiedAt": "2026-12-28",
       "verification": "automatic",
       "automation": {
         "checkedAt": "2026-12-28T14:10:49.833Z",
@@ -4352,7 +4549,10 @@
             "location": null,
             "checkedAt": "2026-12-28T14:10:49.833Z"
           }
-        }
+        },
+        "lockedFields": [
+          "distances"
+        ]
       }
     },
     {
@@ -4466,7 +4666,33 @@
         "lockedFields": [
           "location"
         ]
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2023,
+          "modality": "30 km",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/long-trail-30k-trail-tres-culturas-subida-pico-chelva-139819131",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera-por-montana/long-trail-30k-trail-tres-culturas-subida-pico-chelva-139819131",
+          "source": "organització"
+        },
+        {
+          "kind": "wikiloc",
+          "year": 2023,
+          "modality": "16 km",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/trail-16k-trail-de-las-tres-culturas-subida-pico-chelva-139760524",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera-por-montana/trail-16k-trail-de-las-tres-culturas-subida-pico-chelva-139760524",
+          "source": "organització"
+        },
+        {
+          "kind": "wikiloc",
+          "year": 2023,
+          "modality": "10,5 km",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/sprint-trail-10-5-k-trail-de-las-tres-culturas-subida-pico-chelva-139761078",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera-por-montana/sprint-trail-10-5-k-trail-de-las-tres-culturas-subida-pico-chelva-139761078",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "auto-multiesport-1edfd22d52c5",
@@ -4507,7 +4733,17 @@
             "checkedAt": "2026-12-28T14:10:49.833Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2025,
+          "modality": "7 km",
+          "url": "https://es.wikiloc.com/rutas-carrera/volta-a-peu-belgida-2025-youtube-mountains-eye-210982275",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera/volta-a-peu-belgida-2025-youtube-mountains-eye-210982275",
+          "source": "comunitat"
+        }
+      ]
     },
     {
       "id": "trail-requena-rebollar-2027",
@@ -4598,7 +4834,17 @@
             "checkedAt": "2026-12-28T14:10:49.833Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2025,
+          "modality": "10 km",
+          "url": "https://es.wikiloc.com/rutas-carrera/10k-sueca-2025-youtube-mountains-eye-209157666",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera/10k-sueca-2025-youtube-mountains-eye-209157666",
+          "source": "comunitat"
+        }
+      ]
     },
     {
       "id": "auto-multiesport-d62233acf2dc",
@@ -4639,7 +4885,17 @@
             "checkedAt": "2026-12-28T14:10:49.833Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2026,
+          "modality": "7,5 km",
+          "url": "https://es.wikiloc.com/rutas-carrera/volta-a-peu-de-beniganim-251440781",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera/volta-a-peu-de-beniganim-251440781",
+          "source": "comunitat"
+        }
+      ]
     },
     {
       "id": "oberta-mar-2027",
@@ -4854,7 +5110,17 @@
             "checkedAt": "2026-12-28T14:10:49.833Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2024,
+          "modality": "10 km",
+          "url": "https://es.wikiloc.com/rutas-carrera/10k-lolleria-169904686",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera/10k-lolleria-169904686",
+          "source": "comunitat"
+        }
+      ]
     },
     {
       "id": "auto-cronorunner-e498a01af55d",
@@ -4895,7 +5161,17 @@
             "checkedAt": "2026-12-28T14:10:49.833Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2026,
+          "modality": "21 km",
+          "url": "https://es.wikiloc.com/rutas-carrera/media-maraton-alcaser-2026-263506734",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera/media-maraton-alcaser-2026-263506734",
+          "source": "comunitat"
+        }
+      ]
     },
     {
       "id": "auto-cronorunner-4b6a01e6694e",
@@ -4936,7 +5212,17 @@
             "checkedAt": "2026-12-28T14:10:49.833Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2025,
+          "modality": "10 km",
+          "url": "https://es.wikiloc.com/rutas-carrera/10k-silla-02-02-2025-210721601",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera/10k-silla-02-02-2025-210721601",
+          "source": "comunitat"
+        }
+      ]
     },
     {
       "id": "auto-fdm-494b0f1d49c9",
@@ -5083,7 +5369,17 @@
             "checkedAt": "2026-12-28T14:10:49.833Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2025,
+          "modality": "7,5 km",
+          "url": "https://es.wikiloc.com/rutas-carrera/volta-a-peu-benicolet-2025-youtube-mountains-eye-216343061",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera/volta-a-peu-benicolet-2025-youtube-mountains-eye-216343061",
+          "source": "comunitat"
+        }
+      ]
     },
     {
       "id": "auto-fdm-a3916bf9b35e",
@@ -5175,7 +5471,17 @@
             "checkedAt": "2026-12-28T14:10:49.833Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2025,
+          "modality": "7 km",
+          "url": "https://es.wikiloc.com/rutas-carrera/volta-a-peu-agullent-2025-216902959",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera/volta-a-peu-agullent-2025-216902959",
+          "source": "comunitat"
+        }
+      ]
     },
     {
       "id": "auto-cronorunner-b5b516f4b969",
@@ -5216,7 +5522,17 @@
             "checkedAt": "2026-12-28T14:10:49.833Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2025,
+          "modality": "8 km",
+          "url": "https://es.wikiloc.com/rutas-carrera/volta-a-peu-almussafes-2025-nocturna-8k-youtube-mountains-eye-220310640",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera/volta-a-peu-almussafes-2025-nocturna-8k-youtube-mountains-eye-220310640",
+          "source": "comunitat"
+        }
+      ]
     },
     {
       "id": "auto-multiesport-9306126278ff",
@@ -5352,7 +5668,17 @@
             "checkedAt": "2026-12-28T14:10:49.833Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2025,
+          "modality": "7,2 km",
+          "url": "https://es.wikiloc.com/rutas-carrera/volta-a-peu-bocairent-2025-220153775",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera/volta-a-peu-bocairent-2025-220153775",
+          "source": "comunitat"
+        }
+      ]
     },
     {
       "id": "auto-multiesport-de30ca5534b2",
@@ -5442,7 +5768,17 @@
             "checkedAt": "2026-12-28T14:10:49.833Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2025,
+          "modality": "7 km",
+          "url": "https://es.wikiloc.com/rutas-carrera/volta-peu-pinet-2025-youtube-mountains-eye-231415698",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera/volta-peu-pinet-2025-youtube-mountains-eye-231415698",
+          "source": "comunitat"
+        }
+      ]
     },
     {
       "id": "auto-cronorunner-490e79040205",
@@ -5467,8 +5803,8 @@
         }
       ],
       "url": "https://inscripciones.cronorunner.com/evento/xxv-volta-a-peu-pel-xuquer-riola",
-      "note": "8k: 8 km (09:00)",
-      "verifiedAt": "2026-12-18",
+      "note": "8k: 8 km (20:00)",
+      "verifiedAt": "2026-12-28",
       "verification": "automatic",
       "automation": {
         "checkedAt": "2026-12-28T14:10:49.833Z",
@@ -5484,7 +5820,16 @@
           }
         }
       },
-      "automaticNote": "Canvi detectat el 2026-12-25: time. Consulta la convocatòria actualitzada; les notes de la revisió manual són històriques."
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2025,
+          "modality": "8 km",
+          "url": "https://es.wikiloc.com/rutas-carrera/xxiii-volta-a-peu-pel-xuquer-riola-recorrido-2025-youtube-mountains-eye-235222614",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera/xxiii-volta-a-peu-pel-xuquer-riola-recorrido-2025-youtube-mountains-eye-235222614",
+          "source": "comunitat"
+        }
+      ]
     },
     {
       "id": "auto-multiesport-f9d6a2682644",
@@ -5615,7 +5960,17 @@
             "checkedAt": "2026-12-28T14:10:49.833Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2024,
+          "modality": "7,4 km",
+          "url": "https://es.wikiloc.com/rutas-carrera/quatretonda-180522958",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera/quatretonda-180522958",
+          "source": "comunitat"
+        }
+      ]
     },
     {
       "id": "auto-cronorunner-dde30a436252",
@@ -5656,7 +6011,17 @@
             "checkedAt": "2026-12-28T14:10:49.833Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2026,
+          "modality": "15 km",
+          "url": "https://es.wikiloc.com/rutas-carrera/xiii-gran-fons-alfafar-2026-260856865",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera/xiii-gran-fons-alfafar-2026-260856865",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "auto-multiesport-ab6048fd4f88",
@@ -5811,7 +6176,17 @@
             "checkedAt": "2026-12-28T14:10:49.833Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2022,
+          "modality": "7,5 km",
+          "url": "https://es.wikiloc.com/rutas-carrera/cross-de-sant-rafael-ontinyent-24-09-22-115607948",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera/cross-de-sant-rafael-ontinyent-24-09-22-115607948",
+          "source": "comunitat"
+        }
+      ]
     },
     {
       "id": "auto-vcr-acf720e36f0b",
@@ -5869,7 +6244,17 @@
         "lockedFields": [
           "location"
         ]
-      }
+      },
+      "routes": [
+        {
+          "kind": "pdf",
+          "year": 2025,
+          "modality": "15 km",
+          "url": "https://15knocturnavalencia.com/wp-content/uploads/2025/07/15KNV-2025_CIRCUITO.pdf",
+          "sourceUrl": "https://15knocturnavalencia.com/recorrido-2/",
+          "source": "organització"
+        }
+      ]
     },
     {
       "id": "auto-cronorunner-ff1f493e774a",
@@ -6057,7 +6442,17 @@
             "checkedAt": "2026-12-28T14:10:49.833Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "wikiloc",
+          "year": 2026,
+          "modality": "15,3 km",
+          "url": "https://es.wikiloc.com/rutas-carrera-por-montana/volta-pel-benicadell-salem-2026-292030637",
+          "sourceUrl": "https://es.wikiloc.com/rutas-carrera-por-montana/volta-pel-benicadell-salem-2026-292030637",
+          "source": "comunitat"
+        }
+      ]
     },
     {
       "id": "mitja-valencia-2027",
@@ -6235,7 +6630,17 @@
             "checkedAt": "2026-12-28T14:10:49.833Z"
           }
         }
-      }
+      },
+      "routes": [
+        {
+          "kind": "map",
+          "year": 2026,
+          "modality": "10 km",
+          "url": "https://www.pasras.es/recorrido/",
+          "sourceUrl": "https://www.pasras.es/recorrido/",
+          "source": "organització"
+        }
+      ]
     }
   ],
   "pending": [
