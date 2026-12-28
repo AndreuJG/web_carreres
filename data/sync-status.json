@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-28T09:27:22.863Z",
+  "checkedAt": "2026-12-28T14:10:49.833Z",
   "today": "2026-12-28",
   "status": "partial",
   "window": {
@@ -9,15 +9,7 @@
     "province": "46",
     "radiusKm": null
   },
-  "changes": [
-    {
-      "kind": "added",
-      "id": "auto-mychip-96832a8b271b",
-      "name": "Serralades de Barxeta - Mabu 2027, LMVS. 26/27",
-      "url": "https://www.mychip.es/e/serralades-de-barxera-mabu-2027-lmvs-2627",
-      "source": "mychip"
-    }
-  ],
+  "changes": [],
   "pending": [
     {
       "name": "VIII Trail Kids 3 Pics Vilamarxant",
@@ -285,7 +277,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-28T09:27:22.863Z",
+      "checkedAt": "2026-12-28T14:10:49.833Z",
       "status": "ok",
       "catalogEntries": 73,
       "read": 86,
@@ -1250,7 +1242,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-28T09:27:22.863Z",
+      "checkedAt": "2026-12-28T14:10:49.833Z",
       "status": "ok",
       "catalogEntries": 18,
       "read": 22,
@@ -1566,7 +1558,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-28T09:27:22.863Z",
+      "checkedAt": "2026-12-28T14:10:49.833Z",
       "status": "ok",
       "catalogEntries": 18,
       "read": 18,
@@ -1828,7 +1820,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-28T09:27:22.863Z",
+      "checkedAt": "2026-12-28T14:10:49.833Z",
       "status": "ok",
       "catalogEntries": 38,
       "read": 43,
@@ -2352,7 +2344,7 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-28T09:27:22.863Z",
+      "checkedAt": "2026-12-28T14:10:49.833Z",
       "status": "ok",
       "catalogEntries": 23,
       "read": 21,
@@ -2592,7 +2584,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-28T09:27:22.863Z",
+      "checkedAt": "2026-12-28T14:10:49.833Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 3,
@@ -2641,10 +2633,10 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-28T09:27:22.863Z",
+      "checkedAt": "2026-12-28T14:10:49.833Z",
       "status": "ok",
-      "catalogEntries": 26,
-      "read": 23,
+      "catalogEntries": 25,
+      "read": 22,
       "eligible": 15,
       "errors": [],
       "withdrawn": [],
@@ -2816,16 +2808,6 @@
           "status": "eligible"
         },
         {
-          "url": "https://www.valenciaciudaddelrunning.com/evento/san-silvestre-solidaria-carpesa/",
-          "name": "San Silvestre Solidaria Carpesa",
-          "date": "2026-12-27",
-          "town": "Carpesa",
-          "distances": [],
-          "time": "10:00",
-          "status": "excluded",
-          "reason": "Fora del període"
-        },
-        {
           "url": "https://www.valenciaciudaddelrunning.com/evento/san-silvestre-valencia/",
           "name": "San Silvestre Valencia 2026",
           "date": "2026-12-30",
@@ -2918,7 +2900,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-28T09:27:22.863Z",
+      "checkedAt": "2026-12-28T14:10:49.833Z",
       "status": "ok",
       "catalogEntries": 22,
       "read": 22,
@@ -3187,7 +3169,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-28T09:27:22.863Z",
+      "checkedAt": "2026-12-28T14:10:49.833Z",
       "status": "partial",
       "catalogEntries": 0,
       "read": 3,
@@ -3241,7 +3223,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-28T09:27:22.863Z",
+      "checkedAt": "2026-12-28T14:10:49.833Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -3278,7 +3260,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-28T09:27:22.863Z",
+      "checkedAt": "2026-12-28T14:10:49.833Z",
       "status": "ok",
       "catalogEntries": 5,
       "read": 9,
@@ -3387,6 +3369,20 @@
           "status": "eligible"
         },
         {
+          "url": "https://www.mychip.es/e/serralades-de-barxera-mabu-2027-lmvs-2627",
+          "name": "Serralades de Barxeta - Mabu 2027, LMVS. 26/27",
+          "date": "2027-01-17",
+          "town": "Barxeta",
+          "distances": [
+            12,
+            12.5,
+            20.5,
+            42
+          ],
+          "time": "07:00",
+          "status": "eligible"
+        },
+        {
           "url": "https://www.mychip.es/e/san-silvestre-vallera-2026",
           "name": "San Silvestre Vallera 2026",
           "status": "excluded",
@@ -3403,20 +3399,6 @@
           "name": "VIII ALMÈDIA TRAIL ‐ CALLOSA D’EN SARRIÀ, 9e. Circuit Trail Marina 26/27",
           "status": "excluded",
           "reason": "Fora de la província"
-        },
-        {
-          "url": "https://www.mychip.es/e/serralades-de-barxera-mabu-2027-lmvs-2627",
-          "name": "Serralades de Barxeta - Mabu 2027, LMVS. 26/27",
-          "date": "2027-01-17",
-          "town": "Barxeta",
-          "distances": [
-            12,
-            12.5,
-            20.5,
-            42
-          ],
-          "time": "07:00",
-          "status": "eligible"
         }
       ]
     }
