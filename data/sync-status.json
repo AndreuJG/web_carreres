@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-28T14:10:49.833Z",
+  "checkedAt": "2026-12-28T17:34:12.879Z",
   "today": "2026-12-28",
-  "status": "partial",
+  "status": "ok",
   "window": {
     "after": "2026-12-28",
     "through": "2027-12-28",
@@ -277,7 +277,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-28T14:10:49.833Z",
+      "checkedAt": "2026-12-28T17:34:12.879Z",
       "status": "ok",
       "catalogEntries": 73,
       "read": 86,
@@ -1242,7 +1242,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-28T14:10:49.833Z",
+      "checkedAt": "2026-12-28T17:34:12.879Z",
       "status": "ok",
       "catalogEntries": 18,
       "read": 22,
@@ -1558,7 +1558,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-28T14:10:49.833Z",
+      "checkedAt": "2026-12-28T17:34:12.879Z",
       "status": "ok",
       "catalogEntries": 18,
       "read": 18,
@@ -1820,7 +1820,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-28T14:10:49.833Z",
+      "checkedAt": "2026-12-28T17:34:12.879Z",
       "status": "ok",
       "catalogEntries": 38,
       "read": 43,
@@ -2344,7 +2344,7 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-28T14:10:49.833Z",
+      "checkedAt": "2026-12-28T17:34:12.879Z",
       "status": "ok",
       "catalogEntries": 23,
       "read": 21,
@@ -2584,7 +2584,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-28T14:10:49.833Z",
+      "checkedAt": "2026-12-28T17:34:12.879Z",
       "status": "ok",
       "catalogEntries": 2,
       "read": 3,
@@ -2633,7 +2633,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-28T14:10:49.833Z",
+      "checkedAt": "2026-12-28T17:34:12.879Z",
       "status": "ok",
       "catalogEntries": 25,
       "read": 22,
@@ -2900,7 +2900,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-28T14:10:49.833Z",
+      "checkedAt": "2026-12-28T17:34:12.879Z",
       "status": "ok",
       "catalogEntries": 22,
       "read": 22,
@@ -3169,17 +3169,12 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-28T14:10:49.833Z",
-      "status": "partial",
+      "checkedAt": "2026-12-28T17:34:12.879Z",
+      "status": "ok",
       "catalogEntries": 0,
       "read": 3,
       "eligible": 0,
-      "errors": [
-        {
-          "stage": "catalog",
-          "message": "Catàleg estructurat RunCáncer buit o canviat"
-        }
-      ],
+      "errors": [],
       "withdrawn": [],
       "decisions": [
         {
@@ -3223,7 +3218,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-28T14:10:49.833Z",
+      "checkedAt": "2026-12-28T17:34:12.879Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -3260,7 +3255,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-28T14:10:49.833Z",
+      "checkedAt": "2026-12-28T17:34:12.879Z",
       "status": "ok",
       "catalogEntries": 5,
       "read": 9,
