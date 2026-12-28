@@ -252,3 +252,16 @@ test('una cursa amb un altre enllaç vigent no s’amaga',()=>{
  const {data}=mergeCandidates(seeded,[],day,stamp,[race.url]);
  assert.equal(data.races.find(r=>r.id===race.id).withdrawal,undefined);
 });
+
+test('RunCáncer sense temporada no és un error, però un canvi de format sí', async () => {
+  const def = SOURCE_DEFINITIONS.find(source => source.id === 'runcancer');
+  const read = html => discover(def, async () => ({text: html}), '2026-12-28');
+  const list = body => `<div id="evcal_list" class="eventon_events_list">${body}</div>`;
+  const none = '<div class="eventon_list_event no_events"><p class="no_events">No Events</p></div>';
+  assert.deepEqual(await read(list(none)), {items: [], errors: []});
+  const changed = /buit o canviat/;
+  await assert.rejects(read('<main>Carreres</main>'), changed);
+  await assert.rejects(read(list('')), changed);
+  await assert.rejects(read(list('<div class="eventon_list_event">Alcàsser</div>')), changed);
+  await assert.rejects(discover({...def, id: 'vcr'}, async () => ({text: list(none)}), '2026-12-28'), changed);
+});

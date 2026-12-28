@@ -27,7 +27,7 @@ No cal cap token de Vercel, servei de pagament ni ordinador encés. Les accions 
 | TopRun | Servei públic del calendari de portada i fitxes conegudes. |
 | Valencia Ciudad del Running | Esdeveniments estructurats del calendari i fitxes conegudes. |
 | FDM | Agenda i pàgines de paginació que publica; fitxes conegudes. |
-| RunCáncer | Calendari estructurat i convocatòries conegudes. |
+| RunCáncer | Calendari estructurat i convocatòries conegudes. Entre temporades s’accepta el calendari buit només si la pàgina mostra «No Events». |
 | RockTheSport | Actualització de les fitxes conegudes. No es presenta com una enumeració de tot el catàleg internacional: la cerca pública general necessita accés addicional. |
 | Mychip | Pròximes convocatòries que publica la portada i fitxes conegudes, amb enllaços a RockTheSport quan n’hi ha. La portada limita el nombre de proves descobertes. |
 

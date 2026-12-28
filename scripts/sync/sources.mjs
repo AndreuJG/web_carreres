@@ -73,7 +73,9 @@ export async function discover(def,request,today){
   for(const url of pages.slice(0,20))add(running(links((await request(url)).text,def.base,def.path)));
  }else if(['vcr','runcancer'].includes(def.id)){
   const html=(await request(def.catalogs[0])).text,$=page(html),events=eventsLd($);
-  if(!events.length)throw Error(`Catàleg estructurat ${def.name} buit o canviat`);
+  // Between seasons RunCáncer says so explicitly; an empty page without that message may be a format change.
+  const offSeason=def.id==='runcancer'&&$('#evcal_list .no_events').length>0&&!$('#evcal_list .eventon_list_event:not(.no_events)').length;
+  if(!events.length&&!offSeason)throw Error(`Catàleg estructurat ${def.name} buit o canviat`);
   add(events.filter(e=>e.url).map(e=>({...ldCandidate(e,def.id),structured:e})));
  }else{
   for(const url of def.catalogs){
