@@ -125,3 +125,14 @@ test('Telegram distingix una carrera recuperada d’una nova o modificada i no a
   assert.equal(changed.label, 'Torna a l’agenda amb canvis');
   assert.deepEqual(changed.details, ['Hora: 09:00 → 10:00']);
 });
+
+test('several pages of one PDF stay as separate routes', () => {
+  const pdf = 'https://example.test/regulation';
+  const routes = [12, 13, 14].map(page => ({url: `${pdf}#page=${page}`, sourceUrl: pdf, source: 'organització',
+    kind: 'pdf', year: 2027, modality: `${page} km`}));
+  const race = {id: 'pages', name: 'Pages', date: '2027-02-07', routes: structuredClone(routes)};
+  const candidate = {date: '2027-02-07', distances: [12, 13, 14], sourceId: 'test',
+    routeLinks: [{url: pdf, label: 'Recorregut 12 km 2027', kind: 'pdf', years: ['2027'], marked: true, sourceUrl: pdf}]};
+  assert.deepEqual(mergeRouteLinks(race, candidate), []);
+  assert.deepEqual(race.routes, routes);
+});

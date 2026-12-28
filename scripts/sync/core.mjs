@@ -96,9 +96,11 @@ export function mergeRouteLinks(race, candidate) {
   const pending = [];
   const edition = Number(candidate.date.slice(0, 4));
   if (Number(race.date.slice(0, 4)) !== edition) return pending;
-  const routes = new Map((race.routes || []).map(route => [route.url.replace(/#.*$/, ''), route]));
+  // Several routes may be pages of one PDF, so only new links are compared without the fragment.
+  const routes = [...(race.routes || [])];
+  const known = new Set(routes.map(route => route.url.replace(/#.*$/, '')));
   for (const link of candidate.routeLinks || []) {
-    if (routes.has(link.url.replace(/#.*$/, ''))) continue;
+    if (known.has(link.url.replace(/#.*$/, ''))) continue;
     const distances = distancesFrom(link.label);
     const matching = candidate.distances.filter(km => distances.some(distance => Math.abs(distance - km) < 0.15));
     const km = matching.length === 1 && distances.length === 1 ? matching[0]
@@ -107,7 +109,8 @@ export function mergeRouteLinks(race, candidate) {
     const direct = ['gpx', 'tcx', 'fit'].includes(link.kind);
     if (km !== null && link.marked && (direct || link.kind === 'wikiloc' || link.kind === 'pdf')
         && editionMatches) {
-      routes.set(link.url.replace(/#.*$/, ''), {
+      known.add(link.url.replace(/#.*$/, ''));
+      routes.push({
         url: link.url, sourceUrl: link.sourceUrl, source: 'convocatòria', kind: link.kind,
         year: edition, modality: `${String(km).replace('.', ',')} km`
       });
@@ -116,7 +119,7 @@ export function mergeRouteLinks(race, candidate) {
         label: link.label, sourceUrl: link.sourceUrl, reason: 'Cal confirmar l’edició, la modalitat o el tipus de recorregut'});
     }
   }
-  if (routes.size) race.routes = [...routes.values()];
+  if (routes.length) race.routes = routes;
   return pending;
 }
 
