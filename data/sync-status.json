@@ -1,15 +1,38 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-28T17:34:12.879Z",
-  "today": "2026-12-28",
+  "checkedAt": "2026-12-29T09:27:36.092Z",
+  "today": "2026-12-29",
   "status": "ok",
   "window": {
-    "after": "2026-12-28",
-    "through": "2027-12-28",
+    "after": "2026-12-29",
+    "through": "2027-12-29",
     "province": "46",
     "radiusKm": null
   },
-  "changes": [],
+  "changes": [
+    {
+      "kind": "updated",
+      "id": "auto-cronorunner-4b6a01e6694e",
+      "fields": [
+        "date"
+      ],
+      "source": "cronorunner"
+    },
+    {
+      "kind": "added",
+      "id": "auto-sportmaniacs-e0fe15b523bc",
+      "name": "XII TRAIL ALCUDIA DE CRESPINS",
+      "url": "https://sportmaniacs.com/es/races/xii-trail-alcudia-de-crespins",
+      "source": "sportmaniacs"
+    },
+    {
+      "kind": "added",
+      "id": "auto-runatica-480bf95c0f81",
+      "name": "Trail Moviment Segó",
+      "url": "https://www.runatica.com/event/trail-moviment-sego-quart-de-les-valls-2027",
+      "source": "runatica"
+    }
+  ],
   "pending": [
     {
       "name": "VIII Trail Kids 3 Pics Vilamarxant",
@@ -277,11 +300,11 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-28T17:34:12.879Z",
+      "checkedAt": "2026-12-29T09:27:36.092Z",
       "status": "ok",
-      "catalogEntries": 73,
+      "catalogEntries": 72,
       "read": 86,
-      "eligible": 17,
+      "eligible": 16,
       "errors": [],
       "withdrawn": [],
       "decisions": [
@@ -508,7 +531,8 @@
             3.08
           ],
           "time": "20:00",
-          "status": "eligible"
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
           "url": "https://inscripciones.cronorunner.com/evento/14-sant-silvestre-solidaria-alginet",
@@ -642,7 +666,7 @@
         {
           "url": "https://inscripciones.cronorunner.com/evento/iii-10k-ciutat-de-silla",
           "name": "III 10K Ciutat de Silla",
-          "date": "2027-05-09",
+          "date": "2027-05-16",
           "town": "Silla",
           "distances": [
             10
@@ -702,7 +726,7 @@
           "distances": [],
           "time": null,
           "status": "excluded",
-          "reason": "Modalitat exclosa o abonament de circuit"
+          "reason": "Fora del període"
         },
         {
           "url": "https://inscripciones.cronorunner.com/evento/trailkids",
@@ -794,20 +818,20 @@
           "reason": "Fora de la província"
         },
         {
-          "url": "https://inscripciones.cronorunner.com/evento/xxvii-gran-fons-de-pucol",
-          "name": "XXVII Gran fons de Puçol",
+          "url": "https://inscripciones.cronorunner.com/evento/xxv-volta-a-peu-gavarda",
+          "name": "XXV Volta a peu Gavarda",
           "date": "2027-04-03",
-          "town": "Puçol",
+          "town": "Gavarda",
           "distances": [],
           "time": null,
           "status": "excluded",
           "reason": "Modalitat exclosa o abonament de circuit"
         },
         {
-          "url": "https://inscripciones.cronorunner.com/evento/xxv-volta-a-peu-gavarda",
-          "name": "XXV Volta a peu Gavarda",
+          "url": "https://inscripciones.cronorunner.com/evento/xxvii-gran-fons-de-pucol",
+          "name": "XXVII Gran fons de Puçol",
           "date": "2027-04-03",
-          "town": "Gavarda",
+          "town": "Puçol",
           "distances": [],
           "time": null,
           "status": "excluded",
@@ -934,6 +958,16 @@
           "reason": "Modalitat exclosa o abonament de circuit"
         },
         {
+          "url": "https://inscripciones.cronorunner.com/evento/xiii-volta-a-peu-sant-joanet",
+          "name": "XIII Volta a Peu Sant Joanet",
+          "date": "2027-06-12",
+          "town": "Sant Joanet",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
           "url": "https://inscripciones.cronorunner.com/evento/xxxviii-volta-a-peu-fibra-valencia-vila-d-alaquas",
           "name": "XXXVIII Volta a peu Fibra Valencia vila d'Alaquàs",
           "date": "2027-06-12",
@@ -948,16 +982,6 @@
           "name": "XV Trail Chulilla",
           "date": "2027-06-12",
           "town": "Chulilla",
-          "distances": [],
-          "time": null,
-          "status": "excluded",
-          "reason": "Modalitat exclosa o abonament de circuit"
-        },
-        {
-          "url": "https://inscripciones.cronorunner.com/evento/xiii-volta-a-peu-sant-joanet",
-          "name": "XIII Volta a Peu Sant Joanet",
-          "date": "2027-06-12",
-          "town": "Sant Joanet",
           "distances": [],
           "time": null,
           "status": "excluded",
@@ -1092,20 +1116,20 @@
           "reason": "Fora de la província"
         },
         {
-          "url": "https://inscripciones.cronorunner.com/evento/xxxv-volta-a-peu-el-puig",
-          "name": "XXXV Volta a peu El Puig",
+          "url": "https://inscripciones.cronorunner.com/evento/xxv-volta-a-peu-catadau",
+          "name": "XXV Volta a peu Catadau",
           "date": "2027-09-11",
-          "town": "El Puig",
+          "town": "Catadau",
           "distances": [],
           "time": null,
           "status": "excluded",
           "reason": "Modalitat exclosa o abonament de circuit"
         },
         {
-          "url": "https://inscripciones.cronorunner.com/evento/xxv-volta-a-peu-catadau",
-          "name": "XXV Volta a peu Catadau",
+          "url": "https://inscripciones.cronorunner.com/evento/xxxv-volta-a-peu-el-puig",
+          "name": "XXXV Volta a peu El Puig",
           "date": "2027-09-11",
-          "town": "Catadau",
+          "town": "El Puig",
           "distances": [],
           "time": null,
           "status": "excluded",
@@ -1242,11 +1266,11 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-28T17:34:12.879Z",
+      "checkedAt": "2026-12-29T09:27:36.092Z",
       "status": "ok",
       "catalogEntries": 18,
-      "read": 22,
-      "eligible": 11,
+      "read": 23,
+      "eligible": 12,
       "errors": [],
       "withdrawn": [],
       "decisions": [
@@ -1520,6 +1544,18 @@
           "reason": "Modalitat o abonament exclòs"
         },
         {
+          "url": "https://sportmaniacs.com/es/races/xii-trail-alcudia-de-crespins",
+          "name": "XII TRAIL ALCUDIA DE CRESPINS",
+          "date": "2027-02-28",
+          "town": "L'Alcúdia de Crespìns",
+          "distances": [
+            21,
+            41
+          ],
+          "time": "08:00",
+          "status": "eligible"
+        },
+        {
           "url": "https://sportmaniacs.com/es/races/san-silvestre-gilet-2026",
           "name": "SAN SILVESTRE GILET 2026",
           "date": "2026-12-31",
@@ -1558,11 +1594,11 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-28T17:34:12.879Z",
+      "checkedAt": "2026-12-29T09:27:36.092Z",
       "status": "ok",
-      "catalogEntries": 18,
-      "read": 18,
-      "eligible": 3,
+      "catalogEntries": 20,
+      "read": 20,
+      "eligible": 4,
       "errors": [],
       "withdrawn": [],
       "decisions": [
@@ -1691,6 +1727,18 @@
           "reason": "Fora de la província"
         },
         {
+          "url": "https://www.runatica.com/event/trail-moviment-sego-quart-de-les-valls-2027",
+          "name": "Trail Moviment Segó",
+          "date": "2027-03-07",
+          "town": "Quart de les Valls",
+          "distances": [
+            10,
+            21
+          ],
+          "time": "08:00",
+          "status": "eligible"
+        },
+        {
           "url": "https://www.runatica.com/event/ii-saltamontes-trail-rascana-segorbe-2027",
           "name": "II Saltamontes Trail Rascaña",
           "date": "2027-03-14",
@@ -1729,6 +1777,19 @@
             88
           ],
           "time": "08:00",
+          "status": "excluded",
+          "reason": "Fora de la província"
+        },
+        {
+          "url": "https://www.runatica.com/event/vii-trail-friolero-frias-albarracin-2027",
+          "name": "VII Trail Friolero",
+          "date": "2027-04-17",
+          "town": "Frías de Albarracín",
+          "distances": [
+            11,
+            20
+          ],
+          "time": null,
           "status": "excluded",
           "reason": "Fora de la província"
         },
@@ -1820,7 +1881,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-28T17:34:12.879Z",
+      "checkedAt": "2026-12-29T09:27:36.092Z",
       "status": "ok",
       "catalogEntries": 38,
       "read": 43,
@@ -2344,7 +2405,7 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-28T17:34:12.879Z",
+      "checkedAt": "2026-12-29T09:27:36.092Z",
       "status": "ok",
       "catalogEntries": 23,
       "read": 21,
@@ -2584,9 +2645,9 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-28T17:34:12.879Z",
+      "checkedAt": "2026-12-29T09:27:36.092Z",
       "status": "ok",
-      "catalogEntries": 2,
+      "catalogEntries": 1,
       "read": 3,
       "eligible": 1,
       "errors": [],
@@ -2610,7 +2671,7 @@
           "date": "2026-12-28",
           "town": "Rocafort",
           "distances": [
-            5
+            4.75
           ],
           "time": "20:00",
           "status": "excluded",
@@ -2633,7 +2694,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-28T17:34:12.879Z",
+      "checkedAt": "2026-12-29T09:27:36.092Z",
       "status": "ok",
       "catalogEntries": 25,
       "read": 22,
@@ -2900,7 +2961,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-28T17:34:12.879Z",
+      "checkedAt": "2026-12-29T09:27:36.092Z",
       "status": "ok",
       "catalogEntries": 22,
       "read": 22,
@@ -3169,7 +3230,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-28T17:34:12.879Z",
+      "checkedAt": "2026-12-29T09:27:36.092Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 3,
@@ -3218,7 +3279,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-28T17:34:12.879Z",
+      "checkedAt": "2026-12-29T09:27:36.092Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -3255,7 +3316,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-28T17:34:12.879Z",
+      "checkedAt": "2026-12-29T09:27:36.092Z",
       "status": "ok",
       "catalogEntries": 5,
       "read": 9,
