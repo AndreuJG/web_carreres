@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-29T09:27:36.092Z",
+  "checkedAt": "2026-12-29T13:28:49.570Z",
   "today": "2026-12-29",
   "status": "ok",
   "window": {
@@ -12,25 +12,11 @@
   "changes": [
     {
       "kind": "updated",
-      "id": "auto-cronorunner-4b6a01e6694e",
-      "fields": [
-        "date"
-      ],
-      "source": "cronorunner"
-    },
-    {
-      "kind": "added",
       "id": "auto-sportmaniacs-e0fe15b523bc",
-      "name": "XII TRAIL ALCUDIA DE CRESPINS",
-      "url": "https://sportmaniacs.com/es/races/xii-trail-alcudia-de-crespins",
+      "fields": [
+        "distances"
+      ],
       "source": "sportmaniacs"
-    },
-    {
-      "kind": "added",
-      "id": "auto-runatica-480bf95c0f81",
-      "name": "Trail Moviment Segó",
-      "url": "https://www.runatica.com/event/trail-moviment-sego-quart-de-les-valls-2027",
-      "source": "runatica"
     }
   ],
   "pending": [
@@ -300,7 +286,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-29T09:27:36.092Z",
+      "checkedAt": "2026-12-29T13:28:49.570Z",
       "status": "ok",
       "catalogEntries": 72,
       "read": 86,
@@ -1266,9 +1252,9 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-29T09:27:36.092Z",
+      "checkedAt": "2026-12-29T13:28:49.570Z",
       "status": "ok",
-      "catalogEntries": 18,
+      "catalogEntries": 19,
       "read": 23,
       "eligible": 12,
       "errors": [],
@@ -1496,6 +1482,19 @@
           "status": "eligible"
         },
         {
+          "url": "https://sportmaniacs.com/es/races/xii-trail-alcudia-de-crespins",
+          "name": "XII TRAIL ALCUDIA DE CRESPINS",
+          "date": "2027-02-28",
+          "town": "L'Alcúdia de Crespìns",
+          "distances": [
+            10,
+            21,
+            41
+          ],
+          "time": "08:00",
+          "status": "eligible"
+        },
+        {
           "url": "https://sportmaniacs.com/es/races/xviii-edicion-de-la-subida-al-pico-de-chelva-2027",
           "name": "XVIII Edición de la Subida al Pico de Chelva 2027",
           "date": "2027-04-11",
@@ -1544,18 +1543,6 @@
           "reason": "Modalitat o abonament exclòs"
         },
         {
-          "url": "https://sportmaniacs.com/es/races/xii-trail-alcudia-de-crespins",
-          "name": "XII TRAIL ALCUDIA DE CRESPINS",
-          "date": "2027-02-28",
-          "town": "L'Alcúdia de Crespìns",
-          "distances": [
-            21,
-            41
-          ],
-          "time": "08:00",
-          "status": "eligible"
-        },
-        {
           "url": "https://sportmaniacs.com/es/races/san-silvestre-gilet-2026",
           "name": "SAN SILVESTRE GILET 2026",
           "date": "2026-12-31",
@@ -1594,7 +1581,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-29T09:27:36.092Z",
+      "checkedAt": "2026-12-29T13:28:49.570Z",
       "status": "ok",
       "catalogEntries": 20,
       "read": 20,
@@ -1664,6 +1651,18 @@
           "status": "eligible"
         },
         {
+          "url": "https://www.runatica.com/event/trail-moviment-sego-quart-de-les-valls-2027",
+          "name": "Trail Moviment Segó",
+          "date": "2027-03-07",
+          "town": "Quart de les Valls",
+          "distances": [
+            10,
+            21
+          ],
+          "time": "08:00",
+          "status": "eligible"
+        },
+        {
           "url": "https://www.runatica.com/event/v-san-silvestre-arguisuelas-2026",
           "name": "La Arguisueleña San Silvestre Rural",
           "date": "2026-12-31",
@@ -1725,18 +1724,6 @@
           "time": "08:30",
           "status": "excluded",
           "reason": "Fora de la província"
-        },
-        {
-          "url": "https://www.runatica.com/event/trail-moviment-sego-quart-de-les-valls-2027",
-          "name": "Trail Moviment Segó",
-          "date": "2027-03-07",
-          "town": "Quart de les Valls",
-          "distances": [
-            10,
-            21
-          ],
-          "time": "08:00",
-          "status": "eligible"
         },
         {
           "url": "https://www.runatica.com/event/ii-saltamontes-trail-rascana-segorbe-2027",
@@ -1881,7 +1868,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-29T09:27:36.092Z",
+      "checkedAt": "2026-12-29T13:28:49.570Z",
       "status": "ok",
       "catalogEntries": 38,
       "read": 43,
@@ -2405,7 +2392,7 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-29T09:27:36.092Z",
+      "checkedAt": "2026-12-29T13:28:49.570Z",
       "status": "ok",
       "catalogEntries": 23,
       "read": 21,
@@ -2645,7 +2632,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-29T09:27:36.092Z",
+      "checkedAt": "2026-12-29T13:28:49.570Z",
       "status": "ok",
       "catalogEntries": 1,
       "read": 3,
@@ -2694,7 +2681,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-29T09:27:36.092Z",
+      "checkedAt": "2026-12-29T13:28:49.570Z",
       "status": "ok",
       "catalogEntries": 25,
       "read": 22,
@@ -2961,7 +2948,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-29T09:27:36.092Z",
+      "checkedAt": "2026-12-29T13:28:49.570Z",
       "status": "ok",
       "catalogEntries": 22,
       "read": 22,
@@ -3230,7 +3217,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-29T09:27:36.092Z",
+      "checkedAt": "2026-12-29T13:28:49.570Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 3,
@@ -3279,7 +3266,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-29T09:27:36.092Z",
+      "checkedAt": "2026-12-29T13:28:49.570Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -3316,7 +3303,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-29T09:27:36.092Z",
+      "checkedAt": "2026-12-29T13:28:49.570Z",
       "status": "ok",
       "catalogEntries": 5,
       "read": 9,
