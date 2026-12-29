@@ -1,13 +1,4 @@
 {
-  "catalog": "200f3acdf256b43269e99529cdb83a0d85ed70c4",
-  "lastSentDay": "2026-12-28",
-  "pending": {
-    "catalog": "aed724810ca257b90e3830ce5ce6c460719cfbc8",
-    "parts": [
-      {
-        "text": "<b>Novetats de Córrer a prop · 29/12/2026</b>\n\n<b>Canvi</b> · <a href=\"https://www.mychip.es/e/serralades-de-barxera-mabu-2027-lmvs-2627\">Serralades de Barxeta - Mabu 2027, LMVS. 26/27</a>\nBarxeta · Distància: 12 / 12,5 / 20,5 / 42 km → 12,5 / 20,5 / 42 km\nFont: Mychip\n\n<b>Canvi</b> · <a href=\"https://inscripciones.cronorunner.com/evento/xxi-gran-fons-raimon-soria-turis\">XXI Gran Fons Raimon Soria - Turís</a>\nTurís · Distància: 0,6 / 1 / 2 / 8,6 / 15,9 km → 0,6 / 1 / 1,6 / 2 / 8,6 / 15,9 km\nFont: Cronorunner\n\n<b>Canvi</b> · <a href=\"https://inscripciones.cronorunner.com/evento/viii-10k-ciutat-de-picassent\">VIII 10k Ciutat de Picassent</a>\nPicassent · Distància: 1 km → 10 km\nFont: Cronorunner\n\n<b>Estat de l’actualització</b>\n\nConsulta completada\n28/12/26 18:34 · hora de València\nPendent d’una consulta de hui.\n\n<a href=\"https://carreresprop.vercel.app/\">Consulta l’agenda</a>",
-        "messageId": 46
-      }
-    ]
-  }
+  "catalog": "aed724810ca257b90e3830ce5ce6c460719cfbc8",
+  "lastSentDay": "2026-12-29"
 }
