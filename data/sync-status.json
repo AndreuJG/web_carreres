@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-30T09:27:23.233Z",
+  "checkedAt": "2026-12-30T12:46:49.681Z",
   "today": "2026-12-30",
   "status": "partial",
   "window": {
@@ -9,15 +9,7 @@
     "province": "46",
     "radiusKm": null
   },
-  "changes": [
-    {
-      "kind": "added",
-      "id": "auto-cronorunner-5ba2033132f6",
-      "name": "XVII Carrera Popular Parque Natural del Túria",
-      "url": "https://inscripciones.cronorunner.com/evento/xvii-carrera-popular-parque-natural-del-turia",
-      "source": "cronorunner"
-    }
-  ],
+  "changes": [],
   "pending": [
     {
       "name": "VIII Trail Kids 3 Pics Vilamarxant",
@@ -304,7 +296,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-30T09:27:23.233Z",
+      "checkedAt": "2026-12-30T12:46:49.681Z",
       "status": "ok",
       "catalogEntries": 70,
       "read": 85,
@@ -635,6 +627,18 @@
           "status": "eligible"
         },
         {
+          "url": "https://inscripciones.cronorunner.com/evento/xvii-carrera-popular-parque-natural-del-turia",
+          "name": "XVII Carrera Popular Parque Natural del Túria",
+          "date": "2027-02-28",
+          "town": "Pedralba",
+          "distances": [
+            5,
+            10
+          ],
+          "time": "09:00",
+          "status": "eligible"
+        },
+        {
           "url": "https://inscripciones.cronorunner.com/evento/viii-10k-ciutat-de-picassent",
           "name": "VIII 10k Ciutat de Picassent",
           "date": "2027-04-10",
@@ -774,18 +778,6 @@
           "time": null,
           "status": "excluded",
           "reason": "Modalitat exclosa o abonament de circuit"
-        },
-        {
-          "url": "https://inscripciones.cronorunner.com/evento/xvii-carrera-popular-parque-natural-del-turia",
-          "name": "XVII Carrera Popular Parque Natural del Túria",
-          "date": "2027-02-28",
-          "town": "Pedralba",
-          "distances": [
-            5,
-            10
-          ],
-          "time": "09:00",
-          "status": "eligible"
         },
         {
           "url": "https://inscripciones.cronorunner.com/evento/carrera-solidaria-1km1vida-valencia-2027",
@@ -1262,7 +1254,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-30T09:27:23.233Z",
+      "checkedAt": "2026-12-30T12:46:49.681Z",
       "status": "ok",
       "catalogEntries": 20,
       "read": 24,
@@ -1432,6 +1424,18 @@
           "status": "eligible"
         },
         {
+          "url": "https://sportmaniacs.com/es/races/28ordf-carrera-popular-galapagos-3f",
+          "name": "28ª Carrera Popular Galápagos 3F",
+          "date": "2027-01-17",
+          "town": "València",
+          "distances": [
+            1,
+            5
+          ],
+          "time": "09:00",
+          "status": "eligible"
+        },
+        {
           "url": "https://sportmaniacs.com/es/races/vii-picaio-cim-trail-2027",
           "name": "VII PICAIO CIM TRAIL 2027",
           "date": "2027-01-17",
@@ -1553,18 +1557,6 @@
           "reason": "Modalitat o abonament exclòs"
         },
         {
-          "url": "https://sportmaniacs.com/es/races/28ordf-carrera-popular-galapagos-3f",
-          "name": "28ª Carrera Popular Galápagos 3F",
-          "date": "2027-01-17",
-          "town": "València",
-          "distances": [
-            1,
-            5
-          ],
-          "time": "09:00",
-          "status": "eligible"
-        },
-        {
           "url": "https://sportmaniacs.com/es/races/san-silvestre-gilet-2026",
           "name": "SAN SILVESTRE GILET 2026",
           "date": "2026-12-31",
@@ -1603,7 +1595,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-30T09:27:23.233Z",
+      "checkedAt": "2026-12-30T12:46:49.681Z",
       "status": "ok",
       "catalogEntries": 20,
       "read": 20,
@@ -1693,7 +1685,7 @@
             2,
             5
           ],
-          "time": "12:00",
+          "time": null,
           "status": "excluded",
           "reason": "Fora de la província"
         },
@@ -1890,7 +1882,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-30T09:27:23.233Z",
+      "checkedAt": "2026-12-30T12:46:49.681Z",
       "status": "ok",
       "catalogEntries": 38,
       "read": 43,
@@ -1999,7 +1991,7 @@
         },
         {
           "url": "https://multiesport.es/event/xi-trail-gegants-i-cabuts-de-la-font-de-la-figuera-trail/",
-          "name": "XI TRAIL GEGANTS I CABUTS DE LA FONT DE LA FIGUERA TRAIL",
+          "name": "2027 – XI TRAIL GEGANTS I CABUTS DE LA FONT DE LA FIGUERA TRAIL",
           "date": "2027-03-07",
           "town": "La Font de la Figuera",
           "distances": [
@@ -2414,7 +2406,7 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-30T09:27:23.233Z",
+      "checkedAt": "2026-12-30T12:46:49.681Z",
       "status": "ok",
       "catalogEntries": 24,
       "read": 22,
@@ -2664,7 +2656,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-30T09:27:23.233Z",
+      "checkedAt": "2026-12-30T12:46:49.681Z",
       "status": "ok",
       "catalogEntries": 1,
       "read": 3,
@@ -2713,7 +2705,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-30T09:27:23.233Z",
+      "checkedAt": "2026-12-30T12:46:49.681Z",
       "status": "ok",
       "catalogEntries": 25,
       "read": 22,
@@ -2980,7 +2972,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-30T09:27:23.233Z",
+      "checkedAt": "2026-12-30T12:46:49.681Z",
       "status": "ok",
       "catalogEntries": 22,
       "read": 22,
@@ -3249,7 +3241,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-30T09:27:23.233Z",
+      "checkedAt": "2026-12-30T12:46:49.681Z",
       "status": "partial",
       "catalogEntries": 0,
       "read": 3,
@@ -3303,7 +3295,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-30T09:27:23.233Z",
+      "checkedAt": "2026-12-30T12:46:49.681Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -3340,7 +3332,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-30T09:27:23.233Z",
+      "checkedAt": "2026-12-30T12:46:49.681Z",
       "status": "ok",
       "catalogEntries": 5,
       "read": 9,
