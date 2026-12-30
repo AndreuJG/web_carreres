@@ -1,22 +1,21 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-29T13:28:49.570Z",
-  "today": "2026-12-29",
-  "status": "ok",
+  "checkedAt": "2026-12-30T09:27:23.233Z",
+  "today": "2026-12-30",
+  "status": "partial",
   "window": {
-    "after": "2026-12-29",
-    "through": "2027-12-29",
+    "after": "2026-12-30",
+    "through": "2027-12-30",
     "province": "46",
     "radiusKm": null
   },
   "changes": [
     {
-      "kind": "updated",
-      "id": "auto-sportmaniacs-e0fe15b523bc",
-      "fields": [
-        "distances"
-      ],
-      "source": "sportmaniacs"
+      "kind": "added",
+      "id": "auto-cronorunner-5ba2033132f6",
+      "name": "XVII Carrera Popular Parque Natural del Túria",
+      "url": "https://inscripciones.cronorunner.com/evento/xvii-carrera-popular-parque-natural-del-turia",
+      "source": "cronorunner"
     }
   ],
   "pending": [
@@ -191,12 +190,12 @@
       ]
     },
     {
-      "name": "San Silvestre Valencia 2026",
+      "name": "XVI Volta a Peu a Palmera",
       "reason": "Distància de carrera sense confirmar",
       "sources": [
         {
-          "label": "vcr",
-          "url": "https://www.valenciaciudaddelrunning.com/evento/san-silvestre-valencia/"
+          "label": "crono4sports",
+          "url": "https://crono4sports.com/evento/xvi-volta-a-peu-a-palmera"
         }
       ]
     },
@@ -281,16 +280,35 @@
       ]
     }
   ],
-  "routePending": [],
+  "routePending": [
+    {
+      "raceId": "auto-fdm-92afd112e145",
+      "name": "XXVIII Carrera Popular Galápagos 3F – Circuit de Carreres Caixa Popular Ciutat de València 2027",
+      "source": "sportmaniacs",
+      "url": "https://carreras.fdmvalencia.es/wp-content/uploads/circuito_galapagos_2027_01.jpg",
+      "label": "Plano del recorrido de 5 km de la 28.ª Carrera Popular Galápagos 3F",
+      "sourceUrl": "https://sportmaniacs.com/es/services/inscription/28ordf-carrera-popular-galapagos-3f",
+      "reason": "Cal confirmar l’edició, la modalitat o el tipus de recorregut"
+    },
+    {
+      "raceId": "auto-fdm-92afd112e145",
+      "name": "XXVIII Carrera Popular Galápagos 3F – Circuit de Carreres Caixa Popular Ciutat de València 2027",
+      "source": "sportmaniacs",
+      "url": "https://carreras.fdmvalencia.es/wp-content/uploads/circuito_galapagos_2027_01.jpg",
+      "label": "Plano oficial del Circuit de Carreres",
+      "sourceUrl": "https://sportmaniacs.com/es/services/inscription/28ordf-carrera-popular-galapagos-3f",
+      "reason": "Cal confirmar l’edició, la modalitat o el tipus de recorregut"
+    }
+  ],
   "sources": [
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-29T13:28:49.570Z",
+      "checkedAt": "2026-12-30T09:27:23.233Z",
       "status": "ok",
-      "catalogEntries": 72,
-      "read": 86,
-      "eligible": 16,
+      "catalogEntries": 70,
+      "read": 85,
+      "eligible": 17,
       "errors": [],
       "withdrawn": [],
       "decisions": [
@@ -705,16 +723,6 @@
           "status": "eligible"
         },
         {
-          "url": "https://inscripciones.cronorunner.com/evento/mislata-san-silvestre-2026",
-          "name": "Mislata San Silvestre 2026",
-          "date": "2026-12-29",
-          "town": "Mislata",
-          "distances": [],
-          "time": null,
-          "status": "excluded",
-          "reason": "Fora del període"
-        },
-        {
           "url": "https://inscripciones.cronorunner.com/evento/trailkids",
           "name": "VIII Trail Kids 3 Pics Vilamarxant",
           "date": "2027-01-23",
@@ -726,16 +734,6 @@
           "time": "16:00",
           "status": "excluded",
           "reason": "Població sense coordenades inequívoces"
-        },
-        {
-          "url": "https://inscripciones.cronorunner.com/evento/gala-circuit-caixa-popular-l-horta-sud-2026",
-          "name": "Gala circuit Caixa Popular l'Horta sud 2026",
-          "date": "2027-02-05",
-          "town": "Alaquàs",
-          "distances": [],
-          "time": null,
-          "status": "excluded",
-          "reason": "Modalitat exclosa o abonament de circuit"
         },
         {
           "url": "https://inscripciones.cronorunner.com/evento/xxxviii-volta-a-peu-a-l-alcudia",
@@ -758,6 +756,16 @@
           "reason": "Modalitat exclosa o abonament de circuit"
         },
         {
+          "url": "https://inscripciones.cronorunner.com/evento/gala-circuit-caixa-popular-l-horta-sud-2026",
+          "name": "Gala circuit Caixa Popular l'Horta sud 2026",
+          "date": "2027-02-13",
+          "town": "Alaquàs",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Modalitat exclosa o abonament de circuit"
+        },
+        {
           "url": "https://inscripciones.cronorunner.com/evento/volta-a-peu-a-l-enova-2027",
           "name": "Volta a peu a l´Énova 2027",
           "date": "2027-02-27",
@@ -772,10 +780,12 @@
           "name": "XVII Carrera Popular Parque Natural del Túria",
           "date": "2027-02-28",
           "town": "Pedralba",
-          "distances": [],
-          "time": null,
-          "status": "excluded",
-          "reason": "Modalitat exclosa o abonament de circuit"
+          "distances": [
+            5,
+            10
+          ],
+          "time": "09:00",
+          "status": "eligible"
         },
         {
           "url": "https://inscripciones.cronorunner.com/evento/carrera-solidaria-1km1vida-valencia-2027",
@@ -824,20 +834,20 @@
           "reason": "Modalitat exclosa o abonament de circuit"
         },
         {
-          "url": "https://inscripciones.cronorunner.com/evento/xiii-aledua-trail-memorial-mj",
-          "name": "XIII Alèdua Trail memorial MJ",
+          "url": "https://inscripciones.cronorunner.com/evento/xlv-volta-a-peu-xirivella",
+          "name": "XLV Volta a peu Xirivella",
           "date": "2027-04-11",
-          "town": "Llombai",
+          "town": "Xirivella",
           "distances": [],
           "time": null,
           "status": "excluded",
           "reason": "Modalitat exclosa o abonament de circuit"
         },
         {
-          "url": "https://inscripciones.cronorunner.com/evento/xlv-volta-a-peu-xirivella",
-          "name": "XLV Volta a peu Xirivella",
+          "url": "https://inscripciones.cronorunner.com/evento/xiii-aledua-trail-memorial-mj",
+          "name": "XIII Alèdua Trail memorial MJ",
           "date": "2027-04-11",
-          "town": "Xirivella",
+          "town": "Llombai",
           "distances": [],
           "time": null,
           "status": "excluded",
@@ -954,20 +964,20 @@
           "reason": "Modalitat exclosa o abonament de circuit"
         },
         {
-          "url": "https://inscripciones.cronorunner.com/evento/xxxviii-volta-a-peu-fibra-valencia-vila-d-alaquas",
-          "name": "XXXVIII Volta a peu Fibra Valencia vila d'Alaquàs",
+          "url": "https://inscripciones.cronorunner.com/evento/xv-trail-chulilla",
+          "name": "XV Trail Chulilla",
           "date": "2027-06-12",
-          "town": "Alaquàs",
+          "town": "Chulilla",
           "distances": [],
           "time": null,
           "status": "excluded",
           "reason": "Modalitat exclosa o abonament de circuit"
         },
         {
-          "url": "https://inscripciones.cronorunner.com/evento/xv-trail-chulilla",
-          "name": "XV Trail Chulilla",
+          "url": "https://inscripciones.cronorunner.com/evento/xxxviii-volta-a-peu-fibra-valencia-vila-d-alaquas",
+          "name": "XXXVIII Volta a peu Fibra Valencia vila d'Alaquàs",
           "date": "2027-06-12",
-          "town": "Chulilla",
+          "town": "Alaquàs",
           "distances": [],
           "time": null,
           "status": "excluded",
@@ -1252,11 +1262,11 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-29T13:28:49.570Z",
+      "checkedAt": "2026-12-30T09:27:23.233Z",
       "status": "ok",
-      "catalogEntries": 19,
-      "read": 23,
-      "eligible": 12,
+      "catalogEntries": 20,
+      "read": 24,
+      "eligible": 13,
       "errors": [],
       "withdrawn": [],
       "decisions": [
@@ -1543,6 +1553,18 @@
           "reason": "Modalitat o abonament exclòs"
         },
         {
+          "url": "https://sportmaniacs.com/es/races/28ordf-carrera-popular-galapagos-3f",
+          "name": "28ª Carrera Popular Galápagos 3F",
+          "date": "2027-01-17",
+          "town": "València",
+          "distances": [
+            1,
+            5
+          ],
+          "time": "09:00",
+          "status": "eligible"
+        },
+        {
           "url": "https://sportmaniacs.com/es/races/san-silvestre-gilet-2026",
           "name": "SAN SILVESTRE GILET 2026",
           "date": "2026-12-31",
@@ -1581,7 +1603,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-29T13:28:49.570Z",
+      "checkedAt": "2026-12-30T09:27:23.233Z",
       "status": "ok",
       "catalogEntries": 20,
       "read": 20,
@@ -1776,7 +1798,7 @@
             11,
             20
           ],
-          "time": null,
+          "time": "09:00",
           "status": "excluded",
           "reason": "Fora de la província"
         },
@@ -1868,7 +1890,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-29T13:28:49.570Z",
+      "checkedAt": "2026-12-30T09:27:23.233Z",
       "status": "ok",
       "catalogEntries": 38,
       "read": 43,
@@ -2392,10 +2414,10 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-29T13:28:49.570Z",
+      "checkedAt": "2026-12-30T09:27:23.233Z",
       "status": "ok",
-      "catalogEntries": 23,
-      "read": 21,
+      "catalogEntries": 24,
+      "read": 22,
       "eligible": 3,
       "errors": [],
       "withdrawn": [],
@@ -2480,6 +2502,16 @@
           "name": "XI Cursa Popular Rafelcofer",
           "date": "2027-01-17",
           "town": "Rafelcofer",
+          "distances": [],
+          "time": "09:30",
+          "status": "excluded",
+          "reason": "Distància de carrera sense confirmar"
+        },
+        {
+          "url": "https://crono4sports.com/evento/xvi-volta-a-peu-a-palmera",
+          "name": "XVI Volta a Peu a Palmera",
+          "date": "2027-01-31",
+          "town": "Palmera",
           "distances": [],
           "time": "09:30",
           "status": "excluded",
@@ -2632,7 +2664,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-29T13:28:49.570Z",
+      "checkedAt": "2026-12-30T09:27:23.233Z",
       "status": "ok",
       "catalogEntries": 1,
       "read": 3,
@@ -2681,7 +2713,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-29T13:28:49.570Z",
+      "checkedAt": "2026-12-30T09:27:23.233Z",
       "status": "ok",
       "catalogEntries": 25,
       "read": 22,
@@ -2863,7 +2895,7 @@
           "distances": [],
           "time": "20:00",
           "status": "excluded",
-          "reason": "Distància de carrera sense confirmar"
+          "reason": "Fora del període"
         },
         {
           "url": "https://www.valenciaciudaddelrunning.com/evento/valencia-duatlon/",
@@ -2948,7 +2980,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-29T13:28:49.570Z",
+      "checkedAt": "2026-12-30T09:27:23.233Z",
       "status": "ok",
       "catalogEntries": 22,
       "read": 22,
@@ -3016,7 +3048,7 @@
           ],
           "time": "20:00",
           "status": "excluded",
-          "reason": "Modalitat exclosa o abonament de circuit"
+          "reason": "Fora del període"
         },
         {
           "url": "https://www.fdmvalencia.es/eventos/10k-valencia-ibercaja-by-kiprun-2027-5k-valencia-ibercaja-2027/",
@@ -3217,12 +3249,17 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-29T13:28:49.570Z",
-      "status": "ok",
+      "checkedAt": "2026-12-30T09:27:23.233Z",
+      "status": "partial",
       "catalogEntries": 0,
       "read": 3,
       "eligible": 0,
-      "errors": [],
+      "errors": [
+        {
+          "stage": "catalog",
+          "message": "Catàleg estructurat RunCáncer buit o canviat"
+        }
+      ],
       "withdrawn": [],
       "decisions": [
         {
@@ -3266,7 +3303,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-29T13:28:49.570Z",
+      "checkedAt": "2026-12-30T09:27:23.233Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -3303,11 +3340,11 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-29T13:28:49.570Z",
+      "checkedAt": "2026-12-30T09:27:23.233Z",
       "status": "ok",
       "catalogEntries": 5,
       "read": 9,
-      "eligible": 2,
+      "eligible": 1,
       "errors": [],
       "withdrawn": [],
       "decisions": [
@@ -3409,7 +3446,8 @@
             4
           ],
           "time": "19:30",
-          "status": "eligible"
+          "status": "excluded",
+          "reason": "Fora del període"
         },
         {
           "url": "https://www.mychip.es/e/serralades-de-barxera-mabu-2027-lmvs-2627",
