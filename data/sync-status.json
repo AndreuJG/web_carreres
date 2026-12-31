@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-31T09:27:19.070Z",
+  "checkedAt": "2026-12-31T13:01:57.373Z",
   "today": "2026-12-31",
   "status": "partial",
   "window": {
@@ -9,15 +9,7 @@
     "province": "46",
     "radiusKm": null
   },
-  "changes": [
-    {
-      "kind": "added",
-      "id": "auto-sportmaniacs-c12baf14cae8",
-      "name": "Entrenamientos al 10Kfem con Serrano 2027",
-      "url": "https://sportmaniacs.com/es/races/entrenamientos-al-10kfem-con-serrano-2027",
-      "source": "sportmaniacs"
-    }
-  ],
+  "changes": [],
   "pending": [
     {
       "name": "VIII Trail Kids 3 Pics Vilamarxant",
@@ -294,7 +286,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-31T09:27:19.070Z",
+      "checkedAt": "2026-12-31T13:01:57.373Z",
       "status": "ok",
       "catalogEntries": 70,
       "read": 85,
@@ -1253,7 +1245,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-31T09:27:19.070Z",
+      "checkedAt": "2026-12-31T13:01:57.373Z",
       "status": "ok",
       "catalogEntries": 19,
       "read": 24,
@@ -1423,6 +1415,17 @@
           "status": "eligible"
         },
         {
+          "url": "https://sportmaniacs.com/es/races/entrenamientos-al-10kfem-con-serrano-2027",
+          "name": "Entrenamientos al 10Kfem con Serrano 2027",
+          "date": "2027-01-16",
+          "town": "València",
+          "distances": [
+            10
+          ],
+          "time": "10:30",
+          "status": "eligible"
+        },
+        {
           "url": "https://sportmaniacs.com/es/races/28ordf-carrera-popular-galapagos-3f",
           "name": "28ª Carrera Popular Galápagos 3F",
           "date": "2027-01-17",
@@ -1556,17 +1559,6 @@
           "reason": "Modalitat o abonament exclòs"
         },
         {
-          "url": "https://sportmaniacs.com/es/races/entrenamientos-al-10kfem-con-serrano-2027",
-          "name": "Entrenamientos al 10Kfem con Serrano 2027",
-          "date": "2027-01-16",
-          "town": "València",
-          "distances": [
-            10
-          ],
-          "time": "10:30",
-          "status": "eligible"
-        },
-        {
           "url": "https://sportmaniacs.com/es/races/x-trail-les-useres",
           "name": "X TRAIL LES USERES",
           "status": "excluded",
@@ -1589,7 +1581,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-31T09:27:19.070Z",
+      "checkedAt": "2026-12-31T13:01:57.373Z",
       "status": "ok",
       "catalogEntries": 17,
       "read": 18,
@@ -1852,7 +1844,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-31T09:27:19.070Z",
+      "checkedAt": "2026-12-31T13:01:57.373Z",
       "status": "ok",
       "catalogEntries": 38,
       "read": 43,
@@ -2376,7 +2368,7 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-31T09:27:19.070Z",
+      "checkedAt": "2026-12-31T13:01:57.373Z",
       "status": "ok",
       "catalogEntries": 24,
       "read": 23,
@@ -2630,7 +2622,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-31T09:27:19.070Z",
+      "checkedAt": "2026-12-31T13:01:57.373Z",
       "status": "ok",
       "catalogEntries": 1,
       "read": 3,
@@ -2679,7 +2671,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-31T09:27:19.070Z",
+      "checkedAt": "2026-12-31T13:01:57.373Z",
       "status": "ok",
       "catalogEntries": 24,
       "read": 21,
@@ -2936,7 +2928,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-31T09:27:19.070Z",
+      "checkedAt": "2026-12-31T13:01:57.373Z",
       "status": "ok",
       "catalogEntries": 22,
       "read": 22,
@@ -3205,7 +3197,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-31T09:27:19.070Z",
+      "checkedAt": "2026-12-31T13:01:57.373Z",
       "status": "partial",
       "catalogEntries": 0,
       "read": 3,
@@ -3259,7 +3251,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-31T09:27:19.070Z",
+      "checkedAt": "2026-12-31T13:01:57.373Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -3296,7 +3288,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-31T09:27:19.070Z",
+      "checkedAt": "2026-12-31T13:01:57.373Z",
       "status": "ok",
       "catalogEntries": 4,
       "read": 9,
