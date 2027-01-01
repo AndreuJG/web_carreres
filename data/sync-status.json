@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-01T09:27:16.182Z",
+  "checkedAt": "2027-01-01T13:36:32.754Z",
   "today": "2027-01-01",
   "status": "partial",
   "window": {
@@ -286,7 +286,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2027-01-01T09:27:16.182Z",
+      "checkedAt": "2027-01-01T13:36:32.754Z",
       "status": "ok",
       "catalogEntries": 69,
       "read": 85,
@@ -1245,7 +1245,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2027-01-01T09:27:16.182Z",
+      "checkedAt": "2027-01-01T13:36:32.754Z",
       "status": "ok",
       "catalogEntries": 19,
       "read": 24,
@@ -1581,7 +1581,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2027-01-01T09:27:16.182Z",
+      "checkedAt": "2027-01-01T13:36:32.754Z",
       "status": "ok",
       "catalogEntries": 17,
       "read": 18,
@@ -1844,7 +1844,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2027-01-01T09:27:16.182Z",
+      "checkedAt": "2027-01-01T13:36:32.754Z",
       "status": "ok",
       "catalogEntries": 38,
       "read": 43,
@@ -2297,7 +2297,7 @@
           "distances": [
             10
           ],
-          "time": null,
+          "time": "09:00",
           "status": "excluded",
           "reason": "Fora de la província"
         },
@@ -2319,9 +2319,9 @@
           "date": "2027-08-01",
           "town": "Alicante",
           "distances": [
-            1
+            5
           ],
-          "time": null,
+          "time": "09:00",
           "status": "excluded",
           "reason": "Fora de la província"
         },
@@ -2368,7 +2368,7 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2027-01-01T09:27:16.182Z",
+      "checkedAt": "2027-01-01T13:36:32.754Z",
       "status": "ok",
       "catalogEntries": 24,
       "read": 23,
@@ -2622,7 +2622,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2027-01-01T09:27:16.182Z",
+      "checkedAt": "2027-01-01T13:36:32.754Z",
       "status": "ok",
       "catalogEntries": 1,
       "read": 3,
@@ -2671,7 +2671,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2027-01-01T09:27:16.182Z",
+      "checkedAt": "2027-01-01T13:36:32.754Z",
       "status": "ok",
       "catalogEntries": 24,
       "read": 21,
@@ -2928,7 +2928,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2027-01-01T09:27:16.182Z",
+      "checkedAt": "2027-01-01T13:36:32.754Z",
       "status": "ok",
       "catalogEntries": 18,
       "read": 22,
@@ -3197,7 +3197,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2027-01-01T09:27:16.182Z",
+      "checkedAt": "2027-01-01T13:36:32.754Z",
       "status": "partial",
       "catalogEntries": 0,
       "read": 3,
@@ -3251,7 +3251,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2027-01-01T09:27:16.182Z",
+      "checkedAt": "2027-01-01T13:36:32.754Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -3288,7 +3288,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2027-01-01T09:27:16.182Z",
+      "checkedAt": "2027-01-01T13:36:32.754Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 9,
