@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-31T13:01:57.373Z",
-  "today": "2026-12-31",
+  "checkedAt": "2027-01-01T09:27:16.182Z",
+  "today": "2027-01-01",
   "status": "partial",
   "window": {
-    "after": "2026-12-31",
-    "through": "2027-12-31",
+    "after": "2027-01-01",
+    "through": "2028-01-01",
     "province": "46",
     "radiusKm": null
   },
@@ -286,9 +286,9 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2026-12-31T13:01:57.373Z",
+      "checkedAt": "2027-01-01T09:27:16.182Z",
       "status": "ok",
-      "catalogEntries": 70,
+      "catalogEntries": 69,
       "read": 85,
       "eligible": 16,
       "errors": [],
@@ -797,20 +797,20 @@
           "reason": "Fora de la província"
         },
         {
-          "url": "https://inscripciones.cronorunner.com/evento/xxv-volta-a-peu-gavarda",
-          "name": "XXV Volta a peu Gavarda",
+          "url": "https://inscripciones.cronorunner.com/evento/xxvii-gran-fons-de-pucol",
+          "name": "XXVII Gran fons de Puçol",
           "date": "2027-04-03",
-          "town": "Gavarda",
+          "town": "Puçol",
           "distances": [],
           "time": null,
           "status": "excluded",
           "reason": "Modalitat exclosa o abonament de circuit"
         },
         {
-          "url": "https://inscripciones.cronorunner.com/evento/xxvii-gran-fons-de-pucol",
-          "name": "XXVII Gran fons de Puçol",
+          "url": "https://inscripciones.cronorunner.com/evento/xxv-volta-a-peu-gavarda",
+          "name": "XXV Volta a peu Gavarda",
           "date": "2027-04-03",
-          "town": "Puçol",
+          "town": "Gavarda",
           "distances": [],
           "time": null,
           "status": "excluded",
@@ -857,20 +857,20 @@
           "reason": "Modalitat exclosa o abonament de circuit"
         },
         {
-          "url": "https://inscripciones.cronorunner.com/evento/ediciones-de-carrera-solidaria-ruta-091-valencia-2027",
-          "name": "Carrera Solidaria Ruta 091 Valencia 2027",
+          "url": "https://inscripciones.cronorunner.com/evento/10k-benimodo",
+          "name": "10K Benimodo",
           "date": "2027-04-24",
-          "town": "València",
+          "town": "Benimodo",
           "distances": [],
           "time": null,
           "status": "excluded",
           "reason": "Modalitat exclosa o abonament de circuit"
         },
         {
-          "url": "https://inscripciones.cronorunner.com/evento/10k-benimodo",
-          "name": "10K Benimodo",
+          "url": "https://inscripciones.cronorunner.com/evento/ediciones-de-carrera-solidaria-ruta-091-valencia-2027",
+          "name": "Carrera Solidaria Ruta 091 Valencia 2027",
           "date": "2027-04-24",
-          "town": "Benimodo",
+          "town": "València",
           "distances": [],
           "time": null,
           "status": "excluded",
@@ -937,10 +937,10 @@
           "reason": "Modalitat exclosa o abonament de circuit"
         },
         {
-          "url": "https://inscripciones.cronorunner.com/evento/xiii-volta-a-peu-sant-joanet",
-          "name": "XIII Volta a Peu Sant Joanet",
+          "url": "https://inscripciones.cronorunner.com/evento/xxxviii-volta-a-peu-fibra-valencia-vila-d-alaquas",
+          "name": "XXXVIII Volta a peu Fibra Valencia vila d'Alaquàs",
           "date": "2027-06-12",
-          "town": "Sant Joanet",
+          "town": "Alaquàs",
           "distances": [],
           "time": null,
           "status": "excluded",
@@ -957,10 +957,10 @@
           "reason": "Modalitat exclosa o abonament de circuit"
         },
         {
-          "url": "https://inscripciones.cronorunner.com/evento/xxxviii-volta-a-peu-fibra-valencia-vila-d-alaquas",
-          "name": "XXXVIII Volta a peu Fibra Valencia vila d'Alaquàs",
+          "url": "https://inscripciones.cronorunner.com/evento/xiii-volta-a-peu-sant-joanet",
+          "name": "XIII Volta a Peu Sant Joanet",
           "date": "2027-06-12",
-          "town": "Alaquàs",
+          "town": "Sant Joanet",
           "distances": [],
           "time": null,
           "status": "excluded",
@@ -1245,7 +1245,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2026-12-31T13:01:57.373Z",
+      "checkedAt": "2027-01-01T09:27:16.182Z",
       "status": "ok",
       "catalogEntries": 19,
       "read": 24,
@@ -1581,7 +1581,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2026-12-31T13:01:57.373Z",
+      "checkedAt": "2027-01-01T09:27:16.182Z",
       "status": "ok",
       "catalogEntries": 17,
       "read": 18,
@@ -1844,7 +1844,7 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2026-12-31T13:01:57.373Z",
+      "checkedAt": "2027-01-01T09:27:16.182Z",
       "status": "ok",
       "catalogEntries": 38,
       "read": 43,
@@ -2146,7 +2146,7 @@
           "distances": [],
           "time": null,
           "status": "excluded",
-          "reason": "Modalitat exclosa o abonament de circuit"
+          "reason": "Fora del període"
         },
         {
           "url": "https://multiesport.es/event/2027-1a-cursa-dempreses-de-la-vall-dalbaida/",
@@ -2368,7 +2368,7 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2026-12-31T13:01:57.373Z",
+      "checkedAt": "2027-01-01T09:27:16.182Z",
       "status": "ok",
       "catalogEntries": 24,
       "read": 23,
@@ -2419,7 +2419,7 @@
           "distances": [],
           "time": "12:00",
           "status": "excluded",
-          "reason": "Modalitat exclosa o abonament de circuit"
+          "reason": "Fora del període"
         },
         {
           "url": "https://crono4sports.com/evento/xxv-travessia-dhivern-al-port-de-gandia",
@@ -2622,7 +2622,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2026-12-31T13:01:57.373Z",
+      "checkedAt": "2027-01-01T09:27:16.182Z",
       "status": "ok",
       "catalogEntries": 1,
       "read": 3,
@@ -2671,7 +2671,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2026-12-31T13:01:57.373Z",
+      "checkedAt": "2027-01-01T09:27:16.182Z",
       "status": "ok",
       "catalogEntries": 24,
       "read": 21,
@@ -2928,9 +2928,9 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2026-12-31T13:01:57.373Z",
+      "checkedAt": "2027-01-01T09:27:16.182Z",
       "status": "ok",
-      "catalogEntries": 22,
+      "catalogEntries": 18,
       "read": 22,
       "eligible": 15,
       "errors": [],
@@ -2949,7 +2949,7 @@
           "reason": "Fora del període"
         },
         {
-          "url": "https://www.fdmvalencia.es/eventos/mini-maraton-valencia-msc-2026/",
+          "url": "https://www.fdmvalencia.es/es/eventos/mini-maraton-valencia-msc-2026/",
           "name": "Mini Maratón València MSC 2026",
           "date": "2026-12-05",
           "town": "València",
@@ -2975,7 +2975,7 @@
           "reason": "Fora del període"
         },
         {
-          "url": "https://www.fdmvalencia.es/eventos/pas-ras-al-port-de-valencia-2026/",
+          "url": "https://www.fdmvalencia.es/es/eventos/pas-ras-al-port-de-valencia-2026/",
           "name": "Pas Ras al Port de València 2026",
           "date": "2026-12-13",
           "town": "València",
@@ -3197,7 +3197,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2026-12-31T13:01:57.373Z",
+      "checkedAt": "2027-01-01T09:27:16.182Z",
       "status": "partial",
       "catalogEntries": 0,
       "read": 3,
@@ -3251,7 +3251,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2026-12-31T13:01:57.373Z",
+      "checkedAt": "2027-01-01T09:27:16.182Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -3288,9 +3288,9 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2026-12-31T13:01:57.373Z",
+      "checkedAt": "2027-01-01T09:27:16.182Z",
       "status": "ok",
-      "catalogEntries": 4,
+      "catalogEntries": 3,
       "read": 9,
       "eligible": 1,
       "errors": [],
@@ -3410,12 +3410,6 @@
           ],
           "time": "07:00",
           "status": "eligible"
-        },
-        {
-          "url": "https://www.mychip.es/e/san-silvestre-vallera-2026",
-          "name": "San Silvestre Vallera 2026",
-          "status": "excluded",
-          "reason": "Fora de la província"
         },
         {
           "url": "https://www.mychip.es/e/x-trail-monte-ponoig-polop-de-la-marina-9e-circuit-trail-marina-2627",
