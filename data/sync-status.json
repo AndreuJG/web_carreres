@@ -1,15 +1,85 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-01T13:36:32.754Z",
-  "today": "2027-01-01",
+  "checkedAt": "2027-01-02T09:27:16.745Z",
+  "today": "2027-01-02",
   "status": "partial",
   "window": {
-    "after": "2027-01-01",
-    "through": "2028-01-01",
+    "after": "2027-01-02",
+    "through": "2028-01-02",
     "province": "46",
     "radiusKm": null
   },
-  "changes": [],
+  "changes": [
+    {
+      "kind": "restored",
+      "id": "auto-multiesport-de30ca5534b2",
+      "source": "multiesport"
+    },
+    {
+      "kind": "updated",
+      "id": "auto-multiesport-de30ca5534b2",
+      "fields": [
+        "time"
+      ],
+      "source": "multiesport"
+    },
+    {
+      "kind": "added",
+      "id": "auto-multiesport-bc4a630011da",
+      "name": "2027 – XXXI SUBIDA MARCHA AL TERRERO DE CHELLA",
+      "url": "https://multiesport.es/event/2027-xxxi-subida-marcha-al-terrero-de-chella/",
+      "source": "multiesport"
+    },
+    {
+      "kind": "added",
+      "id": "auto-multiesport-7a73a93f6db1",
+      "name": "2027 – XXVII VOLTA A PEU A VALLADA",
+      "url": "https://multiesport.es/event/2027-xxvii-volta-a-peu-a-vallada/",
+      "source": "multiesport"
+    },
+    {
+      "kind": "added",
+      "id": "auto-multiesport-3243b1d8b882",
+      "name": "2027 – 20ª VOLTA A PEU FESTES DE SANT PASQUAL",
+      "url": "https://multiesport.es/event/2027-20a-volta-a-peu-festes-de-sant-pasqual/",
+      "source": "multiesport"
+    },
+    {
+      "kind": "added",
+      "id": "auto-multiesport-73dc149d7601",
+      "name": "2027 – XXV EDICIÓ PUJADA A LA PLANA",
+      "url": "https://multiesport.es/event/2027-xxv-edicio-pujada-a-la-plana/",
+      "source": "multiesport"
+    },
+    {
+      "kind": "added",
+      "id": "auto-multiesport-913ac5b52536",
+      "name": "2027 – XX VOLTA POPULAR A CERDÀ",
+      "url": "https://multiesport.es/event/2027-xx-volta-popular-a-cerda/",
+      "source": "multiesport"
+    },
+    {
+      "kind": "added",
+      "id": "auto-multiesport-ab9e7ad24814",
+      "name": "2027 – XXIII VOLTA A PEU I XII MARXA A BARXETA ( MEMORIAL ALFRED SOLER)",
+      "url": "https://multiesport.es/event/2027-xxiii-volta-a-peu-i-xii-marxa-a-barxeta-memorial-alfred-soler/",
+      "source": "multiesport"
+    },
+    {
+      "kind": "added",
+      "id": "auto-multiesport-f278077d4abb",
+      "name": "2027 – XXXI CARRERA POPULAR JALANCE",
+      "url": "https://multiesport.es/event/2027-xxxi-carrera-popular-jalance/",
+      "source": "multiesport"
+    },
+    {
+      "kind": "added",
+      "id": "auto-multiesport-014e7f500c8a",
+      "name": "2027 – XXXIV VOLTA A PEU A NAVARRES",
+      "url": "https://multiesport.es/event/2027-xxxiv-volta-a-peu-a-navarres/",
+      "source": "multiesport"
+    }
+  ],
   "pending": [
     {
       "name": "VIII Trail Kids 3 Pics Vilamarxant",
@@ -88,6 +158,26 @@
         {
           "label": "multiesport",
           "url": "https://multiesport.es/event/2027-v-volta-a-peu-als-poblets-del-riu-desde/"
+        }
+      ]
+    },
+    {
+      "name": "2027 – III VOLTA A PEU A LLOC NOU DE FENOLLET",
+      "reason": "Població sense coordenades inequívoces",
+      "sources": [
+        {
+          "label": "multiesport",
+          "url": "https://multiesport.es/event/2027-iii-volta-a-peu-a-lloc-nou-de-fenollet/"
+        }
+      ]
+    },
+    {
+      "name": "2027 – XXXVIII CARRERA POPULAR Y CAMINATA VILLA DE JARAFUEL",
+      "reason": "Distància de carrera sense confirmar",
+      "sources": [
+        {
+          "label": "multiesport",
+          "url": "https://multiesport.es/event/2027-xxxviii-carrera-popular-y-caminata-villa-de-jarafuel/"
         }
       ]
     },
@@ -286,7 +376,7 @@
     {
       "id": "cronorunner",
       "name": "Cronorunner",
-      "checkedAt": "2027-01-01T13:36:32.754Z",
+      "checkedAt": "2027-01-02T09:27:16.745Z",
       "status": "ok",
       "catalogEntries": 69,
       "read": 85,
@@ -1245,7 +1335,7 @@
     {
       "id": "sportmaniacs",
       "name": "Sportmaniacs",
-      "checkedAt": "2027-01-01T13:36:32.754Z",
+      "checkedAt": "2027-01-02T09:27:16.745Z",
       "status": "ok",
       "catalogEntries": 19,
       "read": 24,
@@ -1581,7 +1671,7 @@
     {
       "id": "runatica",
       "name": "Runática",
-      "checkedAt": "2027-01-01T13:36:32.754Z",
+      "checkedAt": "2027-01-02T09:27:16.745Z",
       "status": "ok",
       "catalogEntries": 17,
       "read": 18,
@@ -1844,18 +1934,13 @@
     {
       "id": "multiesport",
       "name": "Multiesport",
-      "checkedAt": "2027-01-01T13:36:32.754Z",
+      "checkedAt": "2027-01-02T09:27:16.745Z",
       "status": "ok",
-      "catalogEntries": 38,
-      "read": 43,
-      "eligible": 19,
+      "catalogEntries": 50,
+      "read": 55,
+      "eligible": 28,
       "errors": [],
       "withdrawn": [
-        {
-          "url": "https://multiesport.es/event/2027-xxxiii-volta-popular-a-bolbaite/",
-          "name": "2027 – XXXIII VOLTA POPULAR A BOLBAITE",
-          "raceId": "auto-multiesport-de30ca5534b2"
-        },
         {
           "url": "https://multiesport.es/event/2027-ix-carrera-popular-a-cofrentes/",
           "name": "2027 – IX CARRERA POPULAR A COFRENTES",
@@ -2073,6 +2158,17 @@
           "status": "eligible"
         },
         {
+          "url": "https://multiesport.es/event/2027-xxxiii-volta-popular-a-bolbaite/",
+          "name": "2027 – XXXIII VOLTA POPULAR A BOLBAITE",
+          "date": "2027-07-10",
+          "town": "Bolbaite",
+          "distances": [
+            8.4
+          ],
+          "time": "20:00",
+          "status": "eligible"
+        },
+        {
           "url": "https://multiesport.es/event/2027-iv-volta-a-peu-a-pinet/",
           "name": "2027 – IV VOLTA A PEU A PINET",
           "date": "2027-07-17",
@@ -2149,6 +2245,16 @@
           "reason": "Fora del període"
         },
         {
+          "url": "https://multiesport.es/event/2027-xix-circuit-cajamar-la-costera-la-canal-valle-de-ayora-cofrentes/",
+          "name": "2027 – XIX CIRCUIT CAJAMAR LA COSTERA – LA CANAL – VALLE DE AYORA COFRENTES",
+          "date": "2027-01-01",
+          "town": "Cofrentes",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Fora del període"
+        },
+        {
           "url": "https://multiesport.es/event/2027-1a-cursa-dempreses-de-la-vall-dalbaida/",
           "name": "2027 1ª CURSA D´EMPRESES DE LA VALL D´ALBAIDA",
           "date": "2027-02-13",
@@ -2169,6 +2275,28 @@
           "time": "19:30",
           "status": "excluded",
           "reason": "Població sense coordenades inequívoces"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-xxxi-subida-marcha-al-terrero-de-chella/",
+          "name": "2027 – XXXI SUBIDA MARCHA AL TERRERO DE CHELLA",
+          "date": "2027-03-06",
+          "town": "Chella",
+          "distances": [
+            8.4
+          ],
+          "time": "16:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-xxvii-volta-a-peu-a-vallada/",
+          "name": "2027 – XXVII VOLTA A PEU A VALLADA",
+          "date": "2027-03-13",
+          "town": "Vallada",
+          "distances": [
+            6
+          ],
+          "time": null,
+          "status": "eligible"
         },
         {
           "url": "https://multiesport.es/event/2027-v-edicio-corre-en-familia-beniarres/",
@@ -2193,6 +2321,28 @@
           "reason": "Distància de carrera sense confirmar"
         },
         {
+          "url": "https://multiesport.es/event/2027-20a-volta-a-peu-festes-de-sant-pasqual/",
+          "name": "2027 – 20ª VOLTA A PEU FESTES DE SANT PASQUAL",
+          "date": "2027-05-01",
+          "town": "Genovés",
+          "distances": [
+            8.5
+          ],
+          "time": "18:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-xxv-edicio-pujada-a-la-plana/",
+          "name": "2027 – XXV EDICIÓ PUJADA A LA PLANA",
+          "date": "2027-05-22",
+          "town": "L'Alcúdia de Crespìns",
+          "distances": [
+            9
+          ],
+          "time": "18:00",
+          "status": "eligible"
+        },
+        {
           "url": "https://multiesport.es/event/2027-xxii-pujada-a-la-font-freda-datzeneta/",
           "name": "2027 – XXII PUJADA A LA FONT FREDA D´ATZENETA",
           "date": "2027-05-22",
@@ -2205,6 +2355,17 @@
           "reason": "Població sense coordenades inequívoces"
         },
         {
+          "url": "https://multiesport.es/event/2027-xx-volta-popular-a-cerda/",
+          "name": "2027 – XX VOLTA POPULAR A CERDÀ",
+          "date": "2027-06-05",
+          "town": "Cerdà",
+          "distances": [
+            6.8
+          ],
+          "time": "19:30",
+          "status": "eligible"
+        },
+        {
           "url": "https://multiesport.es/event/2027-v-volta-a-peu-als-poblets-del-riu-desde/",
           "name": "2027 – V VOLTA A PEU ALS POBLETS DEL RIU (DESDE )",
           "date": "2027-06-06",
@@ -2215,6 +2376,59 @@
           "time": "09:30",
           "status": "excluded",
           "reason": "Població sense coordenades inequívoces"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-iii-volta-a-peu-a-lloc-nou-de-fenollet/",
+          "name": "2027 – III VOLTA A PEU A LLOC NOU DE FENOLLET",
+          "date": "2027-06-26",
+          "town": "Lloc nou de Fenollet",
+          "distances": [],
+          "time": "20:00",
+          "status": "excluded",
+          "reason": "Població sense coordenades inequívoces"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-xxiii-volta-a-peu-i-xii-marxa-a-barxeta-memorial-alfred-soler/",
+          "name": "2027 – XXIII VOLTA A PEU I XII MARXA A BARXETA ( MEMORIAL ALFRED SOLER)",
+          "date": "2027-07-03",
+          "town": "Barxeta",
+          "distances": [
+            9
+          ],
+          "time": "20:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-xxxi-carrera-popular-jalance/",
+          "name": "2027 – XXXI CARRERA POPULAR JALANCE",
+          "date": "2027-07-31",
+          "town": "Jalance",
+          "distances": [
+            7.1
+          ],
+          "time": null,
+          "status": "eligible"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-xxxiv-volta-a-peu-a-navarres/",
+          "name": "2027 – XXXIV VOLTA A PEU A NAVARRES",
+          "date": "2027-08-01",
+          "town": "Navarrés",
+          "distances": [
+            7.1
+          ],
+          "time": "09:00",
+          "status": "eligible"
+        },
+        {
+          "url": "https://multiesport.es/event/2027-xxxviii-carrera-popular-y-caminata-villa-de-jarafuel/",
+          "name": "2027 – XXXVIII CARRERA POPULAR Y CAMINATA VILLA DE JARAFUEL",
+          "date": "2027-08-07",
+          "town": "Jarafuel",
+          "distances": [],
+          "time": null,
+          "status": "excluded",
+          "reason": "Distància de carrera sense confirmar"
         },
         {
           "url": "https://multiesport.es/event/2027-xxii-volta-peu-a-la-pobla-del-duc/",
@@ -2368,10 +2582,10 @@
     {
       "id": "crono4sports",
       "name": "Crono4Sports",
-      "checkedAt": "2027-01-01T13:36:32.754Z",
+      "checkedAt": "2027-01-02T09:27:16.745Z",
       "status": "ok",
-      "catalogEntries": 24,
-      "read": 23,
+      "catalogEntries": 23,
+      "read": 22,
       "eligible": 3,
       "errors": [],
       "withdrawn": [],
@@ -2410,16 +2624,6 @@
           ],
           "time": "10:00",
           "status": "eligible"
-        },
-        {
-          "url": "https://crono4sports.com/evento/cnab-primer-bany-de-lany-solidari-2027",
-          "name": "CNAB. Primer Bany de l'any solidari 2027",
-          "date": "2027-01-01",
-          "town": "Barcelona",
-          "distances": [],
-          "time": "12:00",
-          "status": "excluded",
-          "reason": "Fora del període"
         },
         {
           "url": "https://crono4sports.com/evento/xxv-travessia-dhivern-al-port-de-gandia",
@@ -2622,7 +2826,7 @@
     {
       "id": "toprun",
       "name": "TopRun",
-      "checkedAt": "2027-01-01T13:36:32.754Z",
+      "checkedAt": "2027-01-02T09:27:16.745Z",
       "status": "ok",
       "catalogEntries": 1,
       "read": 3,
@@ -2671,7 +2875,7 @@
     {
       "id": "vcr",
       "name": "Valencia Ciudad del Running",
-      "checkedAt": "2027-01-01T13:36:32.754Z",
+      "checkedAt": "2027-01-02T09:27:16.745Z",
       "status": "ok",
       "catalogEntries": 24,
       "read": 21,
@@ -2928,7 +3132,7 @@
     {
       "id": "fdm",
       "name": "Fundació Esportiva Municipal",
-      "checkedAt": "2027-01-01T13:36:32.754Z",
+      "checkedAt": "2027-01-02T09:27:16.745Z",
       "status": "ok",
       "catalogEntries": 18,
       "read": 22,
@@ -3197,7 +3401,7 @@
     {
       "id": "runcancer",
       "name": "RunCáncer",
-      "checkedAt": "2027-01-01T13:36:32.754Z",
+      "checkedAt": "2027-01-02T09:27:16.745Z",
       "status": "partial",
       "catalogEntries": 0,
       "read": 3,
@@ -3251,7 +3455,7 @@
     {
       "id": "rockthesport",
       "name": "RockTheSport",
-      "checkedAt": "2027-01-01T13:36:32.754Z",
+      "checkedAt": "2027-01-02T09:27:16.745Z",
       "status": "ok",
       "catalogEntries": 0,
       "read": 2,
@@ -3288,7 +3492,7 @@
     {
       "id": "mychip",
       "name": "Mychip",
-      "checkedAt": "2027-01-01T13:36:32.754Z",
+      "checkedAt": "2027-01-02T09:27:16.745Z",
       "status": "ok",
       "catalogEntries": 3,
       "read": 9,
